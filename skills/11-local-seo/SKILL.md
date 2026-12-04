@@ -5,11 +5,15 @@ metadata:
   section: "11 Distribution"
   covers: "Local SEO"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Local SEO
 
 Local search works on different rules than national or blog SEO. When a buyer searches with local intent (a city name, "near me", or a local service), Google ranks businesses in the Map Pack and local organic results on three pillars — relevance, distance and prominence — before the buyer ever sees ten blue links. Local SEO works when the Google Business Profile is accurate and complete, the primary and secondary categories match what the business actually sells, NAP (Name, Address, Phone) is consistent across core directories, real local reviews arrive steadily and get answered, and location or service-area pages carry genuine local proof rather than copy-pasted city names. It fails when businesses stuff keywords into their business name (risking suspension), build thin doorway pages for cities they do not serve, ignore Google Business Profile verification rules, or chase generic blog traffic while invisible on Maps.
 
-Save the plan as a Markdown file in `work/11-distribution/` when the required inputs are present and the request does not depend on unconfirmed operational facts (see Owner commitments). Creating this deliverable is part of the task, including requests worded as a question. Complete the file and its checks before replying with its path.
+Save the plan as a Markdown file in `work/11-distribution/` when the required inputs are present, including when physical eligibility or operational facts are unconfirmed (write the conditional plan across Relevance, Distance and Prominence, mark unconfirmed operational facts *owner to confirm*, and cite or mark *to confirm* every platform rule). Creating this deliverable is part of the task, including requests worded as a question. Complete the file and its checks before replying with its path.
 
 ## Needs (read before writing)
 
@@ -94,6 +98,10 @@ End with the **Principle, framework, source** block:
 - [ ] GBP website links use UTMs for measurement, and platform rules are cited with a dated official URL or marked *to confirm*.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Local Pack Ranking Factors Triage: Proximity, Relevance, Prominence (David Mihm and Mike Blumenthal).
 
 ## Principle and source
 

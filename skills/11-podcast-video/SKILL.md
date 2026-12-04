@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Podcast marketing / guesting; YouTube / video marketing"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Podcast and video
 
 Podcasts and video let a buyer spend twenty minutes with the founder before they ever talk. Guesting on shows the buyer already follows borrows a trusted host's audience and costs only time; running a channel or show builds an asset but needs a cadence the business can keep for months. The channel works when shows and topics are chosen for the ICP, every episode teaches something the buyer needs, and the work is judged on leads and clients it brings. It fails when a channel starts at a cadence nobody can sustain, shows are picked by size, private client material is reused, or views are the goal.
@@ -95,6 +99,10 @@ End with the **Principle, framework, source** block:
 - [ ] Platform facts are dated or *to confirm*; the plan says nothing is pitched or published without approval.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Google Hero, Hub, Help YouTube content model (note: Google ABCD paid-video rules stay in `09-ad-creative` and `11-paid-social`).
 
 ## Principle and source
 

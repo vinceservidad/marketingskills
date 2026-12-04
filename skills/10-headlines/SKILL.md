@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "4Us (Masterson); Bly's headline types; Headline formulas; Open loops / curiosity gap; Tested headline rules (Caples)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Headlines and leads
 
 The headline does most of the work: it decides whether anything else is read. A headline is chosen for the reader's awareness level. Most-aware readers get the product and the deal, unaware readers get a story or an identity hook. Every headline carries the promise in a form the offer can keep.
@@ -26,7 +30,7 @@ Required (drafted or confirmed, with content):
 3. **Write 15–25 headlines across Bly's headline types:** direct, indirect, news, how-to, question, command, reason-why, testimonial (Caples' tested types are among them). Kennedy's headline formulas are a source of shapes ([references/headline-types.md](references/headline-types.md)). Build them from the promise, the mechanism and Voice of customer phrases. A testimonial headline must quote a real testimonial word for word.
 4. **Score each on the 4Us (Masterson)** (useful, urgent, unique, ultra-specific, 1–4 each). Check that the offer can keep every specific in it. Cut any that promise more than the context supports.
    Write nothing in the copy that the context doesn't support: no illustrative guidance, no generalisations such as *many people* or *most customers*, and no delivery terms, timings or conditions beyond what `offer.md` says. If the copy needs it, put it under Open questions instead.
-5. **Write two or three leads,** the opening paragraph after the headline, for the top headlines.
+5. **Write two or three leads,** the opening paragraph after the headline, for the top headlines. Leads follow the same rule as step 4: every line traces to the context or `inputs/`, or is marked *(assumption)* and listed under Open questions. A lead may not add ease, speed, fit or experience claims (such as *no jargon* or *nothing to read first*) that no source states.
 6. **Recommend three to test,** each with the reason and what the test would learn.
 7. **Run the Anti-AI second pass** in [references/anti-ai-check.md](references/anti-ai-check.md): name the reader, fix the 6 whole-piece rules and all 13 sentence issues (0 em dashes, no buzzwords, no "It's not X, it's Y", no colon reveals, no negative listing), and reread once as the reader.
 8. **Check before saving.** Re-read the draft against the Checks and fix any failure.
@@ -68,10 +72,15 @@ End with the **Principle, framework, source** block:
 - [ ] The awareness level and lead type are stated, and the headlines fit that level.
 - [ ] At least 15 headlines across several Caples types (within Bly's headline types), each scored on the 4Us.
 - [ ] Every specific (a number, a time frame, a result) is kept by the offer or proved in context, and listed in the claims table.
+- [ ] Every line of every lead traces to the context or `inputs/`, or is marked *(assumption)*.
 - [ ] Testimonial headlines quote real testimonials word for word. Headlines are not wrapped in quotation marks, and `check_quotes.py` reports clean.
 - [ ] Three are recommended to test, with the reason for each.
 - [ ] The Anti-AI second pass in `references/anti-ai-check.md` (reader check, 6 whole-piece rules, 13 sentence fixes with 0 em dashes, and final reread) is completed.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Enter the Conversation in the Reader's Mind opening rule (Robert Collier).
 
 ## Principle and source
 

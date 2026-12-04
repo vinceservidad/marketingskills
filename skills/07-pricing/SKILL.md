@@ -5,6 +5,10 @@ metadata:
   section: "07 Offer"
   covers: "Anchoring; Coupons / discounts / promo codes; Decoy pricing; Free trial vs freemium; Price psychology; Pricing strategy; Van Westendorp / Gabor-Granger"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Pricing
 
 Price is a signal, not just a number. It should sit well below the value the buyer perceives and above what it costs to deliver, and be anchored against the right alternative. A price is a decision made from evidence of what buyers already paid and did, kept separate from what they say they would pay, what competitors charge and what you infer. Any live change is the owner's decision, not this skill's.
@@ -100,6 +104,10 @@ End with the **Principle, framework, source** block:
 - [ ] A test with a metric and a stopping rule is named, and live changes are left to the owner's approval.
 - [ ] No unmarked inference. Quotation marks hold only words copied exactly from a source.
 - [ ] Only `## Price and model` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Gillette Razor-and-Blades; Green Conjoint Analysis; Simon price-profit math and price-war defense; Nagle EVE/Price Waterfall/Fencing; Ramanujam Leaders-Fillers-Killers; Veblen Prestige Pricing; Thaler Mental Accounting; Walton EDLP vs. Hi-Lo).
 
 ## Principle and source
 

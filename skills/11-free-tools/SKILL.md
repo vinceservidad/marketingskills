@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Free tools (engineering as marketing)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Free tools
 
 A free tool does a small piece of the buyer's job for free: a calculator, a template, a grader, a generator. Engineering as marketing works when the tool answers a question the buyer already asks, its result points naturally to the paid offer, people can find it (search, partners, sales), and it is judged on qualified leads and clients. It fails when it is built because it is fun, the result has no next step, it collects sensitive data without care, or the build cost is never weighed against what the existing free resources already show.

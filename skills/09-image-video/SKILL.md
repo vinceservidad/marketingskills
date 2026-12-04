@@ -5,6 +5,10 @@ metadata:
   section: "09 Creative Strategy"
   covers: "Image and video generation; Short-form video; Vampire Video check (Reeves)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Image and video
 
 A visual has one job: carry the message to someone who will look for a second. Visual hierarchy decides what the eye sees first, second and third, so the message, the product and the brand cue should be those three. Images and videos also make claims: a smiling "client", a dashboard with numbers on it or a before-and-after is evidence in the viewer's eyes, so it must be true.
@@ -88,6 +92,10 @@ End with the **Principle, framework, source** block:
 - [ ] Platform specs and AI-disclosure rules are cited with a dated first-party source or marked *to confirm*.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Visual direction frameworks from Marcello Serpa, Phil Barden, Herb Lubalin, and Dieter Rams.
 
 ## Principle and source
 

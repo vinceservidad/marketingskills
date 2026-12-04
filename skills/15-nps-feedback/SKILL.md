@@ -5,6 +5,10 @@ metadata:
   section: "15 Retention"
   covers: "CSAT / CES; NPS"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # NPS and feedback
 
 A satisfaction score is only worth collecting if someone acts on it. NPS, CSAT and CES each answer a different question (would you recommend us, were you happy with this, how easy was this), and each is noisy on its own. Feedback works when the right question is asked at the right moment, response rates and who answered are reported with the score, comments are tagged and counted, detractors and unhappy customers get a reply, and themes go to the team that can fix them. It fails when the score becomes the goal, surveys go out too often, comments are never read, or a small sample is treated as everyone.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. Sur
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/feedback-guide.md](references/feedback-guide.md) for when to use NPS, CSAT or CES, survey timing and frequency, scoring, tagging and closing the loop.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Read the results.** Compute the score from the counts (NPS = % promoters − % detractors) with the arithmetic shown, the response rate and the sample, using [scripts/tally.py](scripts/tally.py) or [scripts/sum_by.py](scripts/sum_by.py). Label who answered (self-selected) and what that can and can't show.
 2. **Themes.** Tag and count comments by theme; link each theme to the evidence elsewhere (tickets, exit reasons) and to its owner (operations, product, offer, onboarding).

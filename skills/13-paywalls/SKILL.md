@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Paywalls / upgrade prompts"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Paywalls
 
 A paywall or upgrade prompt asks a user to pay, or to take the paid step, at a moment inside the product. It works when it appears right after the user has felt the value, speaks to users who can buy, states the plan, price and terms exactly as the business set them, and lets the user say no without penalty. This skill designs the moments, the audience and the message. It never sets the price, the plan boundaries or the trial length, which belong to `07-pricing`, and it changes nothing live.

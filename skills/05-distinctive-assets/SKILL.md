@@ -5,6 +5,10 @@ metadata:
   section: "05 Brand"
   covers: "Distinctive assets; How Brands Grow (Sharp); Inherent Drama (Burnett); Mental / physical availability"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Distinctive assets
 
 Distinctive beats different: buyers must recognise the brand before they can be persuaded by it. A distinctive asset is any sensory cue (a colour, a shape, a line, a sound, a character) that buyers link to this brand and to no other. Assets earn that link through consistent use over years, so most of the work is choosing a few, using them everywhere and not throwing them away. This skill audits what the brand already has, scores it on evidence, and decides what to protect, build, pair or drop.
@@ -95,6 +99,10 @@ End with the **Principle, framework, source** block:
 - [ ] A next recognition check is named: who, how many, the question, when.
 - [ ] No invented recognition figures, competitor facts, trademark status or costs. Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] Only `## Distinctive assets` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Romaniuk CEPs 5Ws; Lawrence Product-as-Medium; Watson associative conditioning; Rand 7-point logo rubric; Bass visual metaphor; Chermayeff & Geismar abstract identity; Scher dynamic identity).
 
 ## Principle and source
 

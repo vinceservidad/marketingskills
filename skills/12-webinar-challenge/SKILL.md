@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Challenge funnel; Webinar funnel"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Webinar and challenge funnel
 
 A live event concentrates attention: people register, show up, learn something real, and decide while the energy is there. The funnel's job is to fill the event with the right people, get them to show up, deliver value that builds belief, and make the offer with a real reason to decide.

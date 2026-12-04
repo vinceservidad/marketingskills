@@ -5,6 +5,10 @@ metadata:
   section: "14 Sales"
   covers: "Prospecting / list building"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Prospecting
 
 Prospecting fills the pipeline with accounts that fit before they raise their hand. It works when the list is built from the ICP's observable traits, each account has a reason to reach out now, the cadence mixes a few channels over a few weeks, and the effort is sized to what sales can actually take on. It fails when lists are bought or scraped by title, every account gets the same touch, volume outruns capacity, or meetings are counted instead of qualified pipeline. Cold email copy and deliverability belong to `11-cold-email`; scoring inbound leads belongs to `14-lead-scoring`.
@@ -27,9 +31,11 @@ For the named methods this skill owns, see [references/methods.md](references/me
 
 Use [references/prospecting-guide.md](references/prospecting-guide.md) for list sources, account signals, the cadence, capacity sizing and what to measure.
 
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
+
 1. **Where wins come from.** Count leads, wins and win rates by source from `inputs/` with [scripts/tally.py](scripts/tally.py). Prospecting adds to the sources that work; it does not replace a source that closes at a higher rate.
 2. **Size from capacity.** Work backwards from what the business can take on (new clients a month) and its own win rates to the conversations and accounts needed, with the arithmetic shown and labelled *calculated*. No volume target from outside.
-3. **List criteria.** Turn the ICP into observable filters (size, type, location, revenue band, role that decides) and disqualifiers. Name lawful, ethical sources (company sites, public directories, the owner's network, referrals, event lists used as agreed). Never suggest buying or scraping personal data, and never add real people's names or emails.
+3. **List criteria.** Turn the ICP into observable filters (size, type, location, revenue band, role that decides) and disqualifiers. Name lawful, ethical sources (company sites, public directories, the owner's network, referrals, event lists used as agreed). Never suggest buying or scraping personal data, and never add real people's names or emails. If asked to buy or scrape a list, decline explicitly, explain consent, legal and domain-reputation risk, and compare the requested list size directly against the business's monthly onboarding capacity.
 4. **Signals.** Dated public reasons to reach out (a hire, a move, a public question about the problem), recorded with source and date. No signal means no invented one.
 5. **Cadence.** A few touches over a few weeks across channels the buyer uses (warm intro, email, LinkedIn, phone where appropriate), each adding something; stop at reply, no or opt-out. Copy and sending rules go to `11-cold-email`.
 6. **Warm first.** Referrals and introductions before cold contact where the evidence shows they close better; ask existing clients and partners for introductions (`16-referral-program` owns the program).

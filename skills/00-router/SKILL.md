@@ -1,7 +1,11 @@
 ---
 name: 00-router
-description: Diagnose marketing symptoms and route to the owning skill, upstream first. Use for leads but no sales, stalled growth, where do I start, or explaining a framework. Not for task requests.
+description: Diagnose marketing symptoms; route to the owning skill, upstream first. Use for leads but no sales, stalled growth, where to start, what a task needs first, or explaining a framework. Not for tasks.
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Marketing router
 
 Every marketing request belongs to one of eight questions and one of twenty sections. The section that decides a thing owns it; the others only use it. Route to the owner, make sure its upstream context exists, then hand off. Routing to the visible symptom (the ad, the page) instead of the deciding section is the most expensive mistake in marketing, because it polishes something that was decided wrong earlier.

@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Popups / slide-ins"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Popups
 
 A popup interrupts. It earns the interruption only when it offers this visitor something they want at the moment they are ready for it, closes easily, and never comes back to nag. This skill designs each popup from a real offer in the business's ladder, with its trigger, audience, frequency and honest close, and judges it by the leads and customers it brings, not by sign-ups alone. It changes nothing live.

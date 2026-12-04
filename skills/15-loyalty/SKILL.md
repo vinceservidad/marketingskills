@@ -5,6 +5,10 @@ metadata:
   section: "15 Retention"
   covers: "Loyalty program"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Loyalty
 
 A loyalty program pays customers for behaviour the business already wants: buying again, staying, referring. It works when the reward is valued by the customer, its cost fits the margin, the rules are simple and honest, and the program is judged on extra repeat purchases compared with customers who aren't in it. It fails when points are copied from a big retailer, the cost is never modelled, rewards go to customers who would buy anyway with no change in behaviour, or rules hide how points expire. Surprise perks often do more than points for a small business.
@@ -23,6 +27,8 @@ No context section is required: this skill works from the data in `inputs/`. Ord
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/loyalty-guide.md](references/loyalty-guide.md) for program types, the cost model, rules, perks and how to measure lift.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Goal behaviour.** Name the behaviour the program should change (a second order, staying past the drop-off box, a larger order, a referral) and the evidence that it matters (cohort drops, repeat rates).
 2. **Cost model.** From margin and price in `inputs/`, compute the effective cost of each proposed reward as a share of revenue and of margin, with the arithmetic shown and labelled *owner's estimate* or *calculated*. Include breakage (points never redeemed) only as an assumption.

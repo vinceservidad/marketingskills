@@ -5,6 +5,10 @@ metadata:
   section: "14 Sales"
   covers: "Battle cards / sales enablement"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Sales enablement
 
 Sales enablement gives the people on calls what they need at the moment a buyer asks: how we differ from the alternative they're weighing, the proof that answers a doubt, a one-pager to forward to the person who signs. It works when each asset answers a question buyers actually ask, every claim has a source, competitor facts are dated and fair, and the asset is short enough to use live. It fails when decks are built for the brand rather than the buyer, battle cards trash competitors with guesses, or proof is borrowed without permission.
@@ -31,6 +35,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/enablement-guide.md](references/enablement-guide.md) for battle card structure, one-pager and deck rules, competitor fairness and proof permissions.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Questions first.** List the questions prospects ask most, with counts from `inputs/` ([scripts/tally.py](scripts/tally.py)), and which asset answers each. Build only assets that answer a real question.
 2. **Battle cards.** One per alternative buyers weigh (including doing nothing): when buyers choose it, where it is genuinely better, where the offer is better and why, the proof, the question to ask, and the trap to avoid. Competitor facts are dated with a source or marked *to confirm*; no guesses about their prices or quality.

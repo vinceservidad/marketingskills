@@ -5,6 +5,10 @@ metadata:
   section: "19 Growth"
   covers: "Ansoff Matrix; Core–Adjacent–Transformational; Crossing the Chasm; Horizontal scale paths"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Horizontal expansion
 
 Horizontal expansion adds a new segment, offer, channel or market next to a core that already works. It works when the core is stable first, each option is placed by how far it moves from what the business knows (same customers or new, same offer or new), the closest options with evidence of demand go first, and each comes with a small test and a stop rule. It fails when expansion is used to escape a leaking core, the farthest and most exciting option goes first, the team's capacity is ignored, or a new market is entered on a hunch.
@@ -28,6 +32,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/expansion-guide.md](references/expansion-guide.md) for core stability checks, the Ansoff Matrix, core–adjacent–transformational, crossing the chasm and horizontal scale paths, and [references/international-localization-playbook.md](references/international-localization-playbook.md) when any option involves international or multi-region expansion (landed-cost/VAT/duties math, DDP shipping, localization, local payments, country-separated feeds/ad accounts and hreflang).
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Jay Abraham's Power Parthenon channel-concentration risk audit.
 
 1. **Is the core stable?** Retention, delivery and constraint from `inputs/` and `19-constraint-finder`; if the core is leaking, expansion waits and the reason is stated.
 2. **List options.** From the owner's ideas and the evidence: new segments (from Segments set aside), new offers (empty ladder steps, product gaps), new channels, new markets.

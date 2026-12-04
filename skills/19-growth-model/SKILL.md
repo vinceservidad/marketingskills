@@ -5,6 +5,10 @@ metadata:
   section: "19 Growth"
   covers: "Abraham's three ways to grow; Growth model / forecast"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Growth model
 
 A growth model links the inputs the business controls (traffic, conversion, price, retention, referrals) to the outcome it wants, so a target can be checked and the biggest lever found. It works when every input comes from observed data for a stated period, assumptions are labelled and varied in scenarios, losses are modelled as well as gains, and the forecast shows what would have to be true to hit a goal. It fails when a target is divided back into made-up rates, retention is left out, one optimistic line is presented as a plan, or the model is more precise than the data under it.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. Vol
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/growth-model-guide.md](references/growth-model-guide.md) for model structure, the three ways to grow, scenarios, sensitivity and the settling level.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Frank Bass's Diffusion Adoption Forecast model (`p`, `q`, and peak timing `t*`).
 
 1. **Structure.** Outcome (for example active subscriptions, revenue, contribution margin) = starting level + new − lost per period; new = traffic × conversion by step; revenue = customers × frequency × price. Draw it as a short chain.
 2. **Inputs from data.** Each input with its value, period and source; derived rates shown with their arithmetic; measurement defects noted. Unknowns are labelled assumptions.

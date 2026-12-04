@@ -5,6 +5,10 @@ metadata:
   section: "19 Growth"
   covers: "Paid scaling readiness gates (Meta & Google); Scaling paid media"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Scaling paid media
 
 Scaling paid media means buying more customers at a cost the business can still afford. It works only after readiness checks: the economics allow a higher marginal cost per customer, measurement reflects real customers, the constraint is acquisition rather than retention or capacity, and delivery can absorb the volume. Then spend rises in steps with a guardrail on cost per customer from the business's own data, creative volume grows with it, and each step has a stop or roll-back rule. It fails when a platform ROAS is the reason to double, the budget jumps overnight, the same tired ads carry more spend, or growth stalls because retention or fulfilment was the real limit.
@@ -23,6 +27,8 @@ No context section is required: this skill works from the data in `inputs/`. Spe
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/scale-paid-guide.md](references/scale-paid-guide.md) for readiness gates, marginal cost, budget steps, creative volume, broader targeting, new placements and stopping rules, and [references/meta-and-google-scaling-playbook.md](references/meta-and-google-scaling-playbook.md) for the 6 readiness gates with causal proof standards, controlled pacing and rollback triggers, and channel-specific Meta Ads and Google Ads (Search/Shopping/PMax) scaling modes.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Hal Varian's marginal vs. average CPA/ROAS bid-curve rule.
 
 1. **Readiness gates.** Economics (contribution margin and payback allow the target cost per customer, from `17-unit-economics` or computed), measurement (platform counts reconciled with the source of truth; known defects named), constraint (acquisition is the limit, not retention or capacity), capacity (fulfilment and team can absorb the volume), and creative supply. Any failed gate stops the plan at that gate with the fix.
 2. **Marginal, not average.** Cost per new customer from the business's own data at the current spend, and what is known about the next dollar (spend vs new customers by month, any lift test); platform ROAS is a signal only.

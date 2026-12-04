@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Signup flow"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Sign-up
 
 A sign-up flow has two jobs: let the right people in with as little effort as possible, and get them to the first moment of real value. Every field and step costs completions, but some are the qualification or setup the value depends on. This skill maps the flow from evidence, separates broken steps from friction and wrong-fit sign-ups, and ranks the changes as tests. It never shortens necessary qualification, safety or setup just to raise a rate, and it changes nothing live.
@@ -29,6 +33,8 @@ If there is no flow material, do not design an imagined flow. Write the plan des
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/signup-flow.md](references/signup-flow.md) for the field test, first meaningful value and the Fogg diagnosis.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Fix the boundary and the goal.** Where the flow starts (the sign-up click), where it ends (first meaningful value), and who it should bring in, from the ICP and the owner's stated goal.
 2. **Map the flow as it is,** screen by screen and field by field. Copy event definitions from the source.

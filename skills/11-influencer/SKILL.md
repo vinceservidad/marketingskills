@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Influencer / creator marketing; Meta Partnership Ads / Collaborative Ads"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Influencer
 
 Creator marketing borrows an audience someone else built. It works when that audience is the business's buyer, the creator would genuinely use the product, the deal matches what the business needs (a test, reach, sales or content it can reuse), and the terms are settled before anything is made. It fails when creators are picked by follower count, the media kit is taken on trust, rights and disclosure are left vague, or the program is judged on views.
@@ -95,6 +99,10 @@ End with the **Principle, framework, source** block:
 - [ ] The plan says nobody is contacted, contracted, paid or run as ads without the owner's approval.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Two-Step Flow (Katz & Lazarsfeld), Everyday Influentials 10% Rule (Keller & Berry), and Signature Co-Branded Hero Bet (Vaccaro).
 
 ## Principle and source
 

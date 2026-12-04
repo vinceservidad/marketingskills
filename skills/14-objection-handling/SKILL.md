@@ -1,10 +1,14 @@
 ---
 name: 14-objection-handling
-description: Prepare live answers to sales objections and the order to handle them in. Use for handling objections on calls, too expensive, not ready, need to think about it, talk to my partner.
+description: Prepare live answers to sales objections and the order to handle them in. Use for too expensive, not ready or ask my partner, and for a payment plan or discount to offer when they object.
 metadata:
   section: "14 Sales"
   covers: "Objection handling (live)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Objection handling
 
 An objection on a call is usually a question the buyer hasn't been able to ask yet. Live objection handling works when the seller acknowledges it, asks what is behind it, answers the real concern with something true, and checks it landed. It fails when the seller argues, answers the wrong objection, repeats a canned line, discounts the moment price comes up, or pushes past a clear no. The written objection map (which beliefs to rebuild in copy) belongs to `08-objection-map`; this skill prepares what is said live, in what order, and when to walk away.
@@ -28,6 +32,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/objection-guide.md](references/objection-guide.md) for the acknowledge, ask, answer, check pattern, objection types and when to walk away.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Rank objections by evidence.** Count objections and lost reasons from `inputs/` and context with [scripts/tally.py](scripts/tally.py). Order the playbook by how often each appears and how often it ends a deal.
 2. **Classify each.** Real misfit (the buyer is outside the ICP or needs something the offer doesn't do), missing information, a belief to rebuild, a risk to reverse, timing, or a stall hiding another objection. The handling differs; say which.

@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "LinkedIn ABM / Thought Leader Ads; Meta Performance 5; Paid social; TikTok Ads / Spark Ads; YouTube Ads format selection"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Paid social
 
 Paid social is interruption: the buyer did not search for you, so the creative does the targeting and the platform's delivery system learns who responds. The plan's job is to give that system the right signal (an event that stands for the real business outcome), enough distinct creative to learn from, and rules for when to keep, change or stop. A plan that optimises for clicks, or scales the ad with the most likes, buys the wrong people faster.
@@ -110,6 +114,10 @@ End with the **Principle, framework, source** block:
 - [ ] The plan says nothing is launched or changed without the owner's approval.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Attention-Adjusted Media aCPM / 2.5s Rule (Karen Nelson-Field) and Meta Attribution-Window and Breakdown-Effect Diagnostic (Jon Loomer).
 
 ## Principle and source
 

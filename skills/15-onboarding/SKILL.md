@@ -5,6 +5,10 @@ metadata:
   section: "15 Retention"
   covers: "Activation / aha moment; Activation path-to-value audit; Onboarding"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Onboarding
 
 Onboarding is the path from paying to the first result the customer bought. It works when activation is defined as that first meaningful value (not a click the tool can track), the steps to reach it are as few as the result allows, each common question is answered before it is asked, and the plan is judged on how many customers reach the first result and stay. It fails when activation is an email open or a tutorial completed, onboarding tours features, necessary setup is cut to look faster, or the real cause of early loss (fit, the product, delivery) is blamed on onboarding.
@@ -29,9 +33,11 @@ For the named methods this skill owns, see [references/methods.md](references/me
 
 Use [references/onboarding-guide.md](references/onboarding-guide.md) for defining activation, the path to first value, the first-week plan and what to measure, and [references/activation-path-and-friction.md](references/activation-path-and-friction.md) for cohort retention validation of activation events, classifying essential setup vs. unnecessary friction, and equal-window activation experiments.
 
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
+
 1. **Define activation.** The first meaningful value in the customer's terms (from Dream outcome and Jobs), with a time window and a denominator (new customers in the period). Reject tracking-convenience definitions such as an email open, a login or a tutorial completed, and say why. If the value can't be observed directly, name the closest true proxy and label it.
 2. **Map the path.** Every step from payment to activation, with time and who acts; mark necessary steps (qualification, safety, setup the result depends on) as kept, and remove or merge the rest.
-3. **Find where people stall.** From cohorts and tickets in `inputs/`, compute early retention and count first-period questions with [scripts/tally.py](scripts/tally.py) or [scripts/sum_by.py](scripts/sum_by.py). Separate causes: fit (wrong customers sold), product or service failure, operations (late delivery), measurement, and onboarding friction. Only the last is fixed here; hand the rest to their owners (`04-product`, `07-offer-design`, operations).
+3. **Find where people stall.** From cohorts and tickets in `inputs/`, compute early retention and count first-period questions with [scripts/tally.py](scripts/tally.py) or [scripts/sum_by.py](scripts/sum_by.py). Separate causes: fit (wrong customers sold), offer or cadence (quantity, frequency or price), product or service failure, operations (late delivery), measurement, and onboarding friction. Only onboarding friction is fixed here; list every other cause under Causes that are not onboarding and hand it to its owner (`04-product`, `07-offer-design`, `07-pricing`, operations).
 4. **Design the first week.** For each stall the evidence supports: the message, setting or step that answers it before it is asked (a sign-up question, a welcome message, a guide), when it happens and on which channel. Each item names the ticket group or cohort drop it targets.
 5. **Measure.** Activation rate and time to first value by cohort, early retention, and the ticket groups targeted, with counts and dates. Compare cohorts before and after on equal windows.
 6. **Approval.** The plan is a draft. Changing sign-up flows, emails, product settings or what ships needs the owner's explicit approval.

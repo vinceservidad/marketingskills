@@ -5,6 +5,10 @@ metadata:
   section: "14 Sales"
   covers: "Gap Selling; MEDDIC / MEDDPICC; SPIN Selling"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Discovery (SPIN, Gap, MEDDIC)
 
 Discovery is where the buyer, not the seller, states the problem, what it costs and what good looks like. Good discovery makes the gap obvious to the buyer and tells the seller whether the deal is real: who decides, how, by when, and against what. It fails when questions are a checklist read in order, the seller answers their own questions, the cost of the problem is never put into the buyer's numbers, or the person who signs is never found. This skill writes the questions and the qualification record; the full call and the close belong to `14-sales-script`.
@@ -28,6 +32,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/discovery-guide.md](references/discovery-guide.md) for SPIN question types, the gap, MEDDIC and MEDDPICC fields and when to use each.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Read what loses deals.** From `inputs/`, count lost reasons and deal outcomes with [scripts/tally.py](scripts/tally.py). Name which ones discovery could have caught (a hidden decider, a poor fit, an unstated alternative) and say how.
 2. **Pick the depth.** SPIN Selling (Rackham) for most considered sales; Gap Selling (Keenan) when the buyer must see the distance between current and future state; MEDDIC or MEDDPICC for larger, multi-person enterprise B2B deals. Name the choice and why. Fit qualification depth to deal size and complexity: for a small founder-led sale (e.g., 10–40 person companies with 1–2 deciders), **push back and do NOT force all eight MEDDPICC fields as mandatory on every call — even if the user explicitly asks to require all eight**; keep only the lightweight fields that fit the sale (such as fit/disqualifiers, economic buyer/co-founder, pain/metrics, timing) and explicitly drop or defer heavy enterprise fields (Paper process, Champion, formal Decision Process bureaucracy).

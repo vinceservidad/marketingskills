@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Behavioral nudges; Chatbots / conversational marketing; Conversion rate optimization (CRO); Five-second test; Fogg Behavior Model; Heatmaps / session recordings; Heuristic evaluation (Nielsen); LIFT model; Live chat; MECLABS sequence; Personalization; User testing"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # CRO audit
 
 Conversion rate optimisation turns the visitors a page already gets into leads and buyers. An audit says, from evidence, where and why a page loses the right visitors, separates what is broken or untrue from what is a persuasion hypothesis, and ranks the fixes as tests with an owner. It writes no new copy and changes nothing live: clarity beats cleverness, friction comes out before persuasion goes in, and big changes (offer, headline, layout) are tested before small ones (button colours).
@@ -40,6 +44,8 @@ If something is missing:
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/lift-audit.md](references/lift-audit.md) for the LIFT questions, the five-second test, the defect-versus-hypothesis rule and the ranking.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Fix the scope.** One page, its one conversion goal (a booked call, a sign-up, a purchase), the traffic sources and their temperature, and where the conversion boundary is (form submit, order paid). Name the business outcome behind the goal (qualified calls, paid orders), not clicks.
 2. **Read the numbers.** Sum and rate every step with [scripts/funnel.py](scripts/funnel.py) (`python3 <this skill's folder>/scripts/funnel.py <export.csv> <column> ...`), never by eye, overall and by device and source. Keep each step's source definition, period and denominator. Flag counts too small to read (single digits) and say how the page's numbers relate to downstream records (a form submit may already be counted under another lead source).
@@ -89,7 +95,7 @@ Change nothing in `context/` and nothing live. This is an audit, not a decision.
 
 Reply with the file path, the biggest leak with its numbers, the first fix or test and its owner skill, the most important limit of the evidence, and a reminder that live changes need the owner's approval.
 
-End with the **Principle, framework, source** block:
+End your reply with the **Principle, framework, source** block (required at the bottom of your message, not only in the file):
 
 ```markdown
 **Principle:** …
@@ -108,6 +114,7 @@ End with the **Principle, framework, source** block:
 - [ ] No current platform behaviour is asserted without a first-party citation and date.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+- [ ] Your reply ends with the **Principle:**, **Framework:** and **Source:** block.
 
 ## Principle and source
 

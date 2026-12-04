@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Bullseye Framework (Traction); Demand generation; Direct mail; Localization; Marketplaces (Amazon, app stores); Omnichannel sequencing; OOH, TV, radio, print; POEM (paid, owned, earned)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Channel selection
 
 Most companies grow on one or two channels, and most waste effort spreading thin across five (Weinberg & Mares). The job is to look at every channel once, honestly, then put the business's limited time and money into the few where its buyers already are, at a cost its economics can carry. A channel is chosen from evidence about this business (where its buyers came from, what they closed at, what a customer is worth), never from what is fashionable or what a benchmark says works elsewhere.
@@ -98,6 +102,10 @@ End with the **Principle, framework, source** block:
 - [ ] Every platform fact is cited with a dated official URL or marked *to confirm*; nothing is launched or committed without the owner's approval.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Distribution and channel-fit frameworks from Candler, Williams, Naples, Chen, Balfour, and Green.
 
 ## Principle and source
 

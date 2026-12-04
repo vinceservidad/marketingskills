@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "Marketing council (multi-perspective review)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Marketing council
 
 A marketing council reviews a plan or asset from several expert viewpoints (customer, copy, offer, brand, compliance, data, operations) before it ships, then merges what they find into one verdict and a short fix list. It works when each viewpoint checks against the business's own context and evidence, disagreements are kept visible, and the verdict says what must change before launch versus what is optional. It fails when every viewpoint says the same polite thing, opinions replace evidence, or the review becomes a rewrite nobody asked for.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. The
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/council-guide.md](references/council-guide.md) for the viewpoints, what each checks, merging findings and the verdict scale.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Edward de Bono's Six Thinking Hats structured review sequence.
 
 1. **Goal and audience.** What the asset or plan must achieve and for whom, from `inputs/` or context.
 2. **Viewpoints.** Choose the ones that matter (customer, copy and message, offer and price, brand voice, compliance, data and measurement, operations and capacity). Each checks against context and evidence and gives findings with the evidence line. Check every promise or operational friction in the asset (such as cancellation, shipping, pricing or guarantees) against both current operations notes and the core offer or brand promises in context/offer.md and context/message.md, flagging any contradiction where current friction breaks a promise even if factually true today.

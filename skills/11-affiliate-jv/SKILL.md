@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Affiliate marketing; JV launches"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Affiliate and JV
 
 Affiliate and JV programs pay partners only when they bring a sale. That makes them look free, and it is why they go wrong: a commission set from what partners ask for rather than from margin, a payable sale defined as any sign-up rather than a qualified customer who stays, coupon and cashback sites credited for buyers who were already buying, and partners bidding on the brand. The plan's job is to recruit partners whose audiences are the buyer, pay a share the economics can carry on the outcome the business is actually paid for, and track it well enough to know who brought whom.

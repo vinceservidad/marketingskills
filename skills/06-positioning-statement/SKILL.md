@@ -5,6 +5,10 @@ metadata:
   section: "06 Positioning"
   covers: "22 Immutable Laws of Marketing (Ries & Trout); Competitive alternatives; Obviously Awesome (Dunford); Only-ness statement; Perceptual map; Positioning (Ries & Trout); Positioning statement (Moore); USP; Value proposition (canvas)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Positioning statement
 
 Positioning is not what you do to the product; it is what you do to the buyer's mind. A buyer understands a product only against something they already know: the alternatives they would use instead, the category they file it under. Good positioning starts from those alternatives, finds what the business has that they lack, turns that into value a specific customer cares about, and picks the category frame that makes that value obvious. It is a trade-off: who the business is *not* for is part of it. This skill decides the position from evidence and writes it as a statement every downstream skill can use.
@@ -145,6 +149,10 @@ End with the **Principle, framework, source** block:
 - [ ] The Moore statement fills every slot from steps 1–5 and claims nothing the proof line doesn't support.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean. No unmarked inference.
 - [ ] Only the five owned sections changed. Each has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Keller POP vs. POD; Morgan Challenger Playbook; Porter Generic Strategies trade-off check; Dru Disruption Framework; Schultz Third Place positioning).
 
 ## Principle and source
 

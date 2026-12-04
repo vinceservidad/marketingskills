@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "Content calendar; Seasonal campaigns"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Content calendar
 
 A content calendar sets what ships when, on which channel, for which goal, and who owns it. It works when it is built backwards from the dates that matter (launches, seasonal campaigns, holidays), each item has a job tied to the journey and the plan, production lead times are included, and the volume fits the hours the team actually has. It fails when it is a grid of daily posts nobody can make, seasonal dates are remembered a week before, items have no owner or goal, or it ignores what the audience responds to.

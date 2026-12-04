@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Programmatic SEO"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Programmatic SEO
 
 Programmatic SEO builds many pages from one template and a data set. It works when every page answers a distinct search with something real the business holds (inventory, data, documented experience), so each page is the best answer for its own query. It fails, and can harm the whole site, when the pages differ only by a swapped word: city pages for a service that is the same everywhere, or filler text spun to make empty rows look full. The data decides how many pages deserve to exist, not the spreadsheet's length.
@@ -94,6 +98,10 @@ End with the **Principle, framework, source** block:
 - [ ] Every search-engine policy fact is cited with a dated official URL or marked *to confirm*; nothing is published without the owner's approval.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Long Tail Demand Aggregation and Discovery-Filter Model (Chris Anderson).
 
 ## Principle and source
 

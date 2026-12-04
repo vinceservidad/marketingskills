@@ -5,6 +5,10 @@ metadata:
   section: "01 Market"
   covers: "Market sophistication (Schwartz)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Sophistication stage
 
 The more claims a market has heard, the less a plain claim works. The first provider can just say what it does. The second has to say it bigger. When bigger stops working, buyers need to hear how it works (a mechanism), then a better mechanism, and finally, when they distrust every claim, they respond to being recognised: identification. This skill reads the claims the market has already heard and says which kind of claim still has room.

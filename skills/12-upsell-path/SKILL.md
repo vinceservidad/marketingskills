@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Order bump / upsell / downsell"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Upsell path
 
 The best moment to offer the next step is right after someone decides to buy. An order bump, upsell or downsell raises order value only if it is the logical next step for this buyer, comes from the value ladder, and is presented honestly. A pre-checked box or a guilt-trip button buys revenue with trust and refunds.

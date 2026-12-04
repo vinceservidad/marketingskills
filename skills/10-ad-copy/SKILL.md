@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "SLAP"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Ad copy
 
 An ad interrupts someone who wasn't looking for you, so it must speak to what they already know and give one reason to click. Ad copy is matched to the audience's awareness and the platform's limits, and built as variants that test one idea at a time, using only the claims the offer and proof can keep.
@@ -26,7 +30,7 @@ Required (drafted or confirmed, with content):
 2. **Check the current formats, native tone and limits** for the platform before writing. Limits and policies change, so use the user's ad account or the platform's current help pages. [references/ad-formats.md](references/ad-formats.md) covers all 14 paid channels (Google Search, PMax/Demand Gen, Microsoft/Bing, YouTube, Meta, TikTok/TikTok Shop, LinkedIn, Pinterest, Reddit, X, Snapchat, Amazon/Marketplaces, Native and Display) and lists what to confirm. If you can't verify a limit, mark it "to confirm". Match each platform's native tone (for example visual-search phrasing on Pinterest, skeptical practitioner tone on Reddit, 5-second skip-proof hooks on YouTube, strict policy-safe headlines on Amazon).
 3. **Write variants by angle.** Within an angle, variant *b* repeats variant *a* except for strictly **one** element, and the file names that single element (*b changes: hook* — never two elements such as *CTA and destination*). Give one temperature per audience (cold, warm or hot), not a range. Write three to five angles from the message house and objections (outcome, problem, mechanism, proof, identity), with two or three variants each. Change one element at a time, so a test teaches something. Shape each ad with SLAP (Stop, Look, Act, Purchase) as in [references/ad-formats.md](references/ad-formats.md), and label the parts of each ad with their stage (*Stop:* the hook, *Look:* the line that holds attention, *Act:* the call to action, *Purchase:* what happens after the click) so the structure is visible.
 4. **Keep every claim honest.** Comparatives (*better*, *best*, *fresher*) need proof in the context or they go. On Meta, NEVER assert or ask about the reader's personal attributes, work setup, or situation (for example *Are you struggling with…*, *If you WFH…*, *Working from home?*, *Moving off grocery-store beans?*); speak about the product, the craft or the idea in third person instead. Then: real offer terms only, no invented numbers, testimonials or scarcity, and nothing that breaks the platform's ad policies (for example, personal-attribute targeting language on Meta).
-   Write nothing in the copy that the context doesn't support: no illustrative guidance, no generalisations such as *many people* or *most customers*, and no delivery terms, timings or conditions beyond what `offer.md` says. If the copy needs it, put it under Open questions instead.
+   Write nothing in the copy that the context doesn't support: no illustrative guidance, no generalisations such as *many people* or *most customers*, and no delivery terms, timings or conditions beyond what `offer.md` says. Never present a proposed or unbuilt lead magnet, guide or feature in ad copy as already live or ready; if the context marks an asset as proposed or unbuilt, either route to an existing asset or mark the draft copy visibly as "(proposed, not yet live)" rather than stating it is available now. If the copy needs it, put it under Open questions instead.
    Present each source as what it is: two lines from one review are one customer, never *one customer… another said…*.
 5. **Recommend the first test:** which variants, and the metric that decides it, passed to `18-creative-testing`.
 6. **Run the Anti-AI second pass** in [references/anti-ai-check.md](references/anti-ai-check.md): name the reader, fix the 6 whole-piece rules (max 4 items per sentence list, one point one proof, exact platform terms) and all 13 sentence issues (0 em dashes, no mid-sentence bold, no buzzwords, no "It's not X, it's Y", no rhetorical setups), and reread once as the reader. Preserve every qualifier and exact condition from `context/` or `inputs/` when editing (for example, never drop "on paper" or compress a qualified source fact into a broader claim).
@@ -74,6 +78,10 @@ End with the **Principle, framework, source** block:
 - [ ] Every claim is in the claims table with a source. No invented numbers, testimonials or scarcity, and nothing likely to breach ad policy.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): CPI (Conversions Per Impression) Multi-Ad-Group Ad Testing (Brad Geddes).
 
 ## Principle and source
 

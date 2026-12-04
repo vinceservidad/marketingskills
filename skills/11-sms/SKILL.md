@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "SMS marketing"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # SMS
 
 A text lands on the phone in someone's pocket, so it is the most personal channel a business has and the easiest to abuse. SMS works when people have agreed to texts in writing, each message is something they want now (a shipping heads-up, a reply to their question, an offer they asked for), and texts are few. It fails when a phone number given for delivery is treated as permission, promotions go out on a schedule nobody asked for, or the opt-out is missing. The legal exposure is higher than email in many countries. This skill plans who can be texted, what, when, and how consent is collected.

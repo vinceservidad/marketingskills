@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "ACCA; AIDA; BAB (Before–After–Bridge); BrandScript (StoryBrand); FAB; Great Leads (Masterson & Forde); PAS / PASTOR; Problem–Promise–Proof–Proposal"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Page copy
 
 Words on a page exist to move one reader to the next action. Page copy is assembled from the offer, the message and the buyer's own words, not invented. It is written for the awareness level of the traffic that lands on it, and every sentence earns the next one.
@@ -72,6 +76,10 @@ End with the **Principle, framework, source** block:
 - [ ] The Anti-AI second pass in `references/anti-ai-check.md` (reader check, 6 whole-piece rules, 13 sentence fixes with 0 em dashes, and final reread) is completed.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Prestige Soft-Sell Aura Rule (MacManus), Click-Trigger CTA Microcopy (Wiebe), and Value-Driven CTA Formula (Aagaard).
 
 ## Principle and source
 

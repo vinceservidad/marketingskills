@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Co-marketing / partnerships; Dream 100; Newsletter sponsorships"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Co-marketing
 
 Co-marketing borrows an audience another business, community or newsletter already built. It works when that audience is the buyer, each side brings something real, the people on both lists keep control of their data, and the result is counted in leads or customers. It fails when the partner's audience is taken on trust, a list swap hands over contacts who never agreed, a sponsorship is bought on a subscriber count alone, or the deal has no owner and no end date. Paid-per-sale partners are `11-affiliate-jv`; individual creators are `11-influencer`.

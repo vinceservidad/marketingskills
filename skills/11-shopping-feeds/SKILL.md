@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Shopping & product feeds"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Shopping and product feeds
 
 Shopping ads do not run on keywords you type into an ad group; the product feed is the keyword list, the ad creative and the price tag at once. Google Merchant Center matches buyer queries to your titles, attributes, identifiers and landing pages, then auctions impressions by margin-aware bidding. Shopping works when the feed is clean (no disapprovals or price mismatches), titles lead with how buyers search, supplemental feeds enrich attributes without breaking the store catalog, and campaigns segment SKUs by stock status, margin and performance. It fails when out-of-stock or low-margin SKUs eat the budget, titles use internal jargon instead of buyer attributes, or Merchant Center errors silently drop top sellers.
@@ -20,7 +24,7 @@ Required (drafted or confirmed, with content):
 - If a required section is missing:
   - **The upstream evidence exists** (interviews, reviews or product notes in `inputs/`): run the skill that fills it first (`07-offer-design` or `03-awareness-map`), then continue.
   - **It doesn't:** stop. Name every missing section with the skill that fills it (Core offer → `07-offer-design`; Awareness map → `03-awareness-map`) and ask for evidence. Write nothing. A stop reply still ends with the **Principle, framework, source** block.
-- **Owner commitments.** Prices, sale prices, shipping rates, return policies, promo badges, target ROAS and budgets are the owner's commitments. Never invent a price, discount, free-shipping threshold or margin figure that `offer.md` and `inputs/` do not hold. If a campaign plan depends on an unconfirmed sale price or promotion, stop, ask the owner for exact terms, and write no plan on assumed terms. Unknown margins or budgets are not a stop for a feed audit: label them *owner to set* and separate feed hygiene from bidding targets.
+- **Owner commitments.** Prices, sale prices, shipping rates, return policies, promo badges, target ROAS and budgets are the owner's commitments. Never invent a price, discount, free-shipping threshold or margin figure that `offer.md` and `inputs/` do not hold. If a campaign plan depends on an unconfirmed sale price or promotion, stop, ask the owner to confirm the exact terms (sale price, eligible SKUs, start/end dates, margin impact, and whether checkout will match the Merchant Center `sale_price`), and write no plan on assumed terms. Unknown margins or budgets are not a stop for a feed audit: label them *owner to set* and separate feed hygiene from bidding targets.
 - If `07-offer-design` is not loaded, stop and say: enable mkt-q2-offer.
 - If `03-awareness-map` is not loaded, stop and say: enable mkt-q1-audience.
 
@@ -96,6 +100,10 @@ End with the **Principle, framework, source** block:
 - [ ] Every platform fact is cited with a dated official URL or marked *to confirm*, and the plan states nothing changes without the owner's approval.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): PMax Channel-Split Diagnostic (Mike Rhodes) and Margin-Tiered Shopping Feed Segmentation (Kirk Williams).
 
 ## Principle and source
 

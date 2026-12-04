@@ -5,6 +5,10 @@ metadata:
   section: "06 Positioning"
   covers: "Category Design"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Category design
 
 Buyers file every new thing under a category they already know, and judge it by that category's rules. If the business keeps being judged by rules it loses on (*you looked like bookkeepers*), one answer is to change the frame: name a problem buyers already feel but no category solves, name the category that solves it, and teach the market to see it that way. That is category design. It can make a business the default choice in its own space, and it is also the slowest, most expensive kind of positioning, because it creates demand instead of capturing it. So the first output of this skill is a decision, not a name: design a new category, own a subcategory, or win the existing one.
@@ -108,6 +112,10 @@ End with the **Principle, framework, source** block:
 - [ ] A cheap test with a stop rule comes before any commitment.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean. No unmarked inference.
 - [ ] Only `## Category design` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbook (Loewy MAYA familiarity-novelty principle).
 
 ## Principle and source
 

@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Google Customer Match / audience observation; Paid search; Programmatic supply-path optimization (SPO)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Paid search
 
 Paid search captures intent: the buyer has already typed the problem or the solution, and the ad meets them at that moment. The plan's job is to buy only the searches whose intent the offer serves, send each to the page that answers it, tell the platform which outcome counts (a qualified call or a paying customer, not a form fill from anyone), and read the search terms often enough to stop paying for the wrong ones. A plan judged on clicks or platform conversions, or one that buys a big generic term the buyer never uses, spends fast and teaches nothing.
@@ -111,6 +115,10 @@ End with the **Principle, framework, source** block:
 - [ ] Every platform fact is cited with a dated official URL or marked *to confirm*; no benchmark is used; nothing is launched or changed without the owner's approval.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Quality Score and Ad Rank (Eric Veach), 80/20 Search-Term Isolation (Perry Marshall), and PPC Automation Layering (Frederick Vallaeys).
 
 ## Principle and source
 

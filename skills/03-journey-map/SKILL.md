@@ -5,6 +5,10 @@ metadata:
   section: "03 Awareness"
   covers: "Buyer's journey; Customer journey map; Search intent; See–Think–Do–Care"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Journey map
 
 A customer journey map shows what the buyer is trying to find out at each stage, and whether anything you own answers it. It sits between the awareness map, which says what they know, and the funnel and content plans, which say what to build. The gaps it finds become content and funnel work, in the order the buyer meets them.
@@ -85,6 +89,10 @@ End with the **Principle, framework, source** block:
 - [ ] Quotation marks hold only words copied exactly from a source (no added or moved words, and not the note-taker's summary around a quote). Paraphrased buyer questions, labels, proposed messages and calls to action go without quotation marks (use italics for proposed copy).
 - [ ] No unmarked inference: any statement about buyers that the evidence does not state (a motive, a frequency word such as "often" or "most", a share or rate the inputs don't give) carries `(assumption)` or is left out.
 - [ ] Only `## Journey` changed in `context/awareness.md`. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Lavidge & Steiner Hierarchy of Effects; Carlzon Moments of Truth; Court Consumer Decision Journey; Lecinski ZMOT).
 
 ## Principle and source
 

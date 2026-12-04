@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "70/20/10 budget"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Marketing budget
 
 A marketing budget sets how much money goes where, how fast it is spent, and when it moves. It works when it starts from what the business can afford (margin and cash), splits spend between proven work, scaling work and experiments, paces it month by month against the plan, and has written rules for moving money based on cost per business outcome. It fails when the split comes from a rule of thumb with no link to the economics, spend is decided month by month by feel, experiments get nothing, or money follows platform ROAS.
@@ -23,6 +27,8 @@ No context section is required: this skill works from the data in `inputs/`. Spe
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/budget-guide.md](references/budget-guide.md) for affordability, the 70/20/10 split as a heuristic, brand and activation, pacing and reallocation rules.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Drucker's Planned Abandonment audit, Dawes's 95-5 Rule, Henderson's BCG Portfolio Matrix, and Ephron's Recency Planning.
 
 1. **Affordability.** What the business can spend from contribution margin, payback and cash (from `17-unit-economics` or computed from `inputs/`), shown with arithmetic; the total is the owner's.
 2. **Current spend.** By line and month from `inputs/`, with cost per new customer from the source of truth; compute with [scripts/sum_by.py](scripts/sum_by.py).

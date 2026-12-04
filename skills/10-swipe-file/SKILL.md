@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "Swipe file"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Swipe file
 
 A swipe file is a library of real examples, filed so the right model can be found when writing. Its value is in the analysis: why an example works, for which reader at which awareness level. Its risk is in false claims: an example is only "proven" if its source shows the results.
@@ -21,7 +25,7 @@ A swipe file is a library of real examples, filed so the right model can be foun
 ## Process
 
 1. **Collect only real examples.** Use what the user supplies or points to, with its source (brand, channel, date, link if any). If no examples are supplied, the material is missing: say so, list where to collect them (ad libraries, competitors' pages, the user's own best performers), and write no examples. Don't reproduce famous ads from memory. A classic can be named and its structure described; reproduce its text only from a supplied source.
-2. **File each example** using [references/filing.md](references/filing.md): type, section (offer, message, headline, page), awareness level, structure (PAS, story, offer lead…), the angle, and what makes it work, in one line.
+2. **File each example** using [references/filing.md](references/filing.md): type, section (offer, message, headline, page), awareness level, structure (PAS, story, offer lead…), the angle, and what makes it work, in one line of 25 words or fewer (put any longer analysis in a separate Notes line).
 3. **Record performance only if the source shows it.** Otherwise write "performance unknown". A long-running ad in an ad library is a signal, not proof. A competitor's ad is evidence only that the competitor ran it, not that the tactic works; say so in the file for each competitor example.
 4. **For a new piece, pull models:** choose two or three examples that match the reader's awareness level and the structure needed, and say what to borrow (structure, angle, rhythm) and what not to copy (the words, the brand, claims).
 5. **Check before saving.** Re-read the draft against the Checks and fix any failure.
@@ -59,11 +63,15 @@ Reply with the file path, the key choice made (structure, angle or level) and wh
 
 - [ ] Every example is real and supplied, with its source. None is reproduced from memory or invented.
 - [ ] Performance is stated only where the source shows it, and otherwise marked unknown.
-- [ ] Each example is filed by type, section, awareness level, structure and angle, with why it works.
+- [ ] Each example is filed by type, section, awareness level, structure and angle, with why it works in one line of 25 words or fewer.
 - [ ] Models are borrowed for structure and angle, never copied word for word.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
 - [ ] The reply (not just the file) ends with the **Principle / Framework / Source** block, after the still-missing list.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Control-Longevity Ad-Spy Filter (Denny Hatch).
 
 ## Principle and source
 

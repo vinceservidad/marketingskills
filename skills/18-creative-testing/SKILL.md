@@ -5,6 +5,10 @@ metadata:
   section: "18 Experimentation"
   covers: "Creative diagnostic matrix (Hook / Hold / CTR / CVR); Creative testing; Meta Creative Learning Agenda"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Creative testing
 
 Creative testing finds which messages and formats bring customers, then improves them. It works in layers: test different concepts (the idea, angle or format) first, then variations within the winning concept (hooks, openings, visuals), then small iterations. It works when each test has a hypothesis from the message and awareness map, budget is set so each concept gets a fair read, results are judged on the business outcome rather than clicks, and platform delivery skew is acknowledged. It fails when six captions on the same photo count as six concepts, the algorithm's spend split is taken as a verdict, or winners are declared on a handful of conversions.
@@ -27,6 +31,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/creative-testing-guide.md](references/creative-testing-guide.md) for concept, variation and iteration layers, budget per read, outcome metrics, platform delivery and fatigue, and [references/creative-diagnostics-and-sprint-os.md](references/creative-diagnostics-and-sprint-os.md) for the Hook/Hold/CTR/CVR funnel-drop diagnostic matrix, weekly creative sprint OS (70/30 cadence, hit rate, naming taxonomy), and the Meta Blueprint Creative Learning Agenda.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Reeves's Penetration vs. Usage Pull rule, Starch Readership, Gallup Day-After Recall, Larry Kim's Unicorn vs. Donkey rule, and Dennis Yu's Dollar-a-Day 3x3 video protocol.
 
 1. **Read what ran.** From `inputs/`, list ads with spend, outcomes (cost per business outcome in the stated view) and how different they really are; count with [scripts/sum_by.py](scripts/sum_by.py). Say whether past tests compared concepts or only variations.
 2. **Concepts first.** Draft three to five distinct concepts from the Promise, Big idea, Proof stack and the awareness levels (for example a problem-aware comparison, a product-aware review, a how-it-works demo), each with a hypothesis.

@@ -5,6 +5,10 @@ metadata:
   section: "18 Experimentation"
   covers: "Growth process (Hacking Growth); Learning log / experiment repository"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Experiment log
 
 A learning log turns single tests into knowledge the team keeps. It works when every test is recorded with its hypothesis, design, dates, sample, result with uncertainty, validity notes, the insight, and the next step, including nulls and failures; when entries are searchable by page, audience and theme; and when it feeds the weekly growth process. It fails when only winners are written down, results are stored without the conditions they held under, a stopped-early test is recorded as a win, or one result becomes a rule for everything.

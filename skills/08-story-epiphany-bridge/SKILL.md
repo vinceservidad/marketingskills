@@ -5,6 +5,10 @@ metadata:
   section: "08 Message"
   covers: "Epiphany Bridge; Hero's Journey"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Story (Epiphany Bridge)
 
 People don't change their beliefs because they were told to. They change them when they relive the moment someone else changed theirs. The Epiphany Bridge tells the true story of how the founder or brand discovered the thing they now sell, so the buyer has the same epiphany. It only works if it is true, so this skill builds it from the real events and never invents them.
@@ -89,6 +93,10 @@ Then run [scripts/check_quotes.py](scripts/check_quotes.py) on the file you wrot
 - [ ] Without story material, no Story section was written and the questions file was saved.
 - [ ] Quotation marks hold only words copied exactly from the material.
 - [ ] Only `## Story` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Value-Charge Turn and Inciting-Incident Story Audit (Robert McKee).
 
 ## Principle and source
 

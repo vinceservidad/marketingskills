@@ -5,6 +5,10 @@ metadata:
   section: "02 Customer"
   covers: "Segmentation; STP"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Segmentation
 
 A niche you can describe precisely beats a market you cannot. Segments are only useful if they respond differently: to a different need, message, channel or price. This skill finds those groups in the evidence, chooses the one to win first, and names the ones to leave alone.
@@ -96,6 +100,10 @@ End with the **Principle, framework, source** block:
 - [ ] Quotation marks hold only words copied exactly from a source (no added or moved words). Paraphrases, inferences, labels and suggested questions go without quotation marks (use italics for a suggested question).
 - [ ] Positioning is left to `06-positioning-statement`, and offers and pricing to `07-offer-design`.
 - [ ] Only `## Segments` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Burrell & Proctor multicultural original-insight rule; Mitchell VALS psychographics; Robbin PRIZM geodemographics).
 
 ## Principle and source
 

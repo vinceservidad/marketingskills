@@ -30,9 +30,29 @@ Creative scripting and ABCD production rules live in `09-ad-creative` (`referenc
 
 **YouTube measurement fit (never blend conversion types):**
 - *Awareness:* Brand Lift (apply independent scrutiny and holdout verification; `17-incrementality`).
-- *Consideration:* Directional engaged-view and assisted-conversion signals (graded `C1-C2`, never causal proof).
+- *Consideration:* Directional engaged-view (5+ seconds active watch on YouTube) and assisted-conversion signals (graded `C1-C2`, never causal proof).
 - *Direct response:* Verified store or CRM conversions; never sum view-through and click-through conversions into one "incremental conversions" column.
+
+### YouTube Creator Partnerships & Partnership Ads Boost workflow
+
+Use creator videos across retail, B2B, lead gen, and complex/high-consideration offers; prioritize **audience alignment over raw follower count** (nano and micro creators perform well when their audience matches the ICP). Creator contracting and disclosure compliance stay in `11-influencer`; ABCD creative scripting stays in `09-ad-creative`.
+
+| Step | Google Ads workflow (*to confirm* current UI labels) | Operational rule & guardrail |
+| --- | --- | --- |
+| 1. Discover & source | `Tools > Shared Library > Creator Partnerships` (Gemini-assisted search across YouTube Partner Program; surfaces existing organic brand-mention videos, Creator Lists, Open Call briefs, and Creator Partnerships API) | Start with existing organic brand mentions or cast a wide net across multiple creators rather than betting on one creator. |
+| 2. Link & boost (Brand Partner Access) | Initiate linking handshake in Google Ads or inside the Demand Gen asset picker -> creator approves in YouTube Studio | Linked sponsored videos boost as co-branded **Partnership Ads** (brand logo + creator avatar, dual click targets on Shorts and In-stream) across **Demand Gen, Performance Max, Video Action, Video Reach, Video View, and App campaigns** (plus direct boosting of YouTube Shopping Affiliate videos in Demand Gen). |
+| 3. Brief & compliance | Share looser creative specs than owned media; disclose mandatory regulatory disclaimers upfront | A/B test evidence shows over-scripted briefs produce flat, identical videos; avoid heavy post-delivery edits that strip creator voice. Linked creator ads inherit all Google Ads policies (certifications, age-gating, disclaimers). |
+| 4. Report & build audiences | Unified organic + paid KPI reporting; creator-viewer custom audience segments | Evaluate with Brand Lift, Search Lift, and Conversion Lift rather than click-only metrics. Use creator-viewer segments for remarketing, lookalikes, and incrementality tests. Google reported **+20% average conversion lift** when adding creator assets to Demand Gen (aggregate platform benchmark, not an account forecast). |
+
+### Video enhancements and creative refresh discipline
+
+- **Video enhancements (Demand Gen):** Automated video resizing, shortening, and generation are reported by Google at **+16%+ YouTube conversion value lift at target ROI** (aggregate benchmark; verify per account). Audit AI-generated variants individually in asset reporting (keep or pause each variant) and use **Shareable Previews** for pre-launch brand QA.
+- **Refresh only on measured asset decline (never a fixed calendar):** Do not swap YouTube or Demand Gen creatives on a blanket schedule (such as every X weeks). Fatigue varies by format, inventory, and audience. Check **asset reporting** for a marked performance decline compared to when the asset was fresh at launch. Keep high-traffic winners running while layering new assets in gradually; remove/replace an asset only when hitting ad capacity AND the asset shows clear decline.
 
 ## Sources
 
-TikTok Business Help Center, LinkedIn Marketing Solutions Help (Matched Audiences and Targeting specifications), and Google Ads Help (About video ad formats; verify current specs with URL and date).
+- TikTok Business Help Center; LinkedIn Marketing Solutions Help (Matched Audiences and Targeting specifications); Google Ads Help (About video ad formats; Creator Partnerships / Partnership Ads; verify current specs with URL and date).
+- `@GoogleAds` (2026-04-22), *Why your Google Ads strategy needs the voice of YouTube Creators*: `https://www.youtube.com/watch?v=4uWQnNg9Mko`
+- `@GoogleAds` (2026-05-06), *On-brand, at scale: Driving performance with AI creative*: `https://www.youtube.com/watch?v=l-apt4Yb0aw`
+- `@GoogleAds` (2026-05-21), *Google Marketing Live 2026 in under 15 minutes*: `https://www.youtube.com/watch?v=HjMHj0uLI1k`
+- `@GoogleAds` (2026-10-01), *Demand Gen campaign creative, explained: asset variety, testing, and fatigue*: `https://www.youtube.com/watch?v=yz-ui2LSMtQ`

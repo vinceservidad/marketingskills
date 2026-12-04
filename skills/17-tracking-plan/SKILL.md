@@ -5,6 +5,10 @@ metadata:
   section: "17 Measurement"
   covers: "First-party data / CDP; Meta Conversions API / offline signal validation; Tracking plan / UTMs / server-side tracking"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Tracking plan
 
 A tracking plan says which events and fields the business records, where, with what names, and which system is the source of truth for each number. It works when every event maps to a business question, names and UTMs follow one convention, browser and server-side collection agree with the store or CRM, consent is respected, and defects are found by reconciling platform counts with the source system. It fails when tags are added because a tool suggests them, a pixel double-counts, UTMs are missing on owned links, or a platform's number is trusted over the order system. Platform setup steps change often and must be checked in current documentation.
@@ -15,13 +19,15 @@ Save the tracking plan as a Markdown file in `work/17-measurement/` when the req
 
 No context section is required: this skill works from the data in `inputs/`. The current setup, platform counts and the source system's counts in `inputs/` are the evidence; journey and value ladder context say what matters.
 - If present, also read `context/awareness.md` → Journey; `context/offer.md` → Value ladder, Price and model; tool lists, installation notes, platform-reported conversions, store or CRM exports, consent banner details and UTM examples in `inputs/`; any work in `work/17-measurement/` or `work/11-distribution/11-paid-search-*.md` and `11-paid-social-*.md`.
-- **No data:** Without a description of the current setup or any counts, write no file in `work/17-measurement/`; in your reply, ask for the list of tools, how each is installed, and one month of platform versus source-system counts (tell the user how to provide them — paste in chat or drop files in `inputs/`), and outline the planned events and UTM rules with every status marked *unknown*. A stop reply still ends with the **Principle, framework, source** block.
+- **No data:** Without a description of the current setup or any counts, write no file in `work/17-measurement/`; in your reply, ask for the list of tools, how each is installed, and one month of platform versus source-system counts (tell the user how to provide them: paste in chat or drop files in `inputs/`), and outline the planned events and UTM rules with every status marked *unknown*. A stop reply still ends with the **Principle, framework, source** block.
 
 ## Process
 
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/tracking-guide.md](references/tracking-guide.md) for event design, UTM conventions, browser and server-side collection, reconciliation, consent and first-party data; [references/google-data-manager-and-tag-gateway.md](references/google-data-manager-and-tag-gateway.md) when planning Google Ads first-party signal infrastructure (Data Manager CRM/offline imports, Google Tag Gateway first-party tagging, Enhanced Conversions and Consent Mode v2 rollout checks); and [references/signal-validation-and-offline-conversions.md](references/signal-validation-and-offline-conversions.md) for the 11-column source-to-business event map, Pixel + CAPI deduplication checks, and offline CRM conversion validation.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Brian Clifton's 6-point analytics data-quality and backend order reconciliation audit.
 
 1. **Business questions first.** List the questions measurement must answer (which channels bring subscribers who stay, where the checkout loses people), and map each to the events and fields needed.
 2. **Source of truth.** For each number (orders, revenue, subscribers, leads), name the system of record (store, billing, CRM) and treat platform numbers as that platform's view.

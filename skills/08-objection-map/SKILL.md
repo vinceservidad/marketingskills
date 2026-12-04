@@ -5,6 +5,10 @@ metadata:
   section: "08 Message"
   covers: "Objection map"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Objection map
 
 Every unanswered objection is a sale that waits or walks. The objection map pairs each evidenced reason not to buy with the belief that has to shift, the answer that shifts it, and the proof that makes the answer believable. Pages, emails, scripts and FAQs answer objections from this map, instead of improvising.
@@ -80,6 +84,10 @@ Then run [scripts/check_quotes.py](scripts/check_quotes.py) on the file you wrot
 - [ ] Objections that reveal offer, product or fit problems are routed out, not answered with copy.
 - [ ] Quotation marks hold only buyers' exact words. Proposed lines are in italics.
 - [ ] Only `## Objection map` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Stigma-Removal Permission Reframe (Shirley Polykoff) and REDUCE Catalyst Barrier-Removal Framework (Jonah Berger).
 
 ## Principle and source
 

@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Site architecture / internal linking"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Site architecture
 
 A site's structure decides which pages buyers can reach in a few clicks and which pages search engines treat as important. Good architecture groups pages by the problems buyers bring, puts a hub over each group, links pages the way a reader would move between them, and keeps every page that matters within easy reach. Bad architecture hides the best content behind a blog list, lets two pages fight for the same search, and changes URLs without redirects. Structure is designed from the pages that actually exist and the evidence of what buyers look for, never from a generic template.
@@ -94,6 +98,10 @@ End with the **Principle, framework, source** block:
 - [ ] Search-engine and CMS facts are cited with a dated official URL or marked *to confirm*.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Physical and Virtual SEO Siloing (Bruce Clay) and International URL Matrix / Site Migration Parity Checklist (Aleyda Solis).
 
 ## Principle and source
 

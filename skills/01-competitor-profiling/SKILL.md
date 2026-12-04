@@ -4,6 +4,10 @@ description: Profile competitors and the real alternatives, including doing noth
 metadata:
   section: "01 Market"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Competitor profiling
 
 Buyers don't compare you with the competitors you worry about; they compare you with what they would do instead. That includes the rival with the bigger ad budget, but also the spreadsheet, the office manager, the tax accountant they already have, and doing nothing. This skill builds the real alternative set from dated evidence and says where each alternative wins and loses. Positioning, pricing, sophistication and sales all read it.

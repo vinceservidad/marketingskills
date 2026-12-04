@@ -5,6 +5,10 @@ metadata:
   section: "02 Customer"
   covers: "Behavioral economics (Kahneman, Ariely); Belief mapping; Buyer psychology; Cialdini's principles; Life-Force 8 (Whitman)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Buyer psychology
 
 Decisions are made emotionally first and justified rationally after, and a sale is blocked by a belief more often than by a missing feature. This skill names the beliefs and objections that stop this buyer, from evidence, and the drivers that actually move them. That way the offer can remove the risk and the message can answer the belief, instead of applying every persuasion trick at once.
@@ -42,7 +46,7 @@ Decisions are made emotionally first and justified rationally after, and a sale 
    - **Price or value, trust, risk, fit, timing.**
 
    When a hesitation fits both a false-belief type and a practical type (fear of losing control is internal and also a risk), record both, such as Internal / risk.
-3. **Rank them.** Use frequency in the evidence × how often each one kills a deal. Separate what buyers say in public, which is often price, from what the evidence shows decided it, which is often trust, risk or category. Check deals lost on price against the ICP disqualifiers: if those buyers fall outside the ICP, say so, because the objection may be fit, not price.
+3. **Rank them.** Use frequency in the evidence × how often each one kills a deal. Separate what buyers say in public, which is often price, from what the evidence shows decided it, which is often trust, risk or category. Check deals lost on price against the ICP disqualifiers: if those buyers fall outside the ICP, say so, because the objection may be fit, not price. List them in rank order, highest first, and before calling any of them the biggest, check that the counts agree.
 4. **Name the belief that would flip it** and the proof it needs:
    - a demonstration;
    - a peer case;
@@ -109,6 +113,10 @@ End with the **Principle, framework, source** block:
 - [ ] No unmarked inference: any statement about buyers that the evidence does not state (a motive, a habit, a frequency word such as "often" or "most", which group an unlabelled review came from, a rate for a channel the notes don't give) carries `(assumption)` or is left out.
 - [ ] Quotation marks hold only words copied exactly from a source (no added or moved words). Paraphrases, inferences, labels and suggested questions go without quotation marks (use italics for a suggested question).
 - [ ] Only `## Beliefs, objections and drivers` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Howard & Sheth problem-solving modes; Maslow altitude match; Petty & Cacioppo ELM; Wolf Emotional Targeting).
 
 ## Principle and source
 

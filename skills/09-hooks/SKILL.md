@@ -5,6 +5,10 @@ metadata:
   section: "09 Creative Strategy"
   covers: "Hook"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Hooks
 
 The hook decides whether the rest of the ad or post exists: if the first line or the first three seconds don't earn attention, nothing after them is seen. A good hook speaks to one person at their awareness level, in words they would use, and makes a promise the rest of the piece can keep. A hook that lies to stop the scroll buys a view and loses the viewer.

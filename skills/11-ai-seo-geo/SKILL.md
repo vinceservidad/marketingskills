@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "AI search / GEO (generative engine optimization)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # AI search and GEO
 
 When a buyer asks an AI assistant "who should I use for this?", the answer names a few options and cites a few sources. The job is to make the business easy to find, easy to describe correctly and easy to corroborate: crawlers that serve answers can reach the pages, the business is described the same way everywhere, its pages state specific facts it can stand behind, and the third-party sources the assistants already cite know it exists. Nobody controls an AI answer. A plan that promises placement, games answers with fake reviews or planted forum posts, or blocks the crawlers that serve search to stop training, does harm.
@@ -99,6 +103,10 @@ End with the **Principle, framework, source** block:
 - [ ] `llms.txt` and readiness checks are labelled hygiene, not citation levers, unless an engine's documentation is cited.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Zero-Click SERP and On-SERP Brand Presence Strategy (Rand Fishkin).
 
 ## Principle and source
 

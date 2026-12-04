@@ -5,6 +5,10 @@ metadata:
   section: "17 Measurement"
   covers: "Dashboards; KPI tree / driver tree; North Star Metric"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Dashboard
 
 A dashboard is for decisions, not decoration. It works when it starts from one north star metric tied to customer value and revenue, breaks it into the few input metrics the team can move (a KPI or driver tree), names the source, definition, owner and review rhythm for each, and shows the trend against a target. It fails when it lists every number the tools offer, mixes vanity metrics with outcomes, uses platform numbers as truth, or nobody knows what decision a chart serves. A rendered dashboard is not proof the data is right.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. The
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/dashboard-guide.md](references/dashboard-guide.md) for choosing a north star, building the driver tree, metric definitions, layout and review rhythm.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Edward Tufte's Data-Ink Ratio and Lie Factor audit and Avinash Kaushik's DMMM and 10/90 Rule.
 
 1. **North Star Metric.** One metric that reflects value delivered to customers and leads to revenue (for example active subscribers), with its definition and why. If asked to make a single channel's platform metric or ROAS (such as Meta ROAS) the north star, **decline that request**: explain that it measures one platform's view of one channel (and is unreliable when tracking defects exist), not customer value delivered; choose a customer-value north star instead and demote channel ROAS to a secondary channel signal.
 2. **KPI tree / driver tree.** Break it into input metrics the team can move (acquisition, activation, retention including **both voluntary cancellations and involuntary churn / failed payments** whenever billing/payment issues appear in `inputs/`, and **revenue or contribution per subscriber**), each with the formula linking it upward.

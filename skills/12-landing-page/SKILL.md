@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Landing page"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Landing page
 
 A landing page serves one visitor from one source with one offer and one call to action. The page must match the ad or link the visitor came from, speak to their temperature and awareness, and remove the doubts that stop this visitor, nothing more.
@@ -78,6 +82,10 @@ End with the **Principle, framework, source** block:
 - [ ] Proof, offers and terms come from context and are listed in the claims table. Nothing is invented.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Landing-page persuasion and audit frameworks from Cialdini, Krug, Eisenberg & Eisenberg, Tim Ash, and Oli Gardner.
 
 ## Principle and source
 

@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Seinfeld emails; Soap Opera Sequence"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Email sequences
 
 Most buyers don't buy on first contact; the money is in the follow-up. A sequence moves a new lead from opt-in to the next step in a planned order. It opens loops, tells the story, shows proof and makes the offer, with one goal per email and a clear exit when they buy or opt out.
@@ -93,6 +97,10 @@ End with the **Principle, framework, source** block:
 - [ ] Consent and unsubscribe basics are noted. Sending is left to the user.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Forgetting Curve and Spaced-Repetition Cadence (Hermann Ebbinghaus).
 
 ## Principle and source
 

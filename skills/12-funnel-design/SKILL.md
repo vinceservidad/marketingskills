@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "AARRR / Pirate metrics; Application funnel; Bowtie funnel; Customer Value Optimization; Funnel hacking; Funnel types (Brunson); Quiz funnel; TOFU / MOFU / BOFU"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Funnel design
 
 A funnel is the offer sequence laid out in time: the value ladder on a timeline. Every step has one job and one call to action, and earns the next step. Cold traffic needs fewer, gentler steps; high-ticket offers need more. The money is in the follow-up, because most buyers don't buy on first contact.
@@ -94,6 +98,10 @@ End with the **Principle, framework, source** block:
 - [ ] Back end and follow-up are included, not only the first purchase. Relevant ladder branches are included or explicitly deferred with a reason; unresolved terms remain holds.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): One-Step vs Two-Step Direct-Response Funnel Rule (Richard Benson).
 
 ## Principle and source
 

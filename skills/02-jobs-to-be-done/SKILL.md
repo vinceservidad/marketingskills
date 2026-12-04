@@ -5,6 +5,10 @@ metadata:
   section: "02 Customer"
   covers: "Before–After grid; Jobs to Be Done"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Jobs to be done
 
 People don't buy products; they hire them to make progress in a specific situation. A job explains why a buyer switched, what they compared, and what "better" means to them. That is what the awareness map, the offer and every headline need, and why demographics alone mislead.
@@ -91,6 +95,10 @@ End with the **Principle, framework, source** block:
 - [ ] Quotation marks hold only words copied exactly from a source (no added or moved words). Paraphrases, inferences, labels and suggested questions go without quotation marks (use italics for a suggested question).
 - [ ] Desired outcomes are measurable and ranked from evidence, not opinion.
 - [ ] Only `## Jobs to be done` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Ulwick ODI Opportunity Algorithm and 8-Step Job Map; Indi Young Mental Model Diagrams).
 
 ## Principle and source
 

@@ -5,6 +5,10 @@ metadata:
   section: "04 Product"
   covers: "4Ps (McCarthy); 7Ps (services mix); Five Product Levels and 4Cs (Kotler); Kano model; Lean Startup / MVP; Product–market fit; Sean Ellis PMF test"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # PMF check
 
 Fit is measured by retention and word of mouth, not by sales. Sales can be bought; customers who stay, who would be very disappointed to lose the product and who bring others cannot. This skill reads that evidence segment by segment, checks the product delivers the result it promises, and says where fit is strong, partial, absent or unknown, so marketing is pointed at customers the product already wins and is not used to speed up the refunds.
@@ -117,6 +121,10 @@ End with the **Principle, framework, source** block:
 - [ ] No score, rate or benchmark is invented; without evidence, the file is a plan with no numbers.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbook (Rogers Diffusion Adoption Attributes diagnostic).
 
 ## Principle and source
 

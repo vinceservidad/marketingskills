@@ -5,6 +5,10 @@ metadata:
   section: "05 Brand"
   covers: "Binet & Field (60/40); Brand archetypes; Brand equity model (Aaker); Brand key / brand pyramid; CBBE pyramid (Keller); Founder-led / personal brand; Golden Circle; Purple Cow and Smallest Viable Market (Godin); Share of voice; Sponsorships; StoryBrand; Thought leadership"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Brand foundation
 
 A brand is what buyers remember when the ad is over, and whether they think of you when the need arrives. A brand foundation decides, on one page, what the business stands for, what it promises, how it behaves and which buying situations it must come to mind in. Everything later (assets, voice, names, copy) is built on it. A foundation is only useful if it is true: the promise is one the offer keeps, the values show in what the business already does, and the story is the founder's real one.
@@ -107,6 +111,10 @@ End with the **Principle, framework, source** block:
 - [ ] Category entry points come from evidenced buying situations. No budget split, share of voice or competitor fact is invented.
 - [ ] No unmarked inference. Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] Only `## Brand foundation` changed. It has Status, Evidence and Method lines, and the change log has a line for this write. `positioning.md` is untouched.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Schmitt SEMs; Aaker & Olins Brand Architecture; J. Aaker Brand Personality; Fournier BRQ; Kapferer Identity Prism; Holt Cultural Branding; Bullmore Bird's Nest; Knight Core-Practitioner Halo).
 
 ## Principle and source
 

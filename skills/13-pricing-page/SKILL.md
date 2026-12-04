@@ -5,6 +5,10 @@ metadata:
   section: "13 Conversion"
   covers: "Pricing page design"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Pricing page
 
 A pricing page turns a price that is already decided into a choice the buyer can make with confidence. It shows the plans or bands clearly, anchors them against the right alternative, says what each includes, removes the risk, answers the price objections, and gives one next step. It publishes nothing the owner hasn't decided: no new tiers, decoys, discounts, annual deals or guarantees. Pricing decisions belong to `07-pricing`; this skill presents them, and changes nothing live.
@@ -34,10 +38,12 @@ For the named methods this skill owns, see [references/methods.md](references/me
 
 Use [references/pricing-page-anatomy.md](references/pricing-page-anatomy.md) for the sections, anchoring and decoy rules, and what may be published.
 
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
+
 1. **Sort what may be published.** From Price and model and the rest of `offer.md`, list each price, plan, term, inclusion, guarantee and incentive as *decided* (drafted or confirmed with a source), *assumption or proposed* (marked so in `offer.md`), or *not decided*. Only decided items go on the page; the rest go under Open questions. Say that drafted prices are recommendations until the owner confirms them.
 2. **Decide what the page must do.** Let the buyer choose a plan and buy, or choose a band and book a call. Showing prices versus *contact us* is the owner's decision: give the evidence for each (price questions, lost-on-price counts, how the price is set before a call) and recommend.
 3. **Lay out the plans:** order, the value metric in the buyer's words (why the price differs: revenue band, bags, seats), what each includes from the Core offer, and a recommended plan only if evidence shows which one fits most buyers. No new tier, no decoy that the business would not sell honestly.
-4. **Anchor honestly:** against the alternative named in Price and model (a hire, a higher-priced option, the cost of the problem), with sourced figures only. No invented "was" prices or competitor prices.
+4. **Anchor honestly:** against the alternative named in Price and model (a hire, a higher-priced option, the cost of the problem), using the anchor figure or problem cost stated in `offer.md` (sourced to `offer.md`). Do not invent "was" prices or unsourced competitor prices.
 5. **Comparison and inclusions:** a short table of what each plan includes, with proposed items left out.
 6. **Risk reversal:** the guarantee exactly as `offer.md` states it and with its status, marked *owner to approve wording before publishing* unless confirmed; cancellation and renewal terms that exist today. Proposed clauses (for example an automatic refund rule not yet built) are held.
 7. **FAQ:** the price and risk objections from the Objection map or Beliefs, answered only with what is true now.

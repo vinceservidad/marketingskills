@@ -5,6 +5,10 @@ metadata:
   section: "09 Creative Strategy"
   covers: "Angle; Angle matrix; Guerrilla marketing; Memes / culture-jacking"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Angle matrix
 
 The angle is the strategy; the ad is only its execution. One offer has many angles: the pain it ends, the desire it serves, the fear it removes, the enemy it opposes, the mechanism that makes it work, the proof that it does. An angle matrix lays the angles out against the buyer's awareness level and the format that carries them, so each cell is a distinct test, and shows which cells the evidence can support today.
@@ -88,6 +92,10 @@ End with the **Principle, framework, source** block:
 - [ ] Guerrilla or meme angles, if any, carry a brand, rights and sensitivity check.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Ideation and angle frameworks from Osborn & Eberle (SCAMPER), Young, Gossage, Goodby, Goldenberg/Mazursky/Solomon, Wallas, Koestler, Fallon & Senn, Backer, and Reinhard.
 
 ## Principle and source
 

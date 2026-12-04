@@ -5,9 +5,15 @@ metadata:
   section: "05 Brand"
   covers: "Crisis communications; Reputation management"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Reputation
 
 Reputation is what people say about the brand when it isn't in the room, and it follows behaviour more than words. Managing it is a loop: listen in the places buyers talk, triage what you hear, reply well, fix the cause, and learn. A crisis is the same loop under time pressure, where the order matters: facts first, the people affected before the public, legal review alongside the words, and only statements the business can stand behind later.
+
+When the material is present, write the Reputation section and save the drafts file. Creating these drafts is part of the task, including requests worded as a question; nothing is posted or sent. Complete the files and their checks before replying with their paths.
 
 ## Needs (read before writing)
 
@@ -39,7 +45,7 @@ Use [references/reputation-playbook.md](references/reputation-playbook.md).
    - **Crisis type and responsibility:** victim, accident, or preventable. A preventable incident needs a *rebuild* response (accept responsibility, apologise, correct, compensate where the owner decides), not denial or diminishing.
    - **Order:** stop the harm and preserve records; tell the directly affected parties privately before any public statement; get legal and insurance review in parallel for anything touching personal or financial data, safety, contracts or regulation (this skill does not decide legal obligations); name who approves every statement.
    - **Private messages drafted too:** write the actual wording, for the owner to approve, of every private message the order calls for: to each directly affected party, and to anyone who received something in error (asking them to delete it, not to forward it, and to confirm). A step that says *ask them to* without draft wording is incomplete.
-   - **Holding statement:** what happened (confirmed only), what we are doing, what affected people should do, when the next update comes. Set an update cadence and keep it.
+   - **Holding statement:** what happened (confirmed only), what we are doing, what affected people should do, when the next update comes. Set an update cadence and keep it. Every public statement you draft, including a short version for urgent use, gives the time of the next update and is marked as a draft not to post until the owner approves.
    - **After-action:** a review of what failed and the fix, without hindsight bias.
 8. **Approval.** Every reply and statement is a draft for the owner. Nothing is posted, sent or published by this skill.
 9. **Check before saving.** Re-read the draft against the Checks and fix any failure. Run the quote check below.
@@ -97,6 +103,10 @@ End with the **Principle, framework, source** block:
 - [ ] Every reply and statement is marked as a draft needing the owner's approval; nothing is posted or sent.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean. No unmarked inference.
 - [ ] Only `## Reputation` changed in `context/`. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Lee radical-transparency fact sheet; Page action-before-messaging audit; Hill proactive issues radar; Burson safety-first crisis triage).
 
 ## Principle and source
 

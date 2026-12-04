@@ -5,6 +5,10 @@ metadata:
   section: "17 Measurement"
   covers: "CAC / LTV / payback; Lead-to-revenue cohorts; MER; ROAS; Unit economics"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Unit economics
 
 Unit economics says whether each customer makes money and how fast. It works when contribution margin is built from real costs, LTV uses retention the business has observed (and says how far it extrapolates), CAC uses the source system's customer count, payback is in the business's own billing periods, and blended and channel views are kept apart. It fails when LTV is revenue times a guessed lifetime, platform ROAS is the profit test, discounts and refunds are double counted, or "profit" is used without saying which costs are in it.
@@ -26,6 +30,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/unit-economics-guide.md](references/unit-economics-guide.md) for contribution margin, CAC, LTV with observed retention, payback, MER, break-even ROAS and their traps, and [references/cohort-ltv-and-lead-revenue.md](references/cohort-ltv-and-lead-revenue.md) for fixed acquisition-month cohort LTV, billing-period payback discipline, and B2B lead-to-revenue cohorts with open pipeline share.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Peter Fader's non-contractual CLV (BTYD) and customer heterogeneity allocation playbook.
 
 1. **Contribution margin per order.** Price minus variable costs (product, fulfilment, shipping, payment fees, refunds if not already in net revenue), with each input labelled *observed*, *owner's estimate* or *calculated*. Name the profit level (contribution margin before marketing, after marketing).
 2. **Retention and LTV.** Use observed retention from cohorts; compute contribution per customer over the observed window first, then any extrapolation as a labelled scenario. Never revenue × a guessed lifetime.

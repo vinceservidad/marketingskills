@@ -5,6 +5,10 @@ metadata:
   section: "03 Awareness"
   covers: "Traffic temperature"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Traffic temperature
 
 Cold traffic doesn't know you, warm traffic knows you, and hot traffic is ready to buy. The same page cannot serve all three. Sending cold strangers to a "book a call" page wastes the click; sending hot referrals through a free guide wastes the sale. This skill gives each source a temperature and the page, offer and call to action that fit it.

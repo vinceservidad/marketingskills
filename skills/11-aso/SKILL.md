@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "App Store Optimization (ASO)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # ASO
 
 An app store listing has two jobs: be found for the searches the buyer makes, and turn a page view into a download. App Store Optimization works when the name, subtitle and keywords match real search terms, the screenshots show the job the app does in the first two frames, ratings are earned and answered, and the work is judged on downloads that become active users or customers. It fails when the listing chases a broad term the app can't win, claims rankings it doesn't have, shows a login screen first, or asks for ratings at the wrong moment.

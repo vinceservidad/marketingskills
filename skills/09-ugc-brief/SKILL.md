@@ -5,6 +5,10 @@ metadata:
   section: "09 Creative Strategy"
   covers: "UGC"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # UGC brief
 
 UGC works because it is a real person's real experience, filmed the way people film for each other. The brief's job is to point the creator at the moments and words that matter to buyers (from voice of customer) and to the claims that are off-limits, then get out of the way. A UGC brief that scripts a testimonial for someone who hasn't used the product is a fake review, whatever it looks like.

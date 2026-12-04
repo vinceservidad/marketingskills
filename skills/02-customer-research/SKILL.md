@@ -5,6 +5,10 @@ metadata:
   section: "02 Customer"
   covers: "Customer interviews (Mom Test); Surveys (market research)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Customer research
 
 People buy to move from a current state to a desired state. This skill finds out, from what customers did rather than what they predict, what that move looks like, what they tried before, and what made them act. Everything downstream reads its four sections: segments, ICP, jobs, awareness and the offer.
@@ -58,7 +62,7 @@ People buy to move from a current state to a desired state. This skill finds out
 **Without evidence (plan):**
 
 Write the research plan from [references/interview-guide.md](references/interview-guide.md). It has five parts:
-- who to recruit, and how many;
+- who to recruit, and how many (include both people who recently paid for an alternative and the founder's hypothesised group so the belief is tested directly);
 - a screener;
 - a Mom Test interview guide about past behaviour;
 - an optional survey, only once 30 or more customers exist;
@@ -116,6 +120,10 @@ End with the **Principle, framework, source** block:
 - [ ] Quotes are verbatim with a source; no names or personal data.
 - [ ] Without evidence, no context section was written. The plan's questions ask about specific past events, not opinions about the future or the product.
 - [ ] Only the four owned sections changed. Each has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Moesta Switch Interviews; Dichter depth/projective methods; Zaltman ZMET; Merton focus groups; Hall Just Enough Research; Blank Customer Development).
 
 ## Principle and source
 

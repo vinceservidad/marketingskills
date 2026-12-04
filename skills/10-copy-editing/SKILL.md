@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "4Cs; Bucket brigade; Copy editing; Damaging admission; Future pacing; Slippery slide (Sugarman)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Copy editing
 
 Write first, edit ruthlessly: cut every word that doesn't earn its place, and replace adjectives with specifics. Editing improves how the copy says something. It doesn't change what the business offers, and it never makes a claim stronger than the proof allows.
@@ -67,6 +71,11 @@ Reply with the file path, the key choice made (structure, angle or level) and wh
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
 - [ ] The reply (not just the file) ends with the **Principle / Framework / Source** block, after the still-missing list.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Line-editing and readability gates from Lampropoulos, Flesch, Gunning, Orwell, Zinsser, and Walter Dill Scott.
+- [references/anti-ai-slop-guide.md](references/anti-ai-slop-guide.md): Anti-AI slop structural audit (WikiProject AI Cleanup, Willison, Paul Graham spoken-voice and false-positive guardrail, Frankfurt truth test, classical plain-writing roots).
 
 ## Principle and source
 

@@ -5,6 +5,10 @@ metadata:
   section: "07 Offer"
   covers: "Continuity / subscription; Tripwire; Value Ladder"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Value ladder
 
 A value ladder gives buyers a path of increasing value and price. Free value earns attention, a low-ticket offer turns a stranger into a customer, the core offer delivers the result, a high-ticket offer serves those who want more, and continuity keeps the relationship. Each step needs a job and a trigger that moves people up. Steps nobody climbs are clutter.
@@ -83,6 +87,10 @@ End with the **Principle, framework, source** block:
 - [ ] No price, conversion rate or demand figure is invented. Inferences carry `(assumption)`.
 - [ ] Quotation marks hold only words copied exactly from a source. Job and trigger cells have none.
 - [ ] Only `## Value ladder` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbook (Wedgwood Prestige-Anchor Trickle-Down / Flagship Halo Tiering).
 
 ## Principle and source
 

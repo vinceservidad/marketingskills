@@ -5,6 +5,10 @@ metadata:
   section: "16 Referral and Community"
   covers: "Case studies; Testimonials"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Testimonials and case studies
 
 A testimonial or case study is a customer's own account of the change: where they were, what they doubted, what happened, and the specific result. It persuades when it is true, specific, in the customer's words, aimed at the objection buyers have, and published with permission. It fails when the business writes it for the customer, results are rounded up or uncheckable, the customer is named without consent, or the story answers a doubt nobody has. Proof in copy is chosen in `08-proof-stack`; this skill collects it.

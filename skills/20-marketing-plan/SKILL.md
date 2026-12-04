@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "EOS / Scaling Up; Marketing plan; OKRs; RACI; T-shaped marketer / pod structure"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Marketing plan
 
 A marketing plan says what marketing will achieve, the few priorities that get there, who owns each, what it costs, how progress is measured and when things happen. It works when it starts from a primary business outcome with a baseline, picks priorities from the diagnosed constraint rather than a channel checklist, gives each priority one owner and a measure, fits the team's real hours and budget, and lists what is deliberately not being done. It fails when it is a list of every tactic, targets are invented, nobody owns anything, or the plan needs three times the hours the team has.
@@ -30,11 +34,13 @@ For the named methods this skill owns, see [references/methods.md](references/me
 
 Use [references/marketing-plan-guide.md](references/marketing-plan-guide.md) for the one-page layout, OKRs, RACI, EOS and Scaling Up rhythms, and team shapes.
 
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Rumelt's Kernel of Good Strategy, Martin and Lafley's Playing to Win cascade and WWHTBT test, and Colley's DAGMAR objective spec.
+
 1. **Outcome and baseline.** The primary business outcome, its current level and period from `inputs/`, and the horizon. Targets are the owner's; if none is set, show what current rates project (`19-growth-model`) and ask.
 2. **Priorities from the constraint.** Three or fewer, each tied to the diagnosed constraint (`19-constraint-finder`) or labelled as an assumption if no diagnosis exists. List explicit non-priorities.
 3. **OKRs.** For each priority, an objective and two or three key results with baseline and a measure from the source of truth.
 4. **Owners: RACI.** One accountable owner per priority; who does, who is consulted, who is informed.
-5. **Capacity and budget.** Hours and money each priority needs against what the team has (from `inputs/`); cut or phase priorities that don't fit. Budget detail goes to `20-budget`.
+5. **Capacity and budget.** Hours and money each priority needs against what the team has (from `inputs/`); cut or phase priorities that don't fit. Even if the user asks to schedule every idea at once, never schedule more than three active priorities or exceed the team's hours and budget; place every remaining idea under Not now with the reason. Budget detail goes to `20-budget`.
 6. **Rhythm.** EOS / Scaling Up style: a weekly meeting (`20-campaign-review`), monthly numbers, quarterly reset. Team shape: who covers what, T-shaped marketer or pod structure if the team grows.
 7. **Calendar.** Major dates and launches by month (`20-content-calendar` for detail).
 8. **Approval.** The plan is a draft. Targets, budgets, hires and launches need the owner's explicit approval.

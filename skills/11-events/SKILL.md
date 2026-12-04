@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Events, trade shows and speaking"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Events
 
 Events put the business in a room with buyers. They work when the room holds the ICP, the business has a reason for those buyers to talk to it (a talk, a useful session, a specific offer), conversations are booked before and during the event, and the follow-up happens within days. They fail when a booth is bought on the organiser's attendance figure, the goal is badge scans, nobody plans the follow-up, or the cost is never compared with what else the money could do. Speaking and small hosted events are often cheaper and better than a booth.
@@ -31,7 +35,7 @@ Use [references/events-guide.md](references/events-guide.md) for event types, th
 1. **Outcome.** Name what the event must produce (qualified conversations, booked calls, clients) and the count that would make it worth repeating, from the business's own deal value and capacity. Badge scans and booth visits are signals.
 2. **Options.** List each event or format in `inputs/` (booth, sponsorship, speaking slot, attending, a small hosted event, a co-hosted event) with dates, deadlines and costs. Never invent an event, its date or its audience.
 3. **Fit test.** For each: evidence that the ICP attends (the organiser's figure labelled as their claim; ask for attendee breakdown by role, company size and location), the share likely to fit, and conflicts with capacity or blocked weeks.
-4. **Cost per conversation.** Compute the full cost (fees, travel, materials, staff days) and the conversations needed to justify it with the arithmetic shown, labelled *calculated* and built on stated assumptions. Compare options on this, and against the cheapest fit option (speaking, attending, a meetup).
+4. **Cost per conversation.** Compute the full cost (fees, travel, materials, staff days). Cost every staff day at a stated day rate; when none is given, mark the rate as unknown, ask for it, and show the cost with the fee alone and with staff days, never leaving staff time out and the conversations needed to justify it with the arithmetic shown, labelled *calculated* and built on stated assumptions. Compare options on this, and against the cheapest fit option (speaking, attending, a meetup).
 5. **Before.** A reason to talk (a talk, a useful resource that exists, a short diagnostic), outreach to booked meetings with attendees who fit (only through channels the organiser allows), and roles.
 6. **During.** What staff do, how conversations are qualified against the ICP, how notes are captured, and what is booked on the spot.
 7. **After.** Follow-up within days, by priority, with the next step; contacts collected at the event are used only as the attendee agreed.

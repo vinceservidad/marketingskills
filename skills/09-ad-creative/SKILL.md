@@ -5,6 +5,10 @@ metadata:
   section: "09 Creative Strategy"
   covers: "Hook–Story–Offer; Meta Andromeda / creative diversity; Meta Reels creative essentials; Native advertising; Visual hierarchy"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Ad creative
 
 An ad has three parts: the hook that stops the scroll, the story that makes the viewer care, and the offer that tells them what to do. A concept is one way into the message, built from those three parts; a variation changes one element of a concept; an iteration is the next round, built from what the last round taught. Native ads borrow the look and feel of the feed they sit in, so they get watched before they get judged.
@@ -99,6 +103,10 @@ End with the **Principle, framework, source** block:
 - [ ] Platform formats, specs and policies are cited with a dated first-party source or marked *to confirm*.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Creative craft and concepting frameworks from Ogilvy, Lois, Trott, Sullivan, Krugman, Wood, Glaser, Heath, Barry, Felton, Pricken, Harrison, and Iezzi.
 
 ## Principle and source
 

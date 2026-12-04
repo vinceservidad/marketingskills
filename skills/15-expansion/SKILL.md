@@ -5,6 +5,10 @@ metadata:
   section: "15 Retention"
   covers: "Account management (B2B); Expansion playbook (upsell / cross-sell)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Expansion
 
 Expansion grows revenue from customers who are already getting value: a higher tier, an added service, more seats. It works when the offer matches a need the customer has shown (a question they asked, growth in usage, a new problem), the timing follows a success rather than a renewal threat, the next offer exists and can be delivered, and the result is counted in net revenue retained. It fails when everyone is pushed the same upsell, an offer with no price or capacity is sold, or expansion targets customers who are not yet getting the core value.

@@ -5,6 +5,10 @@ metadata:
   section: "14 Sales"
   covers: "BANT; Lead scoring"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Lead scoring
 
 Lead scoring decides which leads get a person's time first. It works when fit (is this account the ICP?) and intent (are they acting like a buyer now?) are scored separately from evidence, the weights come from which leads actually became clients, disqualifiers override points, and each band has a clear next step. It fails when points are invented, every download counts as intent, a high score can't override a misfit, or the model is never checked against outcomes. BANT is a quick qualification check, not the whole model.

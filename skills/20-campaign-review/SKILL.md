@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "Post-mortem / campaign review; Weekly growth meeting"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Campaign review
 
 A campaign review compares what was planned with what happened, finds why, and decides what to keep, change or stop, so the next campaign is better. It works when the goal and result are stated with numbers from the source of truth, the timeline shows where things slipped, causes are separated from guesses, it is blameless (process, not people), and each lesson becomes an owned action or a change to an SOP. A weekly growth meeting keeps this rhythm going. It fails when it lists feelings, blames people, judges on platform metrics alone, or produces lessons nobody acts on.
@@ -23,9 +27,11 @@ For the named methods this skill owns, see [references/methods.md](references/me
 
 Use [references/campaign-review-guide.md](references/campaign-review-guide.md) for the post-mortem structure, timeline, cause analysis, blameless language and the weekly growth meeting agenda.
 
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Ed Mayer's 40/40/20 triage rule and James Hurman's Creative Effectiveness Ladder and Creative Commitment audit.
+
 1. **Goal versus result.** The goal as set, the result from the source of truth, the gap; computed with [scripts/sum_by.py](scripts/sum_by.py) where needed.
 2. **Timeline.** Planned versus actual dates for each step; where it slipped.
-3. **What happened and why.** Observed facts first, then only causal links explicitly stated in `inputs/` (e.g. page live before stock causing refunds, or unready photos causing email delay) — never label inferred process gaps (such as no checklist or no gating) as proven unless `inputs/` explicitly states them — then every inferred gap or unproven explanation (such as missing checks, promo volume, paid spend, season or product mix) as a labelled guess `(assumption)`; process, not people.
+3. **What happened and why.** Observed facts first, then only causal links explicitly stated in `inputs/` (e.g. page live before stock causing refunds, or unready photos causing email delay); never label inferred process gaps (such as no checklist or no gating) as proven unless `inputs/` explicitly states them. List every inferred gap or unproven explanation (such as missing checks, promo volume, paid spend, season or product mix) as a labelled guess `(assumption)`; process, not people.
 4. **Keep, change, stop.** Each with the evidence and an owner.
 5. **Actions.** Each lesson becomes an action with owner and date, an SOP change (`20-sops`) or a test (`18-hypothesis`); learning goes to `18-experiment-log` where it was a test.
 6. **Weekly growth meeting.** A short agenda: numbers against plan, last week's actions, what shipped and what it did, blockers, next week's priorities.

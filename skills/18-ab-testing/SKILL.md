@@ -5,6 +5,10 @@ metadata:
   section: "18 Experimentation"
   covers: "A/B testing; Beat-the-control testing (Bencivenga); Keyed-ad testing (Hopkins); Multivariate testing; Sequential / Bayesian testing"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # A/B testing
 
 An A/B test compares two versions on the same traffic at the same time so the difference can be credited to the change. It works when one change is tested against one primary metric, the sample size and duration are set from the baseline and the smallest effect worth acting on, the decision rule is written before launch, and the test runs to its planned end through full weekly cycles. It fails when tests are stopped the moment a tool says "winning", several metrics are checked until one looks good, traffic is too small to detect the effect, or a result from one season is treated as permanent.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. Bas
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/ab-testing-guide.md](references/ab-testing-guide.md) for sample size, duration, decision rules, peeking, sequential and Bayesian options, and multivariate tests, and [references/testing-classics.md](references/testing-classics.md) for Hopkins's keyed-ad tracking and Bencivenga's beat-the-control testing discipline.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Ron Kohavi's trustworthy experimentation suite (OEC, SRM, guardrails, Twyman's Law) and Lukas Vermeer's CUPED variance reduction and maturity gate.
 
 1. **One change, one metric.** Name the change, the audience and page, the primary metric (with its denominator) and guardrail metrics (for example refunds, cancellations).
 2. **Sample size.** From the baseline rate and the minimum detectable effect worth acting on, compute visitors per arm with [scripts/sample_size.py](scripts/sample_size.py) (`python3 <this skill's folder>/scripts/sample_size.py <baseline> <relative_mde>`), then duration from daily traffic, rounded up to whole weeks. If it takes too long, say so and propose a bigger change, a higher-traffic step or another method.

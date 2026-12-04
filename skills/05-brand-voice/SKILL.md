@@ -4,6 +4,10 @@ description: Define the brand voice, tone by context, and words to use and avoid
 metadata:
   section: "05 Brand"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Brand voice
 
 Voice is the brand's personality in words: it stays the same everywhere. Tone is how that voice adjusts to the moment: a sales page, a support reply and an apology for a mistake sound like the same person in different moods. A voice is useful when a new writer can pick it up and sound right without asking, so it needs concrete rules, words, and before-and-after examples from the business's real copy, not adjectives.
@@ -87,6 +91,10 @@ End with the **Principle, framework, source** block:
 - [ ] Rewrites change wording only: no new claims, numbers, guarantees, response times, offers, processes or next steps; anything needed but unsourced is a bracketed placeholder for the owner.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean. No unmarked inference.
 - [ ] Only `## Voice` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbooks (Robinson conversational dialogue test; Riney understated authority rule; Cluetrain human-voice audit).
 
 ## Principle and source
 

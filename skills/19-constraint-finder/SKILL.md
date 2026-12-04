@@ -5,6 +5,10 @@ metadata:
   section: "19 Growth"
   covers: "Growth stages (validate → optimize); Theory of Constraints"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Constraint finder
 
 Growth is limited by whatever is scarcest right now: demand, conversion, retention, delivery capacity, cash or the team's time. Finding it stops effort going into steps that won't move the total. It works when the business is placed in its growth stage (validating, then repeating, then optimizing, then expanding), each candidate constraint is checked against numbers from the same period, and the diagnosis says plainly when two limits bind together or the evidence can't separate them. It fails when the constraint is whatever the owner already wanted to fix, a generic funnel checklist replaces the numbers, or a scaling plan is written while customers leave as fast as they arrive.

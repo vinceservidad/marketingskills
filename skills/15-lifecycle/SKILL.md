@@ -5,6 +5,10 @@ metadata:
   section: "15 Retention"
   covers: "Customer marketing; Lifecycle marketing; Push notifications; RFM; Win-back"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Lifecycle marketing
 
 Lifecycle marketing sends the right message at each stage of a customer's life: welcome, first use, repeat, at risk, lapsed, won back. It works when each flow is triggered by a real event or stage, answers what the customer needs then, sells only what the customer is ready for, respects consent per channel, and is judged on retention and revenue per customer against a holdout or baseline. It fails when every customer gets the same broadcast, flows are built because the tool has templates, win-backs lead with discounts by default, or opens are the result. This skill maps the flows; writing each message goes to `10-email-copy`, and acquisition sequences to `12-email-sequences`.
@@ -28,6 +32,8 @@ Required (drafted or confirmed, with content):
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/lifecycle-guide.md](references/lifecycle-guide.md) for stages and flows, RFM, channel choice, win-back and how to measure with a holdout.
+
+- Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
 
 1. **Stages from evidence.** Define the stages (new, active, repeat, at risk, lapsed, won back) with rules the data can apply, and count customers in each from `inputs/` with [scripts/tally.py](scripts/tally.py) or [scripts/sum_by.py](scripts/sum_by.py). Include pause, skip, failed-payment, complaint/low-NPS, and product-buildup (too-much-product) signals inside the **at risk** rule with their counts rather than bundling them into healthy active. Where order data allows, segment by RFM (recency, frequency, monetary) and say what each segment needs.
 2. **What exists.** List the current flows and messages; note gaps against the stages.

@@ -5,6 +5,10 @@ metadata:
   section: "10 Copywriting"
   covers: "A-pile opener and greased slide (Halbert)"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Email copy
 
 One email, one idea, one action. An email is read by someone who already gave permission, so it can be personal and direct, but it still has to earn the open, the read and the click. This skill writes single emails from the message and the reader's stage, with every claim traceable.
@@ -26,7 +30,7 @@ Required (drafted or confirmed, with content):
 1. **Define the send.** For a re-engagement or win-back email, read the evidenced reasons people left or stalled (Beliefs, objections and drivers; Voice of customer) and answer the top ones with offer elements that `offer.md` lists as existing. Proposed or planned elements must not be implied. In the file, list every evidenced reason as *answered by <element>* or *can't answer yet*. Then define: who receives it (segment, stage or awareness level), its one purpose (announce, promote, educate, re-engage), and its one action.
 2. **Choose the structure,** using [references/email.md](references/email.md) and Halbert's A-pile opener and greased-slide rules in [references/halbert-mail-playbook.md](references/halbert-mail-playbook.md): PAS, BAB, story-lesson-offer, a news announcement or a plain-text letter. Every part of the structure you name must show in the body. PAS needs all three: the problem, an agitate line on what it costs the reader (from the evidence, not invented), then the solution. A list of problems each followed by its fix is not PAS.
 3. **Write three to five subject lines and the preview text.** Specific beats clever. No misleading subjects ("Re:", "Your order") and no false urgency.
-4. **Write the body:** short paragraphs, one idea and one call to action, and a P.S. that restates the action. Use real offer terms only. Use deadlines only if `offer.md` → Urgency and scarcity has them. A capacity limit is stated as a limit (*we take four new agencies a month*), never as demand or slots already taken (*four agencies start next month*) unless the context says so.
+4. **Write the body:** short paragraphs, one idea and one call to action, and a P.S. that restates the action. Use real offer terms only. Use deadlines only if `offer.md` → Urgency and scarcity has them, and check each one against today's date: a deadline that has passed, or that does not say which month or cycle it applies to, stays out of the copy and goes under Open questions. Do not state availability (*onboarding is open*) unless `offer.md` says so. A capacity limit is stated as a limit (*we take four new agencies a month*), never as demand or slots already taken (*four agencies start next month*) unless the context says so.
    Write nothing in the copy that the context doesn't support: no illustrative guidance, no generalisations such as *many people* or *most customers*, and no delivery terms, timings or conditions beyond what `offer.md` says. If the copy needs it, put it under Open questions instead.
    Present each source as what it is: two lines from one review are one customer, never *one customer… another said…*.
 5. **Note the compliance basics:** the sender, an unsubscribe link, and a real postal address where the law requires one. The send itself happens in the user's email tool, with the user's approval.
@@ -68,7 +72,7 @@ Reply with the file path, the key choice made (structure, angle or level) and wh
 
 - [ ] One email, one idea, one call to action, for a named segment or stage.
 - [ ] Subject lines are specific and honest. No fake reply or forward prefixes, and no false urgency.
-- [ ] Offer terms, deadlines and proof match context exactly, and are listed in the claims table.
+- [ ] Offer terms, deadlines and proof match context exactly, and are listed in the claims table. No deadline in the copy is already past on the send date.
 - [ ] The Anti-AI second pass in `references/anti-ai-check.md` (reader check, 6 whole-piece rules, 13 sentence fixes with 0 em dashes, and final reread) is completed.
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] Unsubscribe and sender requirements are noted. Sending is left to the user.

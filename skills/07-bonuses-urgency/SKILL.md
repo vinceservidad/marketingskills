@@ -5,6 +5,10 @@ metadata:
   section: "07 Offer"
   covers: "Bonuses; Flash sales; Scarcity / urgency"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Bonuses and urgency
 
 Each bonus should answer the next objection in line. A bonus that answers nothing is clutter. Urgency and scarcity work only when they are true: a fake deadline or a fake "3 spots left" costs trust, and in many places it breaks consumer law. This skill adds bonuses that remove objections, and a reason to act now that the business can stand behind.
@@ -89,6 +93,10 @@ End with the **Principle, framework, source** block:
 - [ ] Rejected fake-urgency tactics are listed under "Not to use".
 - [ ] No unmarked inference. Quotation marks hold only words copied exactly from a source, and `check_quotes.py` reports every quotation matches.
 - [ ] Only `## Bonuses` and `## Urgency and scarcity` changed. Each has Status, Evidence and Method lines, and the change log has a line for this write.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Canon operational playbook (Estee Lauder Gift-With-Purchase non-discounting cross-sell).
 
 ## Principle and source
 

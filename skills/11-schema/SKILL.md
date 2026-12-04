@@ -5,6 +5,10 @@ metadata:
   section: "11 Distribution"
   covers: "Schema / structured data"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Schema and structured data
 
 Structured data tells search engines, in a fixed vocabulary, what a page already says: this is a product at this price, this is the business and where it is, these are the questions on this page. It can make a page eligible for a rich result; it never guarantees one, and it does not by itself raise rankings. Markup that claims what the page does not show (a rating nobody can see, a price that differs, reviews the business wrote about itself) breaks search engines' guidelines and can cost the site its rich results. Every property comes from the visible page.
@@ -91,6 +95,10 @@ End with the **Principle, framework, source** block:
 - [ ] Every search-engine fact is cited with a dated official URL or marked *to confirm*; nothing ships without the owner's approval.
 - [ ] Quotation marks, including JSON string values of four or more words, hold only exact page words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Entity-Attribute and Semantic Co-Occurrence Optimization (Bill Slawski).
 
 ## Principle and source
 

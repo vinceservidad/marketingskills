@@ -5,6 +5,10 @@ metadata:
   section: "20 Operations"
   covers: "Agency and freelancer management; Brand guidelines; Creative production pipeline; SOPs / playbooks"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # SOPs and playbooks
 
 An SOP writes down a process that has already worked, so it can be repeated without the founder and improved each time. It works when it comes from what actually happened at least twice, lists steps with an owner, timing and an example, puts checks at the points where things went wrong before, and includes the briefs and standards (brand guidelines, freelancer briefs, a production pipeline) that hand-offs need. It fails when it documents an ideal process nobody runs, is too long to use, has no owner, or freezes a process before it has worked.
@@ -22,6 +26,8 @@ No context section is required: this skill works from the data in `inputs/`. Not
 For the named methods this skill owns, see [references/methods.md](references/methods.md).
 
 Use [references/sops-guide.md](references/sops-guide.md) for SOP structure, checks at failure points, freelancer briefs, brand guidelines and the creative production pipeline.
+
+- See [references/canon-frameworks.md](references/canon-frameworks.md) for Francis Ayer's Open-Contract media transparency standard and Massimo Vignelli's Canon modular grid and typographic restraint system.
 
 1. **Has it worked twice?** From `inputs/`, the runs, their results and what differed; if the requested process has not run twice, save a labelled draft checklist in `work/20-operations/`, say it is not yet an SOP, ask what happened when it was tried, and invent no steps or results.
 2. **Steps.** In order, each with an owner, timing (days before launch), an input, an output and an example from the runs.

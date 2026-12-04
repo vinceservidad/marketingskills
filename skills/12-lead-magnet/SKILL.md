@@ -5,6 +5,10 @@ metadata:
   section: "12 Funnel"
   covers: "Lead magnet"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Lead magnet
 
 A lead magnet trades something specific and fast for contact details. A good one solves one narrow problem the buyer already has, delivers a quick win, and makes the core offer the obvious next step. A bad one is a long ebook nobody finishes, or a freebie for people who will never buy.

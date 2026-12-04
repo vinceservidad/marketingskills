@@ -5,6 +5,10 @@ metadata:
   section: "08 Message"
   covers: "Persuasion Equation (Bencivenga); Preemptive claim (Hopkins); Proof stack; Reason to Believe; Social proof"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # Proof stack
 
 The reason to buy and the reason to believe are two different jobs, and most weak messaging does the first without the second. In sophisticated markets, proof beats promise. This skill lines up real proof under each claim, and finds the claims that have none. A claim without proof is either weakened until it is provable, or the proof gets collected. It is never faked.
@@ -40,7 +44,7 @@ The reason to buy and the reason to believe are two different jobs, and most wea
    - case studies;
    - demonstrations and samples;
    - credentials and authority;
-   - guarantees, which are proof of confidence;
+   - guarantees, which are proof of confidence (include any guarantee from `context/offer.md` as a row in the proof table with a strength rating, noting draft or approval status in Permission needed? if unapproved);
    - social proof: counts, logos, peers.
 
    Cite each item's source. Copy testimonials word for word.
@@ -97,6 +101,10 @@ The reply's last lines are always the **Principle, framework, source** block, af
 - [ ] Quotation marks hold only words copied exactly from a source.
 - [ ] Only `## Proof stack` changed. It has Status, Evidence and Method lines, and the change log has a line for this write.
 - [ ] The reply ends with the **Principle / Framework / Source** block, nothing after it (also on a stop).
+
+## References
+
+- [references/canon-frameworks.md](references/canon-frameworks.md): Dynamic Social Proof and Precision-Bias Proof Audit (Richard Shotton).
 
 ## Principle and source
 

@@ -5,6 +5,10 @@ metadata:
   section: "16 Referral and Community"
   covers: "Giveaways / contests"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # UGC program
 
 User-generated content is what customers make and share on their own: photos, videos, posts. A UGC program makes that easier and more frequent, and lets the business feature it. It works when the prompt fits a moment customers already enjoy, sharing is easy, the business asks before reusing anything, giveaways follow the law and platform rules, and the program is judged on reach to new buyers and sales, not likes. It fails when photos are reposted without permission, contests require tagging friends in ways platforms forbid, giveaways skip legal rules, or seeded customers are expected to post without disclosure. Briefs for content the business commissions belong to `09-ugc-brief`.

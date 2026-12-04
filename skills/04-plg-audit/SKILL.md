@@ -5,6 +5,10 @@ metadata:
   section: "04 Product"
   covers: "Hook Model (Eyal); Product-led growth"
 ---
+<!-- generated:rules:start -->
+Before using this skill, read the bundled [operating rules](_shared/AGENTS.md). Label observed facts, calculations, inferences, assumptions and unknowns separately. Never invent benchmarks, results, margins, customer language or causality. Judge work by the primary business outcome (profit, realized revenue or qualified pipeline), not by ROAS, CTR or platform attribution. Get explicit approval before any live change to budgets, campaigns, tracking, offers or pages. Before any current claim about a platform, apply [PLATFORM-CURRENCY.md](_shared/PLATFORM-CURRENCY.md); use the terms in [GLOSSARY.md](_shared/GLOSSARY.md) and classify knowledge with [KNOWLEDGE-TAXONOMY.md](_shared/KNOWLEDGE-TAXONOMY.md).
+<!-- generated:rules:end -->
+
 # PLG audit
 
 In product-led growth the product does the work a salesperson would: people find it, start free, get real value on their own, come back, and pay or ask to talk when the value is proven. The engine works only if the free product reaches the right people, gets them to first meaningful value fast, brings them back, and leads to a paid step those people can buy. This skill audits each link from evidence, says where it leaks and for whom, and hands the fixes to their owners. It changes nothing live.
