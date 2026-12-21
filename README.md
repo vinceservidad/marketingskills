@@ -80,6 +80,15 @@ Setup help: <https://mktskills.com/support>
 
 This repository is generated from the Marketing Skills source and updated on each release. Please open issues here; pull requests that edit `skills/` directly will be overwritten on the next sync.
 
+## Validate before release
+
+From the repository root, run these commands in a Python 3 virtual environment before pushing a generated update. GitHub Actions repeats the checks on pushes and pull requests. Fix generated content in the source repository before syncing again.
+
+```bash
+python3 -m pip install PyYAML==6.0.3
+python3 scripts/validate.py
+```
+
 ## License
 
 MIT. See [LICENSE](https://github.com/vinceservidad/marketingskills/blob/main/LICENSE).
