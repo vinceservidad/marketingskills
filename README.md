@@ -82,7 +82,7 @@ This repository is generated from the Marketing Skills source and updated on eac
 
 ## Validate before release
 
-From the repository root, run these commands in a Python 3 virtual environment before pushing a generated update. GitHub Actions repeats the checks on pushes and pull requests. Fix generated content in the source repository before syncing again.
+From the repository root, run these commands in a Python 3 virtual environment before pushing a generated update. Fix generated content in the source repository before syncing again.
 
 ```bash
 python3 -m pip install PyYAML==6.0.3
