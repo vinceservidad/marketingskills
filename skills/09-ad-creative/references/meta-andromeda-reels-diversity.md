@@ -16,6 +16,8 @@ Modern retrieval-led ad delivery groups near-identical creative (color swaps, ca
 
 Resizing `4:5` to `9:16` or changing background hex values is an adaptation, never a new concept.
 
+**Entity ID collapse:** Under Andromeda retrieval (first-party: https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/, checked 2026-12-06), near-identical layouts or opening frames collapse under one **Entity ID**, suppressing extra reach. Change at least two dimensions (persona, mechanic, opening 3s scene, or format).
+
 ## 2. Creative similarity vs. creative fatigue triage
 
 Separate three distinct delivery failures before throwing out a campaign:
@@ -37,6 +39,12 @@ Inspect every automated creative toggle individually at the ad level rather than
 - **Safe to evaluate per concept:** Minor brightness/contrast adjustments or standard audio-track additions where brand mood fits, verified in placement previews before launch.
 - **Keep off unless explicitly approved and checked:** Dynamic text overlays, automated music over voiceover, image expansion that invents background context, or catalog cropping that cuts off product count, ingredients, price, guarantee text, or legal disclaimers.
 - **Invariant rule:** Never allow platform AI or enhancement toggles to alter product construction, label text, claims, prices, or compliance disclosures.
+
+## 5. Flexible Ad Format, Threads and Ad Library clustering
+
+- **Flexible Ad Format:** Up to 10 images/videos + text dynamically served as single image, video, or carousel (first-party: https://developers.facebook.com/documentation/ads-commerce/marketing-api/flexible-ad-format, checked 2026-12-06). Group only one concept, awareness level, and URL per ad because asset splits stay opaque.
+- **Threads placement:** Conversational copy with clean square/vertical visuals or short video; confirm inventory filters and Partnership Ads limits (first-party: https://developers.facebook.com/blog/post/2025/05/19/introducing-ads-in-threads/, checked 2026-12-06).
+- **Meta Ad Library clustering:** Sort active ads by start date as a durability cue only, never fabricating spend/ROAS (first-party: https://www.facebook.com/ads/library, checked 2026-12-06); cluster by angle, 3s hook, format, and offer to find evidenced white space (`context/customer.md`).
 
 ## Sources
 

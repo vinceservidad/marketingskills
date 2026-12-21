@@ -41,7 +41,8 @@ Use [references/local-seo-guide.md](references/local-seo-guide.md) for the Relev
 7. **Tracking and measurement.** Tag GBP website links with UTMs so Maps traffic is separated from organic web traffic in GA4 (`17-tracking-plan`), track GBP calls, direction clicks and local pack visibility by realistic local grid/queries.
 8. **Platform facts.** Google Business Profile eligibility rules, video verification requirements, category taxonomy and Apple Business Connect rules change. Cite verified official documentation (URL and date) or mark *to confirm*.
 9. **Approval.** The plan is a draft. Creating or editing GBP listings, changing canonical NAP, publishing location pages or requesting verification requires the owner's explicit approval.
-10. **Check before saving.** Re-read the draft against the Checks and fix any failure.
+10. **Editorial pass (Humanizer v5.0.0).** Run a silent Humanizer v5.0.0 pass (`10-copy-editing`, 26 patterns) on all GBP descriptions, service summaries and local service-area page copy before shipping. Cut boilerplate city-swap fluff, hollow local superlatives (such as premier, best-in-class or nestled in the heart of) and padded triads; replace them with verified local facts from `context/` or `inputs/`. Use zero em or en dashes in new prose, keep straight quotes, and never invent addresses, reviews, quotes or local experience.
+11. **Check before saving.** Re-read the draft against the Checks and fix any failure.
 
 **Nothing the context doesn't support.** Write no street addresses, phone numbers, opening hours, rankings, review counts or local search volumes that are not in `context/` or `inputs/`. Even inside draft GBP descriptions or page copy, use only product traits explicitly stated in `context/` or `inputs/` — never add unverified adjectives such as small-batch, handcrafted or award-winning. Mark inferences `(assumption)` and list missing facts under Open questions. No third-party benchmark rank or conversion rate is evidence.
 
@@ -96,6 +97,7 @@ End with the **Principle, framework, source** block:
 - [ ] GBP categories, real-world business name (no keyword stuffing), canonical NAP and core local citations are specified.
 - [ ] Local landing pages require genuine local proof (no thin city-swap doorway pages); `LocalBusiness` markup hands off to `11-schema`, broad SEO to `11-seo`, and review collection to `16-reviews`.
 - [ ] GBP website links use UTMs for measurement, and platform rules are cited with a dated official URL or marked *to confirm*.
+- [ ] Drafted GBP descriptions, service summaries and local landing page copy pass a silent Humanizer v5.0.0 check (`10-copy-editing`: 26 patterns, zero em/en dashes, no boilerplate city-swap fluff or invented facts, quotes or experience).
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
 

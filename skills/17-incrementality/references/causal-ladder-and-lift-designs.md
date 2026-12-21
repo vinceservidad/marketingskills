@@ -25,6 +25,10 @@ Match the required evidence level to the cost of being wrong: reversible low-spe
 | User holdout / PSA | High-volume single-platform accounts with native holdout support | Guard against cookie loss, cross-device leakage, and spillover between household/account users |
 | Platform lift studies (Meta Conversion Lift / Brand Lift, Google Lift) | Validated ad-account lift when eligible (*to confirm* current minimums/tools) | Apply seller-grades-own-work scrutiny: reconcile conversions in the store/CRM rather than platform events alone, verify unexposed control integrity |
 
+**Google Lift study operational prerequisites (`checked 2026-12-06`; verify current Help and account eligibility):**
+- **User-based Conversion Lift:** Serves the live ad to an exposed group and a **ghost ad** to a randomized control group (`C4` within platform scope; still reconcile conversions against store/CRM). Currently requires **account-manager whitelisting and setup** (verify current self-serve vs. rep-managed eligibility).
+- **Brand Lift (5 survey question types):** Confirm before launch both (a) survey-question alignment with the campaign objective (e.g., ad recall/awareness for product launches vs. favorability/consideration for ambassadors) and (b) that the video creative actually communicates what the survey asks.
+
 ## 3. Meta Blueprint lift-study guardrails (distilled from 2026 guides)
 
 - Compare the **assigned opportunity-to-see (test)** population against the **assigned unexposed (control)** population, never comparing only users who clicked or viewed against everyone else (selection bias invalidates lift).
@@ -45,8 +49,10 @@ Use Google Ads native experiments for clean in-account causal testing (`C4` insi
 
 - **Debugging flat or failed tests (6 checks):** (1) verify conversion tracking optimizes for the deep business goal, (2) confirm 4-6 week duration, (3) confirm AI Max features (text customization / Final URL Expansion) were not disabled, (4) check treatment budget caps (a 50/50 traffic split does not mean 50/50 spend if treatment wins more efficient auctions), (5) audit Search Terms Report for negatives, and (6) pool multiple campaigns for power.
 - **Post-experiment slump:** Applying a winning custom trial back to the base campaign can trigger a brief dip while the base campaign adapts to the winning traffic pattern; avoid knee-jerk reversions.
+- **Demand Gen 3-stage evaluation cadence & Full-Funnel Impact Report (FFIR) (`checked 2026-12-06`; verify availability):** Avoid cutting Demand Gen prematurely: (1) hold changes through the initial learning phase; (2) during weeks 1 to 4, monitor short-term directional signals via **Attributed Branded Searches (ABS)** and **Platform-Comparable Conversions** (`C0/C1`, `17-attribution`); (3) at 4+ weeks (aligned to purchase cycle), evaluate side-by-side PMax/Search synergy across **net-new reach efficiency**, **mid-funnel demand creation** (ABS / Search Lift), and **assisted conversion synergy**, using the rep-requested **Full-Funnel Impact Report (FFIR)** (*managed-account availability; to confirm*) for full-funnel summary, **user reach overlap**, and **converted user overlap** alongside formal lift studies.
 
 ## Sources
 
 - Meta Media Buying (Feb 2026) and Creative Strategy Professional (July 2026) study guides; Google Ads incrementality and Experiments documentation; The Complete Marketing System, section 17 Measurement (Servidad, 2026).
 - `@GoogleAds` (2026-11-18), *A/B testing in Google Ads: How to prove what works*: `https://www.youtube.com/watch?v=1mTKp8qdEpA`
+- Accelerate with Google / `@GoogleAds` (2026-10-12, checked 2026-12-06), *YouTube Foundation: Convert Demand with AI-Powered Demand Gen*: `https://business.google.com/en-all/accelerate/resources/articles/discover-how-to-unlock-new-growth-channels-and-convert-high-intent-consumers/` and `https://www.youtube.com/watch?v=qJFkeHD-11s`

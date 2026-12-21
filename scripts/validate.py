@@ -4,7 +4,11 @@ import re
 import sys
 from pathlib import Path
 
-import yaml
+# The source generator already validates front matter before copying each skill.
+# Its build image has only the Python standard library.
+generated = sys.argv[1:] == ["--generated"]
+if not generated:
+    import yaml
 
 errors = []
 skills = Path("skills")
@@ -15,6 +19,8 @@ for folder in folders:
     path = folder / "SKILL.md"
     if not path.is_file():
         errors.append(f"{path}: missing skill file")
+        continue
+    if generated:
         continue
     content = path.read_text(encoding="utf-8")
     header = re.match(r"\A---\n(.*?)\n---\n", content, re.S)
@@ -31,6 +37,12 @@ for folder in folders:
     description = data.get("description")
     if not isinstance(description, str) or not description.strip():
         errors.append(f"{path}: missing description")
+
+readme = Path("README.md").read_text()
+if "https://mktskills.com/mcp" not in readme.splitlines():
+    errors.append("README.md: expected the canonical MCP URL on its own line")
+if "python3 scripts/validate.py" not in readme:
+    errors.append("README.md: missing local validation instructions")
 
 for path in skills.rglob("*.md"):
     for target in re.findall(r"\]\(([^)#\s]+)", path.read_text(encoding="utf-8")):

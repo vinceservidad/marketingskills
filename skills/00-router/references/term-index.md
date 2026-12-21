@@ -117,6 +117,7 @@ Every term in the master index, with the skill that owns the decision. Generated
 | Direct mail | 11 Distribution | `11-channel-selection` |
 | Direct response (discipline) | 10 Copywriting | `10-sales-page` |
 | Directory submissions | 11 Distribution | `11-directories` |
+| Display placement quality (MFA exclusions, invalid traffic) | 11 Distribution | `11-paid-search` |
 | Distinctive assets | 05 Brand | `05-distinctive-assets` |
 | DM / chat selling | 14 Sales | `14-dm-selling` |
 | Dream 100 | 11 Distribution | `11-co-marketing` |
@@ -275,7 +276,6 @@ Every term in the master index, with the skill that owns the decision. Generated
 | Product-led growth | 04 Product | `04-plg-audit` |
 | Product–market fit | 04 Product | `04-pmf-check` |
 | Programmatic SEO | 11 Distribution | `11-programmatic-seo` |
-| Programmatic supply-path optimization (SPO) | 11 Distribution | `11-paid-search` |
 | Proof stack | 08 Message | `08-proof-stack` |
 | Proposal and pricing presentation | 14 Sales | `14-sales-script` |
 | Prospecting / list building | 14 Sales | `14-prospecting` |

@@ -21,15 +21,16 @@ Write first, edit ruthlessly: cut every word that doesn't earn its place, and re
 ## Process
 
 1. **Read the copy for its job:** who it's for, what action it wants, and the awareness level. If the copy is missing, the material is missing: stop and ask for it. Never write a "sample" to edit.
-2. **Run the 4Cs and Anti-AI second pass,** using [references/editing.md](references/editing.md):
+2. **Run the 4Cs and Anti-AI second pass,** using [references/editing.md](references/editing.md) and [references/anti-ai-slop-guide.md](references/anti-ai-slop-guide.md):
    - Clear: one idea per sentence; plain words.
    - Concise: cut filler, hedges and repetition.
    - Compelling: benefits and outcomes before features; you-focused; active voice.
    - Credible: specifics, and proof under claims.
-   - Anti-AI second pass: name the reader and cut lines that don't serve them, fix the 6 whole-piece rules (max 4 items per sentence list, one point one proof, match terms to the reader, no table-row strings, varied paragraph shape, say each thing once), fix the 13 sentence issues (including 0 em dashes, no buzzwords, no "It's not X, it's Y", no mid-sentence bold), and reread once as the reader, rewriting weak spec-sheet paragraphs from scratch.
+   - Anti-AI second pass (Humanizer v5.0.0): run the 4-step editing pass and 26-pattern check in [references/anti-ai-slop-guide.md](references/anti-ai-slop-guide.md) alongside the 6 whole-piece rules and 13 sentence fixes in [references/editing.md](references/editing.md). Protect exact quotes, facts, offer terms, and the writer's conclusion; match voice; use 0 em or en dashes; cut staging, forced triads, inflated claims, chatbot residue, and document narration; never invent business-specific details.
+   - Readability and AI-tell checks: then run section 4 of [references/anti-ai-slop-guide.md](references/anti-ai-slop-guide.md). Remove Pangram's nine AI writing signs, bring the copy to the Hemingway grade for its channel, and clear Grammarly's Correctness, Clarity, Engagement and Delivery checks. Never promise the copy will pass an AI detector.
 3. **Check every claim against the context.** If a claim isn't supported by the proof stack, offer or inputs, flag it: *needs proof*. Suggest a softer, provable version. Never strengthen a claim or add numbers, testimonials or guarantees that aren't in the context.
 4. **Keep the offer's terms and the writer's voice.** Don't change prices, guarantees or promises; flag anything that contradicts `offer.md`. When editing the user's own draft, keep their voice (their hedges, bluntness, asides and long spoken sentences) and make the smallest edit that fixes the problem.
-5. **Return two versions:** a marked-up version and a clean version (plus a short "What changed" list when editing the user's own draft). In the marked-up version, tag each change's one-line reason with the C or Anti-AI rule it serves, such as *[Concise] cut "really": filler*, *[Anti-AI #1] cut "It's not X, it's Y"*, or *[Credible] needs proof: no source for "thousands"*, so the edit shows its reasoning, not only its name.
+5. **Return two versions:** a marked-up version and a clean version (plus a short "What changed" list when editing the user's own draft). In the marked-up version, tag each change's one-line reason with the C or Humanizer/Anti-AI rule it serves, such as *[Concise] cut "really": filler*, *[Humanizer §1] cut "It's not X, it's Y"*, or *[Credible] needs proof: no source for "thousands"*, so the edit shows its reasoning, not only its name.
 6. **Check before saving.** Re-read the draft against the Checks and fix any failure.
 
 ## Output
@@ -64,7 +65,7 @@ Reply with the file path, the key choice made (structure, angle or level) and wh
 ## Checks
 
 - [ ] The edit keeps the offer's terms, the promise and the brand or writer's voice (smallest edit needed on a user's own draft). Contradictions with `offer.md` are flagged, not silently changed.
-- [ ] The Anti-AI second pass in `references/editing.md` (reader check, 6 whole-piece rules, 13 sentence fixes with 0 em dashes, and final reread) is completed.
+- [ ] The Anti-AI second pass in `references/editing.md` and `references/anti-ai-slop-guide.md` (Humanizer v5.0.0 4-step pass, 26 patterns, 6 whole-piece rules, 0 em/en dashes, Pangram signs, Hemingway grade and sentence checks, Grammarly's four suggestion types, and final reread) is completed.
 - [ ] No claim is made stronger than its proof, and no new numbers, testimonials or guarantees are added. Unsupported claims are flagged *needs proof*.
 - [ ] Both a marked-up version (with reasons) and a clean version are delivered.
 - [ ] Without the copy to edit, nothing was written except a request for it.
@@ -75,7 +76,7 @@ Reply with the file path, the key choice made (structure, angle or level) and wh
 ## References
 
 - [references/canon-frameworks.md](references/canon-frameworks.md): Line-editing and readability gates from Lampropoulos, Flesch, Gunning, Orwell, Zinsser, and Walter Dill Scott.
-- [references/anti-ai-slop-guide.md](references/anti-ai-slop-guide.md): Anti-AI slop structural audit (WikiProject AI Cleanup, Willison, Paul Graham spoken-voice and false-positive guardrail, Frankfurt truth test, classical plain-writing roots).
+- [references/anti-ai-slop-guide.md](references/anti-ai-slop-guide.md): Humanizer v5.0.0 26-pattern editing pass, Pangram, Hemingway and Grammarly checks, truth/voice guardrails, and anti-AI slop structural audit.
 
 ## Principle and source
 

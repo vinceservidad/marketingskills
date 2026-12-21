@@ -48,7 +48,8 @@ Use [references/comparison-pages.md](references/comparison-pages.md) for page ty
    - an FAQ only from questions buyers actually asked, answered from the context.
 5. **Claims and sources.** Add a table that traces every claim about either party to its source and date (including who-it's-for lines such as a size threshold, citing the context section that sets it), and a *Verify before publishing* list: each competitor fact to re-check on their current page, and the date it was last seen.
 6. **Publishing is the owner's call.** The page is a draft. Comparative claims about named companies need the owner's review, and legal review where the business normally gets it, before publishing. Use a competitor's name only to identify it: no logos, no implied affiliation, no claims about its customers' experience except from cited reviews.
-7. **Check before saving.** Re-read the draft against the Checks and run `scripts/check_quotes.py`. Fix every failure before you save.
+7. **Editorial pass (Humanizer v5.0.0).** Run a silent Humanizer v5.0.0 pass (`10-copy-editing`, 26 patterns) on all drafted comparison copy, verdict lines and FAQ answers before saving. Cut not-X-but-Y hype, strawman objections, unverified superlatives, sales fluff and dramatic one-line closers so the verdict stays fair and plain. Use zero em or en dashes in new prose, keep straight quotes, and never invent competitor facts, customer quotes or experience.
+8. **Check before saving.** Re-read the draft against the Checks and run `scripts/check_quotes.py`. Fix every failure before you save.
 
 **Nothing the context doesn't support.** No competitor price, feature, customer count, review score, weakness or lost-deal story that the context doesn't record with a source and date, and none of the business's own results, prices, guarantees or terms beyond `context/`. A competitor's claim (*150+ agencies*, *4.6 out of 5*) is written as their claim. Opinions about a competitor are not facts. Don't claim how search engines rank or treat comparison pages; that is a current platform fact you have not verified. Inferences carry `(assumption)` and go to Open questions, not onto the page.
 
@@ -96,6 +97,7 @@ End with the **Principle, framework, source** block:
 - [ ] The business's own claims, prices, guarantees and terms match `context/` exactly; nothing is generated.
 - [ ] The page holds the positioning statement: same target customer, same primary difference.
 - [ ] A claims-and-sources table and a *Verify before publishing* list are included, and the page is marked draft pending the owner's review of comparative claims.
+- [ ] Comparison copy, verdict lines and FAQs pass a silent Humanizer v5.0.0 check (`10-copy-editing`: 26 patterns, zero em/en dashes, no not-X-but-Y hype, unverified superlatives or invented facts, quotes or experience).
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean. No unmarked inference.
 - [ ] No file in `context/` changed.
 

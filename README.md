@@ -71,7 +71,7 @@ agy plugin install https://github.com/vinceservidad/marketingskills
 Add the read-only remote MCP connector:
 
 ```text
-https://mktskills.com/mcp/marketing-skills
+https://mktskills.com/mcp
 ```
 
 Setup help: <https://mktskills.com/support>

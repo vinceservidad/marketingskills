@@ -38,9 +38,21 @@ Do not recommend building an MMM for an early-stage business that fails these ga
 | **External control variables** | Interview leadership, sales, and finance to include non-marketing drivers (e.g., commodity/input prices, local weather, major promotions/Black Friday). | Omitting major non-media demand drivers attributes their revenue swings to paid media. |
 | **Validation & trailing-week rule** | Validate with **Holdout MAPE** (e.g., holding out the last 8 weeks against actuals) targeting **<15%**. **Exclude partial trailing weeks** from inputs. | Running the model mid-week with an incomplete current week corrupts Holdout MAPE (predicting 7 days against 2-3 days of actuals). |
 
+## 4. Meta Robyn MMM and choosing Robyn vs. Google Meridian
+
+**Robyn** is Meta Marketing Science's open-source MMM combining **Prophet** (trend/seasonality/holidays), **Ridge regression** (correlated channels), **Nevergrad** multi-objective evolutionary hyperparameter tuning, **Conversion Lift** calibration, and a marginal-ROI **budget allocator** (first-party: https://github.com/facebookexperimental/robyn, checked 2026-12-06) (first-party: https://facebookexperimental.github.io/Robyn/, checked 2026-12-06).
+
+| Factor | Meta Robyn | Google Meridian |
+| --- | --- | --- |
+| **Method** | Frequentist Ridge + Prophet + Nevergrad Pareto candidates. | Full Bayesian hierarchical MMM with posterior uncertainty intervals. |
+| **Calibration** | Selects/calibrates candidates against Conversion Lift or geo tests. | Uses geo-lift or holdout results directly as Bayesian ROI priors. |
+| **Data & stack** | Fits R-based (or Python-port) teams with national/regional series and Meta lift history. | Fits Python / GCP / BigQuery teams with geo-level (state/DMA) data and GeoX / GA360. |
+| **Readiness** | Same history, spend-variance, and holdout-validation gates; skip MMM on short or flat-spend data. | Same readiness gates; start with clean tracking and holdout/geo tests first. |
+
 ## Sources
 
 - Google Ads Help & Meridian documentation (verify current eligibility, GA360 availability, and lift-study thresholds with URL and date).
 - `@GoogleAds` (2026-05-21), *Google Marketing Live 2026 in under 15 minutes*: `https://www.youtube.com/watch?v=HjMHj0uLI1k`
 - `@GoogleAds` (2026-09-02), *Attribution, incrementality & MMM: The modern measurement trifecta*: `https://www.youtube.com/watch?v=33cFdnC6k9A`
 - `@GoogleAds` (2026-09-02), *One year testing Meridian: Real agency results and takeaways*: `https://www.youtube.com/watch?v=fMaPvjp1eEs`
+- Meta Marketing Science Robyn MMM docs cited inline above (checked 2026-12-06).

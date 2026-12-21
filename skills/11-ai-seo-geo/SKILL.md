@@ -42,7 +42,8 @@ Use [references/geo-guide.md](references/geo-guide.md) for the access table, the
 8. **Emerging standards.** `llms.txt`, Markdown versions, agent-readiness checklists and similar are standards checks, not evidence of citation or revenue; recommend them only as low-cost hygiene, labelled as such, unless an engine documents otherwise (cite it).
 9. **Measurement rhythm.** Re-run the same prompt set on a stated cadence and compare like with like. This plan *designs* the check; it does not schedule or run it.
 10. **Platform facts and approval.** AI products, crawler names and controls, CDN settings and answer features change often: cite the vendor's own current documentation with URL and date, or mark *to confirm*. Never state one from memory as current. Changes to robots.txt, CDN bot settings, page directives or site-wide content are live changes needing exact scope, rollback and the owner's approval.
-11. **Check before saving.** Re-read the draft against the Checks and fix any failure.
+11. **Editorial pass (Humanizer v5.0.0).** Run a silent Humanizer v5.0.0 pass (`10-copy-editing`, 26 patterns) on the entity description, direct-answer blocks and citable page briefs before shipping. Lead every answer block with the plain, checkable answer; cut staged run-ups, vague attribution (such as experts say or studies show without a named source), inflated significance and chatbot residue. Use zero em or en dashes in new prose, keep straight quotes, and never invent facts, quotes, citations or experience.
+12. **Check before saving.** Re-read the draft against the Checks and fix any failure.
 
 **Nothing the context doesn't support.** Write no results, numbers, testimonials, prices, deadlines, offers, features, benchmarks, platform capabilities or delivery terms that aren't in `context/` or `inputs/`. Mark inferences `(assumption)` and list what is needed under Open questions. Describe each source only as it reads. A vendor's or tool's published figure about AI traffic is not evidence about this business; leave it out. Competitor claims need a dated source or an `(assumption)` label.
 
@@ -101,6 +102,7 @@ End with the **Principle, framework, source** block:
 - [ ] One entity description, consistent with the positioning or ICP, with the places it must match.
 - [ ] Pages state only facts in context or `inputs/`; third-party presence is earned honestly, with no fake reviews, planted posts or undisclosed incentives.
 - [ ] `llms.txt` and readiness checks are labelled hygiene, not citation levers, unless an engine's documentation is cited.
+- [ ] Entity descriptions, direct-answer blocks and citable page briefs pass a silent Humanizer v5.0.0 check (`10-copy-editing`: 26 patterns, zero em/en dashes, no filler, vague attribution or invented facts, quotes or experience).
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
 

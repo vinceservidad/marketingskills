@@ -1,6 +1,6 @@
-# Google Customer Match / Audience Observation, Display Guardrails and Programmatic SPO
+# Google Customer Match / Audience Observation and Display Placement Quality
 
-Use when planning Google Ads audiences (Customer Match, RLSA, remarketing lists), Performance Max audience signals, Google Display Network expansion, or programmatic display/video buys. Verify all Customer Match eligibility minimums, list-expiry caps, and campaign-type controls in current Google Ads documentation (*to confirm*).
+Use when planning Google Ads audiences (Customer Match, RLSA, remarketing lists), Performance Max audience signals, Google Display Network expansion, or Display and Demand Gen placements on the open web. Verify all Customer Match eligibility minimums, list-expiry caps, and campaign-type controls in current Google Ads documentation (*to confirm*).
 
 ## 1. Google audience readiness ledger
 
@@ -14,14 +14,13 @@ For each list, document:
 2. **PMax audience signals are suggestions, not hard cages:** Audience signals help seed Performance Max exploration and do not restrict PMax delivery strictly to those users. Exclude existing customers at the campaign/customer-acquisition setting level only where new-customer acquisition economics require it (`17-unit-economics`) and current account eligibility confirms.
 3. **Consent, hashing and retargeting incrementality:** Never upload unconsented CRM lists to Customer Match; hashing supports matching and never replaces opt-in requirements (`20-compliance`). High ROAS on prior-buyer or branded RLSA campaigns reflects existing purchase momentum, never causal incrementality (`17-incrementality`).
 
-## 2. Display Network and Programmatic Supply-Path Optimization (SPO)
+## 2. Display placement quality (MFA exclusions, invalid traffic)
 
-Disable Display Network expansion on Search campaigns by default unless explicitly isolated in its own test campaign. Whenever running standalone Google Display, Demand Gen open web, or DSP programmatic buys, enforce supply-path and verification hygiene:
+Disable Display Network expansion on Search campaigns by default unless explicitly isolated in its own test campaign. Whenever Google Display, Demand Gen or Performance Max serves on open-web placements, enforce placement and verification hygiene. Buying display or video through a demand-side platform, including supply-path optimization (SPO), is a separate discipline covered by the `programmatic` specialist skill, not by this one.
 
-- **Supply-Path Optimization (SPO):** Audit how many SSP resellers sit between the DSP and the actual publisher (`ads.txt` / `sellers.json` alignment where visible). Judge media cost on **working media rate** (effective CPM after intermediary take rates), not headline CPM, and shift spend progressively toward shorter direct or PMP paths while measuring delivered cost per business outcome.
 - **Made-For-Advertising (MFA) and low-intent placement exclusions:** Screen open-exchange logs regularly and exclude MFA sites (aggressive auto-refresh, stacked ad slots, minimal editorial content), mobile gaming apps with accidental clicks, and parked domains before scaling spend.
 - **Independent Verification and Invalid Traffic (IVT) Screening:** Separate General IVT (GIVT) from Sophisticated IVT (SIVT) bots, enforce recognized viewability definitions, maintain explicit brand-suitability exclusion lists rather than trusting default checkboxes, and never rely solely on a seller's or DSP's self-reported viewability/fraud scores when discrepancies arise against site analytics.
 
 ## Sources
 
-Google Ads Help documentation (Targeting vs. Observation, Customer Match, Performance Max signals; verify current specs with URL and date); ANA / ISBA programmatic SPO and MRC verification principles.
+Google Ads Help documentation (Targeting vs. Observation, Customer Match, Performance Max signals; verify current specs with URL and date); ANA / ISBA programmatic supply-chain studies and MRC verification principles.

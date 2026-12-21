@@ -39,6 +39,7 @@ For the named methods this skill owns, see [references/methods.md](references/me
 Use [references/pricing-page-anatomy.md](references/pricing-page-anatomy.md) for the sections, anchoring and decoy rules, and what may be published.
 
 - Canon frameworks (named methods from the marketing canon, with steps and failure modes): [references/canon-frameworks.md](references/canon-frameworks.md).
+- Building the page: only when the owner asks you to build the approved page itself (HTML, a site builder or a CMS), follow [references/page-build-checklist.md](references/page-build-checklist.md) and report each check as passed or failed. Publishing stays the owner's decision.
 
 1. **Sort what may be published.** From Price and model and the rest of `offer.md`, list each price, plan, term, inclusion, guarantee and incentive as *decided* (drafted or confirmed with a source), *assumption or proposed* (marked so in `offer.md`), or *not decided*. Only decided items go on the page; the rest go under Open questions. Say that drafted prices are recommendations until the owner confirms them.
 2. **Decide what the page must do.** Let the buyer choose a plan and buy, or choose a band and book a call. Showing prices versus *contact us* is the owner's decision: give the evidence for each (price questions, lost-on-price counts, how the price is set before a call) and recommend.

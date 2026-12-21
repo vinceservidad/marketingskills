@@ -38,7 +38,8 @@ Use [references/pseo-guide.md](references/pseo-guide.md) for the value test, the
 6. **Pilot, then decide.** Publish a small batch (the rows with the strongest data and search evidence), measured on indexing, impressions for the target queries and the business outcome over a stated window. Keep, change and stop rules are written in advance; label the batch size and window as heuristics. Expanding beyond the pilot is a new decision with its own evidence.
 7. **Platform facts.** Search engines' spam policies (doorway pages, scaled or auto-generated content), indexing behaviour and quality guidance change: cite the engine's own current documentation with URL and date, or mark *to confirm*. Never state one from memory as current.
 8. **Approval.** Publishing, deleting, redirecting or noindexing pages is a live change: scope, expected effect, risk, rollback, and the owner's approval before anything is built or published. Nothing is published by this plan.
-9. **Check before saving.** Re-read the draft against the Checks and fix any failure.
+9. **Editorial pass (Humanizer v5.0.0).** Run a silent Humanizer v5.0.0 pass (`10-copy-editing`, 26 patterns) on every template copy block, title pattern and sample row output before shipping to prevent scaled-content-abuse patterns. Cut spun boilerplate, mechanical repeated openings, forced triads, vague praise and filler added to pad thin rows. Use zero em or en dashes in new prose, keep straight quotes, and never invent row facts, quotes or first-hand experience.
+10. **Check before saving.** Re-read the draft against the Checks and fix any failure.
 
 **Nothing the context doesn't support.** Write no results, numbers, testimonials, prices, deadlines, offers, features, benchmarks, platform capabilities or delivery terms that aren't in `context/` or `inputs/`. Mark inferences `(assumption)` and list what is needed under Open questions. Describe each source only as it reads. Third-party benchmarks (traffic per page, indexing rates) are not evidence about this site; leave them out. Competitor claims need a dated source or an `(assumption)` label.
 
@@ -96,6 +97,7 @@ End with the **Principle, framework, source** block:
 - [ ] The template names the unique data per page, the hub and internal links, and only offers that exist.
 - [ ] Quality gates, a pilot batch with keep, change and stop rules, and a rule for changing or sold-out rows are set before any page is indexable.
 - [ ] Every search-engine policy fact is cited with a dated official URL or marked *to confirm*; nothing is published without the owner's approval.
+- [ ] Template copy blocks and sample pages pass a silent Humanizer v5.0.0 check (`10-copy-editing`: 26 patterns, zero em/en dashes, no spun boilerplate, repeated openings or invented facts, quotes or experience).
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
 

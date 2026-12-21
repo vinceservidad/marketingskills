@@ -9,7 +9,7 @@
 
 ## Anti-AI check (applies to everything written)
 
-Run this as a second pass before saving or delivering copy. Skip code and data tables.
+Run this as a second pass before saving or delivering copy. Skip code and data tables. See [anti-ai-slop-guide.md](anti-ai-slop-guide.md) for the full Humanizer v5.0.0 26-pattern pass and voice/evidence guardrails.
 
 First, the reader. Name who reads this and what they need from it. Cut any sentence that doesn't serve that. Write each line the way a person would say it out loud to that reader.
 
@@ -35,7 +35,7 @@ Then the sentence fixes. Fix these where they show up:
 9. Weasel attribution ("experts agree", "studies show"): name the source or cut the claim. Never invent a source.
 10. Synonym cycling (agent, then assistant, then tool): pick one name per thing and keep it.
 11. Dramatic fragments ("That's it. That's the whole thing."): join them into a full sentence. A short sentence that carries a fact is fine.
-12. Em dashes: none.
+12. Em dashes and en dashes: none.
 13. No emoji in headers, no mid-sentence bold.
 
 Last, reread the whole piece once as the reader. If it reads like a spec sheet or a checklist, rewrite the weakest paragraph from scratch. Don't patch it.

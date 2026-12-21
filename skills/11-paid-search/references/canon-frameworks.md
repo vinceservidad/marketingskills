@@ -4,25 +4,25 @@ Operational playbooks from the marketing canon assigned to this skill. Use along
 
 ## 1. Quality Score and Ad Rank Relevance Optimization
 
-- **Source:** Eric Veach (Google Ads auction architecture)
+- **Source:** Eric Veach (Google Ads auction architecture; verify current Ad Rank and Quality Score mechanics in official Google Ads documentation before stating specifics as current)
 - **Core rule / steps / formula:**
 
-Since `Ad Rank = Max Bid x Quality Score (+ Asset/Context impact)` and `Actual CPC = (Ad Rank of Competitor Below / Your Quality Score) + $0.01`, raising Quality Score directly lowers CPC and raises impression share without raising bids.
-Audit the three Quality Score components at keyword level:
+In Google's generalized second-price auction architecture, Ad Rank combines bid, ad quality (expected CTR, ad relevance, and landing page experience), auction competitiveness, search context, and expected impact of assets and ad formats. Directionally, improving ad and landing-page relevance raises Ad Rank and reduces the bid needed to hold a given position relative to the next eligible competitor, lowering CPC and improving impression share without raising bids (do not invent fixed cent increments or universal CPC multipliers; verify current auction-pricing mechanics in Google Ads Help and measure actual CPC changes in the account).
+Audit the three Quality Score diagnostic components at keyword level (treating Quality Score as a directional diagnostic, never the business outcome):
 1. **Expected CTR:** Tighter ad-group theming plus stronger offer hook in Headline 1.
 2. **Ad Relevance:** Mirror exact query intent in ad copy.
 3. **Landing Page Experience:** Fast mobile load plus exact message match above the fold.
 Fix 'Below Average' components before raising bids.
 
 - **When to use:** Auditing high-CPC Google Search campaigns where Impression Share is lost to Rank or CPCs are inflating.
-- **Failure mode:** Raising max CPC bids on 3/10 Quality Score keywords instead of fixing ad and landing-page relevance, paying a 2x to 3x penalty per click.
+- **Failure mode:** Raising max CPC bids on low Quality Score keywords (with 'Below Average' components) instead of fixing ad and landing-page relevance, inflating CPCs without resolving the underlying relevance drag.
 
 ## 2. 80/20 Search-Term Isolation and Negative-Keyword Hygiene
 
 - **Source:** Perry Marshall, *Ultimate Guide to Google Ads*
 - **Core rule / steps / formula:**
 
-Apply fractal 80/20 economics to search campaigns (roughly 20% of search terms drive 80% of conversions, while the bottom 50% to 80% bleed spend) on a weekly cadence:
+Apply fractal 80/20 economics to search campaigns as a directional Pareto heuristic (a small share of search terms typically drives most conversions while a long tail bleeds spend; always measure the actual split in the account with `sum_by.py`) on a weekly cadence:
 1. Export the Search Terms Report.
 2. Add non-converting and irrelevant intent terms as exact or phrase negatives immediately.
 3. 'Peel and Stick' top-converting search terms into dedicated exact-match ad groups with tailored ad copy and landing pages.

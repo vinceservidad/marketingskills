@@ -90,6 +90,7 @@ End with the **Principle, framework, source** block:
 ## References
 
 - [references/canon-frameworks.md](references/canon-frameworks.md): Parallel-Lives Narrative Contrast (Martin Conroy) and 5-Dimension Benefit Dimensionalization (Clayton Makepeace).
+- [references/page-build-checklist.md](references/page-build-checklist.md): only when the person asks you to build the approved page itself (HTML, a site builder or a CMS). The checks for structure, type, contrast, interaction, media and speed, each reported as passed or failed.
 
 ## Principle and source
 

@@ -26,6 +26,30 @@ When a form submission or booked call is not the final sale:
 3. **Audit loss across 5 layers:** Compare row counts at (a) uncaptured IDs, (b) missing consent, (c) schema/formatting errors, (d) rejected platform imports, and (e) attribution/conversion lag gaps.
 4. **Strict privacy and consent boundary:** Hashing (`SHA-256`) helps matching; it never exempts unconsented users, restricted health/sensitive datasets, or opt-out flags (`20-compliance`). Test with synthetic data first and get explicit owner approval before modifying live pixels or conversion goals.
 
+## 4. Meta Conversions API Gateway (CAPIG) vs. direct CAPI and sGTM
+
+**Conversions API Gateway (CAPIG)** is Meta's self-serve cloud-hosted setup (AWS or partner cloud) configured in Events Manager to route Pixel events server-side across accounts (first-party: https://developers.facebook.com/documentation/ads-commerce/gateway-products/conversions-api-gateway, checked 2026-12-06) (first-party: https://developers.facebook.com/documentation/ads-commerce/conversions-api/guides/gateway, checked 2026-12-06).
+
+| Option | Best fit | Tradeoffs |
+| --- | --- | --- |
+| **CAPIG** | Teams without backend engineering running clean Pixel events across one or more accounts. | Fast setup, automatic Pixel dedup; adds cloud hosting cost and relies on browser events unless paired with CRM uploads. |
+| **Direct CAPI** | Stores or CRMs sending authoritative server purchases, refunds, or Conversion Leads stages. | Full payload control independent of browser blockers; higher build and maintenance work. |
+| **sGTM** | Multi-channel stacks routing first-party events to Meta, Google Ads, and GA4 from one server. | Centralizes vendor consent and routing; requires ongoing sGTM hosting and admin. |
+
+## 5. Meta Event Match Quality (EMQ, 0-10) parameter priority
+
+Events Manager scores server-side `user_data` parameters on a 0-10 EMQ scale (first-party: https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/v25.0/, checked 2026-12-06). Send only consented fields:
+
+| Parameter | Priority | Normalization and hashing rule |
+| --- | --- | --- |
+| `em` (Email) | High | Trim, lowercase, **SHA-256 hash**. |
+| `ph` (Phone) | High | Country code + digits only (no symbols/leading zeros), **SHA-256 hash**. |
+| `external_id` | High | First-party user/CRM ID; **SHA-256 recommended**, must match Pixel and CAPI. |
+| `fbc` | High | Preserve `_fbc` (`fb.1.<timestamp>.<fbclid>`); **never hash**. |
+| `fbp` | Medium-high | Preserve `_fbp` cookie; **never hash**. |
+| `client_ip_address`, `client_user_agent` | Medium | Raw incoming web request IP and user agent; **never hash**. |
+| `fn`, `ln`, `ct`, `st`, `zp`, `country` | Supplemental | Lowercase, stripped punctuation, **SHA-256 hash**. |
+
 ## Sources
 
-Meta Media Buying study guide (Feb 2026) and Associate study guide (Jan 2026); Google Ads Enhanced Conversions for Leads and Data Manager documentation (to confirm URLs and dates against current docs).
+Meta Media Buying study guide (Feb 2026) and Associate study guide (Jan 2026); Google Ads Enhanced Conversions for Leads and Data Manager documentation (to confirm URLs and dates against current docs); Meta Developers CAPIG and CAPI parameter docs cited inline above (checked 2026-12-06).

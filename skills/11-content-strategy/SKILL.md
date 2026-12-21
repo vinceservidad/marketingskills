@@ -42,7 +42,8 @@ Use [references/content-guide.md](references/content-guide.md) for pillar tests,
 6. **Distribution and capture.** For each piece, how it reaches people: owned (email, site), earned (guest spots, partners, PR) or paid (promotion handed to `11-paid-social` or `11-paid-search`). Every pillar has a capture point that turns readers into subscribers the business owns (rent-to-own).
 7. **Cadence and capacity.** Set a cadence the stated capacity can sustain. If capacity is not in `inputs/`, write the cadence as a proposal *(assumption)* and ask who writes, edits and designs, and how many hours a week. Dates and the editorial calendar go to `20-content-calendar`; organic social posting to `11-social`.
 8. **Measurement.** One metric per stage tied to the business outcome (subscribers, lead-magnet downloads, sourced calls or orders), with the attribution method that exists (UTM, "how did you hear about us", sign-up source) or the gap. Views and engagement are signals, not outcomes.
-9. **Check before saving.** Re-read the draft against the Checks and fix any failure.
+9. **Editorial standards and voice (Humanizer v5.0.0).** Require a silent Humanizer v5.0.0 pass (`10-copy-editing`, 26 patterns) on the strategy prose itself and as a pre-publish gate for every brief, pillar piece and repurposed derivative. Match `context/brand.md` voice when present; cut staged intros, faux-profound sayings, forced triads, overused AI vocabulary and one-line summary closers. Use zero em or en dashes in new prose, keep straight quotes, and never invent facts, quotes, stats or experience.
+10. **Check before saving.** Re-read the draft against the Checks and fix any failure.
 
 **Nothing the context doesn't support.** Write no results, numbers, statistics, testimonials, search volumes, offers, features or claims that aren't in `context/` or `inputs/`. Topic ideas that would need data the business doesn't hold are marked *needs data*. Mark inferences `(assumption)` and list what is needed under Open questions. Describe each source only as it reads. Search-engine and platform behaviour claims need a dated first-party source or *to confirm*. Competitor claims need a dated source or an `(assumption)` label.
 
@@ -97,6 +98,7 @@ End with the **Principle, framework, source** block:
 - [ ] Every pillar has a repurposing path, a distribution route and an owned capture point.
 - [ ] Cadence matches stated capacity, or is marked *(assumption)* with the capacity question asked.
 - [ ] Measurement ties each stage to a business outcome with its attribution method or gap; views are not outcomes.
+- [ ] Strategy prose and editorial standards include a silent Humanizer v5.0.0 check (`10-copy-editing`: 26 patterns, zero em/en dashes, brand voice preserved, no invented facts, quotes or experience).
 - [ ] Quotation marks hold only exact source words, and `check_quotes.py` reports clean.
 - [ ] No file in `context/` changed.
 

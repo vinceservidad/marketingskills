@@ -34,3 +34,15 @@ Score observed evidence across Meta's five pillars without recommending universa
 - **Advantage+ Leads / App:** Advantage+ setup defaults when campaign budget, Advantage+ audience, and Advantage+ placements remain active.
 - **Advantage+ audience:** treats targeting preferences as suggestions except hard exclusions (location, minimum age, language, Custom Audience exclusions — *to confirm* in current ad set controls).
 - Never explain delivery volatility as an unverified algorithm change; decompose auction/CPM, creative fatigue, audience saturation, tracking loss, offer, and seasonality separately.
+
+## 5. 2026 Meta AI delivery stack (Andromeda, GEM, Lattice, Value Rules)
+
+- **Andromeda and Entity ID:** Shortlists candidate ads before ranking (first-party: https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/, checked 2026-12-06). Near-duplicates collapse under one **Entity ID** and compete for the same impressions; run materially distinct concepts in consolidated campaigns (`09-ad-creative`).
+- **GEM:** Meta's central ads foundation model unifies cross-surface FB/IG/Reels/Messaging signals (first-party: https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/, checked 2026-12-06). Micro-campaign splits starve signal density.
+- **Meta Lattice:** Cross-objective multi-task ranking that improves cold-start on new formats/placements and delayed-conversion modeling (first-party: https://ai.meta.com/blog/ai-ads-performance-efficiency-meta-lattice/, checked 2026-12-06).
+- **Meta Value Rules:** Ad-set bid multipliers (-90% to +1,000%, *to confirm*) by audience, age, gender, location, mobile OS, or placement inside one campaign without splitting or resetting learning (first-party: https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/value-rules, checked 2026-12-06). Tie multipliers to verified CRM/order margin or LTV (`17-unit-economics`).
+
+## 6. Opportunity Score triage and Advantage+ Sales cap
+
+- **Opportunity Score (0-100):** Point-weighted recommendation adoption score, never proof of margin or lift (first-party: https://www.facebook.com/business/help, checked 2026-12-06). Triage: **Adopt** measurement/overlap hygiene (CAPI dedup, merging same-margin overlap); **Test** format/creative prompts under guardrails; **Reject** prompts breaking constraints (loosening geo/LTV exclusions, unapproved budgets, unvetted creative edits).
+- **Advantage+ Sales existing-customer cap:** Under Advantage+ Sales (first-party: https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-campaigns, checked 2026-12-06), define customer audiences in Advertising Settings and set an explicit existing-customer cap (or hard exclusion for pure acquisition, *to confirm*) so repeat orders never mask flat prospecting.

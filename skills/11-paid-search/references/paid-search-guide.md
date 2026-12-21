@@ -76,3 +76,45 @@ Match types, close variants, bidding strategies and their data needs, conversion
 ## Authorisation
 
 Creating campaigns, changing keywords, negatives, bids, budgets, conversion actions or goals, and pausing or enabling entities are live changes. Each needs the owner's explicit approval, exact scope, rollback, and a check of the account state afterwards (draft, saved, live, verified).
+
+## Worked example: a paid search audit
+
+Synthetic example. Brightway Cleaning is fictional and every figure below is invented to show the method; none of it is evidence about any real account. Read it for the order of the findings and the way each one is evidenced, not for the numbers.
+
+### The situation
+
+Brightway Cleaning sells commercial office cleaning contracts, not house or carpet cleaning. `context/offer.md` holds the Core offer. The owner set the allowable cost per qualified quote request at $150 in `inputs/economics.md`. `inputs/search-terms-2026-10.csv` is the search terms report for 2026-10-01 to 2026-10-31, one Search campaign, with qualified quotes matched from the CRM by the owner:
+
+| search_term | clicks | cost_usd | conversions_platform | qualified_quotes_crm |
+| --- | --- | --- | --- | --- |
+| office cleaning services | 64 | 812.40 | 9 | 5 |
+| commercial cleaning company | 41 | 566.10 | 6 | 3 |
+| janitorial services near me | 30 | 351.00 | 4 | 1 |
+| cleaning jobs | 22 | 148.50 | 0 | 0 |
+| house cleaning | 35 | 297.50 | 5 | 0 |
+| cleaning supplies wholesale | 12 | 96.00 | 0 | 0 |
+| carpet cleaning | 18 | 189.00 | 2 | 0 |
+| office cleaning checklist | 15 | 63.00 | 0 | 0 |
+
+The account's only conversion action is a submission of the contact form, whatever the enquiry.
+
+### What the audit file contains
+
+Totals from `sum_by.py`, labelled *calculated*: 237 clicks, $2,523.50 cost, 26 platform conversions, 9 qualified quotes. All counts are small and one month long, so every cost per outcome below is directional.
+
+#### Findings, ranked by impact
+
+| # | Finding | Evidence | Impact for the period | Fix | Owner approval | Hand-off |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | The conversion action counts every contact form, so bidding learns from enquiries the business cannot serve. | 26 platform conversions against 9 qualified quotes (*calculated*); 7 of the 26 came from "house cleaning" and "carpet cleaning", services Brightway does not sell. | Not calculable in currency: it decides what the bidding optimises for, so it comes first. | Import qualified quotes from the CRM as the primary conversion and make the form submission secondary. | Yes: a conversion-goal change is a live change. | `17-tracking-plan` |
+| 2 | Five search themes with no qualified quote took almost a third of the spend. | "cleaning jobs", "house cleaning", "cleaning supplies wholesale", "carpet cleaning" and "office cleaning checklist": 102 clicks, $794.00, 0 qualified quotes (*calculated*). | $794.00, 31.5% of the period's cost (*calculated*). | Add jobs, house, supplies, wholesale, carpet and checklist as negatives, each with this evidence. | Yes: negatives are a live change. | none |
+| 3 | The relevant terms cost more per qualified quote than the owner allows. | Office cleaning services $162.48 (n=5), commercial cleaning company $188.70 (n=3), janitorial services near me $351.00 (n=1); $1,729.50 for 9 qualified quotes, $192.17 each (*calculated*). | $379.50 above the $150 allowance on 9 quotes (*calculated*). | Fix findings 1 and 2 first, then check that each term's landing page answers that search (`12-landing-page`) and re-read after the next full month. | No, until a bid or keyword change is proposed. | `12-landing-page` |
+
+#### What not to change yet
+
+- Do not pause "janitorial services near me": one qualified quote is too few to judge it.
+- Do not raise the budget: the account is above the allowable cost on its relevant terms, and budget increases belong to `19-scale-paid`.
+
+### Why this order
+
+Finding 1 is first even though it has no currency figure, because findings 2 and 3 are only as good as the outcome the account is judged on. Waste is ranked by cost, and the excess over the allowable cost comes after it, because removing the waste changes what the relevant terms are left to do. The audit changes nothing in the account; each fix waits for the owner's approval.

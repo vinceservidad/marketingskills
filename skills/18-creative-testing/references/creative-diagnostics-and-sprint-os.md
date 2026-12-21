@@ -21,6 +21,8 @@ Run creative testing as an explicit feedback loop rather than ad-hoc boosts:
 3. **Portfolio cadence heuristic (owner sets capacity):** Aim roughly `70%` of testing output at single-variable iterations of proven winning angles (new hooks, new creators, static vs. video adaptations) and `30%` at net-new persona, desire, or mechanic swings (`09-angle-matrix`, `09-ad-creative`), labelled heuristic.
 4. **Track Creative Hit Rate:** Divide validated winners by net-new concepts tested each month to spot research gaps vs. production bottlenecks.
 5. **Structured naming taxonomy:** Enforce consistent tags such as `ConceptID_Angle_Hook_Format_Creator_YYYYMM` in ad names so `scripts/sum_by.py` aggregates performance cleanly by angle, hook, or creator across campaigns.
+6. **ABO sandbox to CBO/Advantage+ post-ID graduation:** Test new concepts in an ABO sandbox (or Meta A/B Test, *to confirm*) with equal spend floors so delivery skew does not starve bets. Graduate winners into CBO or Advantage+ Sales via **existing Post ID** (*to confirm* support) only after hitting sample floors and allowable cost per verified outcome (`17-unit-economics`); hand scaling to `19-scale-paid`.
+7. **Entity ID duplicate-suppression check:** Screen Meta batches for Andromeda **Entity ID** collapse (first-party: https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/, checked 2026-12-06). Variants sharing an opening scene or template with caption/button tweaks collapse under one Entity ID and suppress duplicate delivery.
 
 ## 3. Meta Creative Learning Agenda
 
