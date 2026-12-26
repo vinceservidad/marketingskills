@@ -1,10 +1,10 @@
-# Marketing Skills
+# MKT Skills
 
-133 marketing skills for AI agents: a marketing router (`00-router`) plus 132 skills across 20 sections covering market research, customer research, positioning, offers, copywriting, creative strategy, paid ads, shopping feeds, local SEO, marketplaces, WhatsApp, funnels, CRO, sales, retention, referrals, measurement, experimentation, growth, and operations.
+**Marketing Skills for AI Agents.** 133 marketing skills for AI agents: a marketing router (`00-router`) plus 132 skills across 20 sections covering market research, customer research, positioning, offers, copywriting, creative strategy, paid ads, shopping feeds, local SEO, marketplaces, WhatsApp, funnels, CRO, sales, retention, referrals, measurement, experimentation, growth, and operations.
 
 Works with Claude Code, OpenAI Codex, Cursor, Windsurf, GitHub Copilot, Antigravity, and any agent that supports the [Agent Skills spec](https://agentskills.io).
 
-Built by [Vince Servidad](https://www.vinceservidad.com/) · Website: <https://mktskills.com>
+Built by [Vince Servidad](https://www.vinceservidad.com/) · Website: <https://mktskills.com> · Public repository: <https://github.com/vinceservidad/marketingskills>
 
 ## Install
 
@@ -78,7 +78,7 @@ Setup help: <https://mktskills.com/support>
 
 ## About this repository
 
-This repository is generated from the Marketing Skills source and updated on each release. Please open issues here; pull requests that edit `skills/` directly will be overwritten on the next sync.
+This repository is generated from the MKT Skills source and updated on each release. Please open issues here; pull requests that edit `skills/` directly will be overwritten on the next sync.
 
 ## Validate before release
 

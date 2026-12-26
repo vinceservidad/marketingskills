@@ -39,6 +39,10 @@ for folder in folders:
         errors.append(f"{path}: missing description")
 
 readme = Path("README.md").read_text()
+if not readme.startswith("# MKT Skills\n"):
+    errors.append("README.md: expected the public brand heading '# MKT Skills'")
+if "https://mktskills.com" not in readme:
+    errors.append("README.md: expected a link to https://mktskills.com")
 if "https://mktskills.com/mcp" not in readme.splitlines():
     errors.append("README.md: expected the canonical MCP URL on its own line")
 if "python3 scripts/validate.py" not in readme:

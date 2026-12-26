@@ -5,7 +5,7 @@ Guide to removing AI writing tells while preserving voice and evidence. Combines
 ## 1. Truth, Voice, and Evidence Guardrail
 
 - **Slop and truth:** Simon Willison defines slop as low-effort, unrequested synthetic prose; Harry Frankfurt (*On Bullshit*) defines bullshit as indifference to truth. AI copy becomes bullshit when confident syntax pads weak claims or invents specifics.
-- **Marketing Skills guardrail (CRITICAL):** Humanizer v4/v5 permits adding a general fact you know to be true when prose feels flat. In Marketing Skills, that NEVER authorizes inventing business-specific prices, offers, guarantees, metrics, customer quotes, or results. Every business claim must trace to `inputs/` or `context/`, or be marked `(assumption)` or *needs proof*. When proof is missing, simplify or ask.
+- **Marketing Skills guardrail:** Humanizer v5.0.0 permits adding a general fact you know to be true when prose feels flat. In Marketing Skills, that never authorizes inventing business-specific prices, offers, guarantees, metrics, customer quotes, or results. Every business claim must trace to `inputs/` or `context/`, or be marked `(assumption)` or *needs proof*. When proof is missing, simplify or ask.
 - **False-positive guardrail:** Never accuse a writer of AI authorship or reject copy over one word. Isolated formal verbs (ordinary in regional or academic English) prove nothing alone. Require a cluster of structural tells and read aloud in spoken rhythm (Paul Graham, "Write Like You Talk").
 
 ## 2. Start With the Reader
