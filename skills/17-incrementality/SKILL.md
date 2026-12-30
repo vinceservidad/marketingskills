@@ -17,10 +17,10 @@ Save the test design as a Markdown file in `work/17-measurement/` when the requi
 
 ## Needs (read before writing)
 
-No context section is required: this skill works from the data in `inputs/`. Spend, outcome data by region or group, and the decision in `inputs/` are the evidence.
+Use the request and project evidence for the decision, marketing spend and outcome at the relevant region or group level.
 - If present, also read `context/offer.md` → Price and model; spend, sales by region and week, platform reports, tracking notes and the decision in `inputs/`; any work in `work/17-measurement/17-attribution-*.md`, `17-unit-economics-*.md` or `work/18-experimentation/`.
-- **When `inputs/` contains spend and monthly store/subscriber totals or margin/retention notes** (even without a regional breakdown CSV yet), **write the complete draft test design file** to `work/17-measurement/17-incrementality-<YYYY-MM-DD>-<slug>.md`; never stop with just a reply outline. Compute unit-economics contribution margin and break-even incremental CAC from `inputs/`, size the test duration from baseline monthly volume with explicit assumptions, specify matched US regions fixed before launch (noting pre-launch baseline export needed to balance them), and write the read rule and guardrails in advance.
-- **No data:** Only when `inputs/` has no spend or store/outcome figures at all, present the full structural test design directly in your reply (decision, method and pre-fixed matched groups, store/CRM outcome, guardrails, and pre-written read rule) without guessing duration or expected lift, list the data needed to size it (spend by channel, new customers by region and week) and explicitly state **how to provide it** (drop exports in `inputs/` or paste into chat), and save no file in `work/17-measurement/` until the data arrives. A stop reply still ends with the **Principle, framework, source** block.
+- **When spend and aggregate store, subscriber or economics data exist:** Write the full draft. Calculate contribution margin and break-even incremental CAC only from the necessary inputs. Mark any duration scenario based on aggregate volume as provisional, with its assumptions. For geo-lift, record the advertiser's actual eligible geography and export requirements for weekly outcomes and spend; leave market assignments pending until eligibility, comparability, spillover and power can be checked.
+- **No spend or outcome data:** Give a structural design in the reply, including the decision, proposed method, group assignment rule, store or CRM outcome, guardrails and read rule. Specify the eligible audience or geography and baseline outcome and spend exports needed to size the design. Ask the user to drop the exports in `inputs/` or paste them into chat. Leave duration, expected lift and group assignments open until evidence supports them. Wait for the data before saving a design file. End with the **Principle, framework, source** block.
 
 ## Process
 
@@ -31,11 +31,11 @@ Use [references/incrementality-guide.md](references/incrementality-guide.md) for
 - See [references/canon-frameworks.md](references/canon-frameworks.md) for John Philip Jones's STAS (Short-Term Advertising Strength) and concave response audit.
 
 1. **One decision.** State the decision the test informs (double, hold or cut a channel) and the effect size that would change it, from the business's own unit economics.
-2. **Design.** Choose the method: a user holdout (where the platform supports it), a geo-lift test (regions on and off), or a time-based on/off with controls. Fix the groups before launch, matched on past sales; the platform's own lift studies are facts to cite with URL and date or mark *to confirm*.
+2. **Design.** Use a randomized user-level holdout when requested and supported by an eligible audience, assignment mechanism, outcome capture and sufficient volume. Use geo-lift when spend can be varied independently by market in the advertiser's actual operating geography. Select geo groups only after the pre-period data support matching on outcome levels and trends, acceptable spillover and adequate power. If the requested method is infeasible, state the missing requirement and evaluate a feasible design. Fix the groups and treatment before launch. Cite platform capabilities with URL and date or mark them *to confirm*.
 3. **Outcome.** Measure in the system of record (new customers, orders, revenue by region from the store or CRM), not platform conversions. Fix collection defects first (`17-tracking-plan`).
-4. **Size and duration.** From baseline volume and variability by region, estimate whether the test can detect the effect that matters in the planned weeks, with the arithmetic or the assumptions shown; if it can't, say so and change the design.
+4. **Size and duration.** Use the baseline volume and variability for the proposed assignment unit (users, markets or time periods). Show the assumptions and whether the test can detect the effect that matters. When the inputs are insufficient, keep sizing pending and list the data needed.
 5. **Guardrails.** Spend cap, stop rules for harm, no other big changes in test regions during the test, and a pre-written read rule.
-6. **Read.** Lift = test minus control (scaled), with uncertainty; incremental CAC = test spend ÷ incremental customers. Scope the learning to the season, offer and channel tested.
+6. **Read.** Analyze once the planned data have accrued, using the pre-written read rule. Report scaled test-minus-control lift with uncertainty and incremental CAC where the estimated incremental customer count supports it. Scope the result to the tested period, offer and channel.
 7. **Approval.** The design is a draft. Changing campaign targeting or budgets for the test needs the owner's explicit approval.
 8. **Check before saving.** Re-read the draft against the Checks and fix any failure.
 
@@ -53,7 +53,7 @@ Status: draft for the owner's approval; no campaign changed
 ## The decision and the effect that matters
 ## Design
 ## Groups or regions
-| Group | Regions | Past baseline (source) | Treatment |
+| Group | Eligible users or regions | Past baseline (source) | Treatment |
 | --- | --- | --- | --- |
 ## Outcome and data
 ## Size and duration
@@ -86,7 +86,7 @@ End with the **Principle, framework, source** block:
 ## Checks
 
 - [ ] One decision and the effect size that matters are stated from the business's own economics.
-- [ ] Groups are fixed before launch and matched on past data; outcomes come from the system of record.
+- [ ] Verify eligibility, balance and power at the selected assignment unit before fixing groups and launching. Use actual operating markets for geo-lift and random assignment for a user holdout. Outcomes come from the system of record.
 - [ ] Duration and power are estimated with assumptions shown, or the limit is stated.
 - [ ] Guardrails and the read rule are written before launch; platform facts are dated or *to confirm*.
 - [ ] The learning is scoped to the conditions tested; nothing changes without approval.

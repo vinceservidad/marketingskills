@@ -205,7 +205,7 @@ Job: close higher-ticket or complex deals in conversation, where a page cannot d
 | `14-objection-handling` | built | Prepare answers to sales objections and the order to handle them in. | `work/14-sales/` | `message.md#Objection map` or `customer.md#Beliefs, objections and drivers` | nothing |
 | `14-prospecting` | built | Build prospect lists and a prospecting cadence for the ICP. | `work/14-sales/` | `customer.md#ICP and personas` | nothing |
 | `14-lead-scoring` | built | Score and qualify leads (BANT, fit and intent) and route them to sales. | `work/14-sales/` | `customer.md#ICP and personas` | nothing |
-| `14-sales-enablement` | built | Build battle cards, one-pagers and decks that sales actually uses. | `work/14-sales/` | `positioning.md#Competitive alternatives` or `market.md#Competitors and alternatives`; `message.md#Proof stack` or `message.md#Objection map` | nothing |
+| `14-sales-enablement` | built | Build battle cards, one-pagers and decks that sales actually uses. | `work/14-sales/` | `positioning.md#Competitive alternatives` or `market.md#Competitors and alternatives` or `customer.md#Current alternatives`; `message.md#Proof stack` or `message.md#Objection map` | nothing |
 | `14-dm-selling` | built | Sell in DMs and chat: open, qualify, invite, close. | `work/14-sales/` | `offer.md#Core offer`; `customer.md#ICP and personas` | nothing |
 
 ## Q6. What happens after?

@@ -5,7 +5,7 @@
   python3 pmf_score.py survey.csv q1_disappointment segment   answer column, then a column to split by
 
 Rows starting with # are ignored. Answers like "N/A", "no longer use" or blank are excluded from the
-denominator and counted separately. Prints n, counts per answer, the very-disappointed share and a 95%
+denominator and counted separately from unrecognized answers. Prints n, counts per answer, the very-disappointed share and a 95%
 Wilson interval, so a small sample is visible. The 40% line is Ellis's heuristic, not a law: report the
 number and its n, never "PMF achieved" from the score alone.
 """
@@ -17,8 +17,6 @@ from pathlib import Path
 
 
 def wilson(k, n, z=1.96):
-    if n == 0:
-        return (0.0, 0.0)
     p = k / n
     d = 1 + z * z / n
     c = p + z * z / (2 * n)
@@ -26,20 +24,40 @@ def wilson(k, n, z=1.96):
     return ((c - h) / d, (c + h) / d)
 
 
-def excluded(a):
-    a = a.strip().lower()
-    return not a or a.startswith("n/a") or "no longer" in a or a == "na"
+VALID_ANSWERS = {
+    "very disappointed": "very disappointed",
+    "somewhat disappointed": "somewhat disappointed",
+    "not disappointed": "not disappointed",
+    "not disappointed (it isn't really that useful)": "not disappointed",
+}
+EXCLUDED_ANSWERS = {"", "na", "n/a", "no longer use", "n/a, i no longer use it"}
 
 
 def report(label, answers):
-    valid = [a for a in answers if not excluded(a)]
-    n = len(valid)
-    very = sum(a.strip().lower().startswith("very") for a in valid)
-    counts = collections.Counter(a.strip() for a in answers)
-    lo, hi = wilson(very, n)
-    share = f"{very}/{n} = {very / n:.0%}" if n else "0/0"
-    print(f"{label}: n={n} (excluded {len(answers) - n}); very disappointed {share}; 95% interval {lo:.0%} to {hi:.0%}; "
-          + ", ".join(f"{k} {v}" for k, v in sorted(counts.items(), key=lambda kv: -kv[1])))
+    counts = collections.Counter()
+    unrecognized = collections.Counter()
+    excluded = 0
+    for answer in answers:
+        normalized = " ".join((answer or "").casefold().replace("’", "'").split())
+        if normalized in EXCLUDED_ANSWERS:
+            excluded += 1
+        elif normalized in VALID_ANSWERS:
+            counts[VALID_ANSWERS[normalized]] += 1
+        else:
+            unrecognized[normalized] += 1
+
+    n = sum(counts.values())
+    very = counts["very disappointed"]
+    parts = [f"{label}: n={n} (excluded {excluded}, unrecognized {sum(unrecognized.values())})"]
+    if n:
+        lo, hi = wilson(very, n)
+        parts.extend([f"very disappointed {very}/{n} = {very / n:.0%}", f"95% interval {lo:.0%} to {hi:.0%}"])
+    else:
+        parts.extend(["very disappointed n/a", "95% interval n/a"])
+    parts.extend(f"{answer} {count}" for answer, count in counts.most_common())
+    if unrecognized:
+        parts.append("unrecognized: " + ", ".join(f"{answer!r} {count}" for answer, count in unrecognized.most_common()))
+    print("; ".join(parts))
 
 
 def main():

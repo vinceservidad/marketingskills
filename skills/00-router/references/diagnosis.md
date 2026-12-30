@@ -39,7 +39,7 @@ Use the context file first; use the user's numbers to confirm.
 
 ## Order of fixes
 
-Upstream before downstream: Customer → Awareness → Offer → Message → Copywriting → Funnel → Distribution → Conversion → Sales → Retention → Measurement. When two sections are both weak, fix the earlier one first unless the user's numbers isolate the later one (for example, a strong offer with a 0.2% landing-page conversion rate on warm traffic points at the page).
+When two sections appear weak, address the earlier decision first unless evidence isolates the later constraint. A low landing-page conversion rate alone cannot identify its cause. Check tracking, audience mix and qualification before blaming the page.
 
 ## Where do I start
 

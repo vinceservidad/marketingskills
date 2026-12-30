@@ -21,15 +21,15 @@ A current-state claim is verified only against the first-party source of the pla
 
 | Platform family | First-party source to check | Owning skill |
 |---|---|---|
-| Google Ads, including YouTube video campaigns | Google's own Google Ads and YouTube help and developer documentation | `$google-ads`, `$youtube-ads` |
-| Meta | Meta's own business help and developer documentation | `$meta-ads` |
-| TikTok | TikTok's own ads and business help documentation | `$tiktok-ads` |
-| LinkedIn | LinkedIn's own Marketing Solutions help and developer documentation | `$linkedin-ads` |
-| Demand-side platforms and verification vendors | The DSP's or vendor's own documentation and published methodology; for an industry standard, the standards body's own publication | `$programmatic` |
-| Mailbox providers | Each provider's own published sender requirements and privacy documentation | `$lifecycle-marketing` |
-| Search engines | Each search engine's own search and webmaster documentation | `$seo` |
-| Organic social and video platforms | The platform's own help, creator, and transparency documentation | `$organic-social` |
-| Commerce and analytics platforms, such as Shopify, Google Analytics 4, and tag managers | The platform's own help center and developer documentation | `$cro` for storefront and checkout; `$tracking-measurement` for analytics events, tags, and attribution; `$marketing-analytics` for exports, connectors, and pipelines |
+| Google Ads, including YouTube video campaigns | Google's own Google Ads and YouTube help and developer documentation | `11-paid-search`, `11-channel-selection` |
+| Meta | Meta's own business help and developer documentation | `11-paid-social` |
+| TikTok | TikTok's own ads and business help documentation | `11-paid-social` |
+| LinkedIn | LinkedIn's own Marketing Solutions help and developer documentation | `11-paid-social` |
+| Demand-side platforms and verification vendors | The DSP's or vendor's own documentation and published methodology; for an industry standard, the standards body's own publication | `11-channel-selection` |
+| Mailbox providers | Each provider's own published sender requirements and privacy documentation | `15-lifecycle` |
+| Search engines | Each search engine's own search and webmaster documentation | `11-seo` |
+| Organic social and video platforms | The platform's own help, creator, and transparency documentation | `11-social` |
+| Commerce and analytics platforms, such as Shopify, Google Analytics 4, and tag managers | The platform's own help center and developer documentation | `13-cro-audit` for storefront and checkout; `17-tracking-plan` for analytics events, tags, and attribution; `17-analytics` for exports, connectors, and pipelines |
 
 The owning skill applies this contract; this table does not certify that any listed source currently documents a given behavior. A claim's change class comes from what the claim is about, using the [freshness gates](#freshness-gates), not from its platform family.
 
@@ -61,7 +61,7 @@ Always perform a live first-party check regardless of age when the user asks for
 2. Record the source URL, verification date, and the exact claim supported. A registry entry also records the page title. An inline citation may omit the title because it sits next to the claim it supports; include the title where several claims share one source line or where the URL alone would not identify the page.
 3. Treat marketing claims and platform case studies as vendor evidence, not guaranteed outcomes.
 4. Do not infer access from documentation: rollouts can depend on account, country, objective, inventory, permissions, or experiment enrollment.
-5. Preserve the stable strategic concept in `library/contracts/GLOSSARY.md`; map the current interface label separately.
+5. Preserve the stable strategic concept in `GLOSSARY.md`; map the current interface label separately.
 6. When a material label, control, eligibility rule, or reporting capability changes, update the platform registry (Google Ads or Meta) or, for any other platform, the inline citation in the affected skill or reference, together with the skill decision rules, evaluation case, and `docs/CHANGELOG.md`.
 7. If a first-party source cannot be reached, do not state its specifics; record the claim as unverified and name the check still required.
 
