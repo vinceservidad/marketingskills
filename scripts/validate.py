@@ -38,7 +38,7 @@ for folder in folders:
     if not isinstance(description, str) or not description.strip():
         errors.append(f"{path}: missing description")
 
-readme = Path("README.md").read_text()
+readme = Path("README.md").read_text(encoding="utf-8")
 if not readme.startswith("# MKT Skills\n"):
     errors.append("README.md: expected the public brand heading '# MKT Skills'")
 if "https://mktskills.com" not in readme:
@@ -54,27 +54,68 @@ for path in skills.rglob("*.md"):
             errors.append(f"{path}: broken link to {target}")
 
 index = router / "references/skills.md"
-built = re.findall(r"^\| `([^`]+)` \| built \|", index.read_text(), re.M)
+built = re.findall(r"^\| `([^`]+)` \| built \|", index.read_text(encoding="utf-8"), re.M)
 if set(built) != expected - {"00-router"} or len(built) != len(set(built)):
     errors.append(f"{index}: check duplicate rows and mismatches {set(built) ^ (expected - {'00-router'})}")
 
 market = Path(".claude-plugin/marketplace.json")
-catalog = json.loads(market.read_text())
-listed = [s for plugin in catalog["plugins"] for s in plugin.get("skills", [])]
-paths = {f"./{folder}" for folder in folders}
-for entry in sorted(paths | set(listed)):
-    if entry not in paths or listed.count(entry) != 1:
-        errors.append(f"{market}: unknown, missing or duplicate skill {entry}")
+catalog = json.loads(market.read_text(encoding="utf-8"))
+plugins = catalog["plugins"]
+names = [plugin["name"] for plugin in plugins]
+if len(set(names)) != 10 or len(names) != 10 or "marketingskills" not in names:
+    errors.append(f"{market}: expected the full bundle and nine unique packs")
+
+
+def tree(folder):
+    return {p.relative_to(folder): p.read_bytes() for p in folder.rglob("*") if p.is_file()
+            and "__pycache__" not in p.parts and p.name != ".DS_Store"}
+
+
+listed = []
+for plugin in plugins:
+    name = plugin["name"]
+    full = name == "marketingskills"
+    root = Path(".") if full else market.parent / "packs" / name
+    if Path(plugin["source"]) != root or "skills" in plugin or not plugin.get("strict", True):
+        errors.append(f"{market}: conflicting plugin configuration for {name}")
+        continue
+    if full:
+        continue
+    meta = json.loads((root / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
+    if (meta["name"] != name or meta["version"] != catalog["metadata"]["version"]
+            or meta["skills"] != "./skills"):
+        errors.append(f"{root}: pack manifest mismatch")
+    members = list((root / "skills").glob("*/SKILL.md"))
+    if not members:
+        errors.append(f"{root}: empty pack")
+    for member in members:
+        folder = member.parent
+        listed.append(folder.name)
+        if tree(folder) != tree(skills / folder.name):
+            errors.append(f"{folder}: pack differs from full bundle")
+if sorted(listed) != sorted(expected):
+    errors.append(f"{market}: each skill must belong to exactly one modular pack")
+
+for path in skills.glob("*/_shared/*.md"):
+    text = path.read_text(encoding="utf-8")
+    if re.search(r"\$[a-z]+(?:-[a-z]+)*|templates/knowledge-artifact.md|library/contracts/", text):
+        errors.append(f"{path}: private reference in public distribution")
+    for name in re.findall(r"`(\d{2}-[a-z][a-z-]*)`", text):
+        if name not in expected:
+            errors.append(f"{path}: unknown skill {name}")
 
 for path in map(Path, ["plugin.json", ".claude-plugin/plugin.json",
                        ".cursor-plugin/plugin.json", ".codex-plugin/plugin.json"]):
-    manifest = json.loads(path.read_text())
+    manifest = json.loads(path.read_text(encoding="utf-8"))
     if manifest.get("version") != catalog["metadata"]["version"]:
         errors.append(f"{path}: version differs from {market}")
     if path.parent != Path(".") and Path(manifest.get("skills", "")) != skills:
         errors.append(f"{path}: expected skills directory ./skills")
     if not manifest["description"].startswith(f"{len(expected)} marketing skills "):
         errors.append(f"{path}: expected {len(expected)} marketing skills")
+
+if "ctx7 skills install" in readme:
+    errors.append("README.md: unsupported Context7 command")
 
 if errors:
     sys.exit("\n".join(errors))

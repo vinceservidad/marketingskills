@@ -14,9 +14,6 @@ Built by [Vince Servidad](https://www.vinceservidad.com/) · Website: <https://m
 # Install all 133 skills (Vercel skills CLI)
 npx skills add vinceservidad/marketingskills
 
-# Or via Context7 CLI
-npx ctx7 skills install /vinceservidad/marketingskills
-
 # List all available skills
 npx skills add vinceservidad/marketingskills --list
 
@@ -26,7 +23,7 @@ npx skills add vinceservidad/marketingskills --skill 00-router 07-offer-design 1
 
 ### Option 2: Claude Code Plugin
 
-Install everything or pick only the sections you need:
+For Claude Code 2.1.275 or later, install the full plugin or select individual packs. Use `/plugin` to check that each pack loads.
 
 ```bash
 # All 133 skills
@@ -66,7 +63,7 @@ Then run `/plugins` inside Codex and select **marketingskills**.
 agy plugin install https://github.com/vinceservidad/marketingskills
 ```
 
-### Option 6: ChatGPT and Claude.ai (no login required)
+### Option 6: ChatGPT and Claude.ai (no MKT Skills login required)
 
 Add the read-only remote MCP connector:
 

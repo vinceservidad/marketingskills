@@ -60,7 +60,7 @@ The order is a dependency guide, not a mandatory writing format. A single skill 
 
 ## Artifact metadata contract
 
-When creating or materially revising an OS artifact, record the following fields. Use templates/knowledge-artifact.md when a standalone artifact needs a header.
+When creating or materially revising an OS artifact, record the following fields. Use the field list below when a standalone artifact needs a header.
 
 ```yaml
 artifact_type: strategy | framework | model | methodology | process | playbook | sop | pattern | hypothesis | tactic | technique | template | checklist | best-practice | heuristic | policy | standard
@@ -78,15 +78,4 @@ rollback_or_stop: containment or test stopping condition when action is involved
 
 Metadata is a decision aid, not a substitute for the evidence or the artifact itself. Do not mark an artifact `live-verified` without matching verification.
 
-`evidence_status` combines the analysis claim labels in `library/contracts/GLOSSARY.md` with the platform-currency states `officially-documented` and `account-visible` from `library/contracts/PLATFORM-CURRENCY.md`. It is artifact metadata: it is not an intake evidence-register state, a causal-ladder level, or a scaling proof level, and `experimentally-observed` does not by itself support a causal or mechanism claim. Record those grades separately when they apply.
-
-## OS mapping
-
-- `AGENTS.md`, `library/contracts/PLATFORM-CURRENCY.md`, and policies are principles, standards, and governance.
-- `library/contracts/GLOSSARY.md` contains definitions and metric contracts.
-- `library/frameworks/` contains frameworks and models.
-- `SKILL.md` files contain methodologies, decision rules, and QA.
-- `library/playbooks/` contains processes, SOP-like workflows, and scenario adaptations.
-- `references/` contains techniques, platform detail, patterns, and scoped best practices.
-- `library/templates/` contains reusable output structures and checklists.
-- `tests/evaluations/` validates whether the layers are being used correctly.
+`evidence_status` combines the analysis claim labels in `GLOSSARY.md` with the platform-currency states `officially-documented` and `account-visible` from `PLATFORM-CURRENCY.md`. It is artifact metadata: it is not an intake evidence-register state, a causal-ladder level, or a scaling proof level, and `experimentally-observed` does not by itself support a causal or mechanism claim. Record those grades separately when they apply.

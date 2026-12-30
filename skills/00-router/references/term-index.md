@@ -1,6 +1,6 @@
 # Term index
 
-Every term in the master index, with the skill that owns the decision. Generated from `catalog.json` by `tools/build.py`; do not edit by hand. When a user names a framework, tactic or metric, route to its owner.
+Look up the owner when the user asks to learn a framework, tactic or metric. For a build request, use the skill index to find the requested deliverable's owner and carry the named term into its brief as the method or constraint.
 
 | Term | Owning section | Skill |
 | --- | --- | --- |

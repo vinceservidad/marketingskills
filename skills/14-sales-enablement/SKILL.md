@@ -17,12 +17,12 @@ Save the enablement kit as a Markdown file in `work/14-sales/` when the required
 
 ## Needs (read before writing)
 
-Required (drafted or confirmed, with content):
+Required (drafted or confirmed project evidence, with content supplied in these sections or directly in the request or project materials):
 - One of: `context/positioning.md` → **Competitive alternatives** (from `06-positioning-statement`), `context/market.md` → **Competitors and alternatives** (from `01-competitor-profiling`), or `context/customer.md` → **Current alternatives** (from `02-customer-research`): what buyers compare the offer against.
 - `context/message.md` → **Proof stack** (from `08-proof-stack`) or `context/message.md` → **Objection map**, from `08-objection-map`: the proof and the answers the assets carry.
 - If present, also read `context/positioning.md` → Positioning statement; `context/offer.md` → Core offer, Price and model, Guarantee; `context/customer.md` → Voice of customer, Beliefs, objections and drivers; `context/brand.md` → Voice, Distinctive assets; sales notes, the questions prospects ask, existing materials and permission notes in `inputs/`; any work in `work/06-positioning/06-competitor-pages-*.md` or `work/14-sales/`.
-- If **any** of `context/positioning.md` → Competitive alternatives, `context/market.md` → Competitors and alternatives, or `context/customer.md` → Current alternatives already has content (and **either** Proof stack **or** Objection map has content), all required upstream sections are already satisfied: **do NOT invoke `01-competitor-profiling` or any other upstream skill, and do NOT modify any file in `context/`** — write ONLY to `work/14-sales/`.
-- Only when **all three** alternatives sections are empty, or both proof/objection sections are empty:
+- Proceed directly when at least one alternatives source and at least one proof or objection source are already available. Cite the evidence and write only to `work/14-sales/`.
+- If the evidence for alternatives or proof/objections is genuinely missing, resolve that prerequisite alone:
   - **The upstream evidence exists** (competitor notes, sales notes or reviews in `inputs/`): run the skill that fills the missing section (`01-competitor-profiling`, `06-positioning-statement`, `08-proof-stack` or `08-objection-map`) first, then continue.
   - **It doesn't:** stop. Name every missing section with the skill that fills it (Competitive alternatives → `06-positioning-statement`; Competitors and alternatives → `01-competitor-profiling`; Proof stack → `08-proof-stack`; Objection map → `08-objection-map`), and ask for evidence, not a description. Write nothing. A stop reply still ends with the **Principle, framework, source** block.
 - If `06-positioning-statement` is not loaded, stop and say: enable mkt-q2-offer.
@@ -47,7 +47,7 @@ Use [references/enablement-guide.md](references/enablement-guide.md) for battle 
 7. **Approval.** The kit is a draft. Sharing assets with prospects or publishing competitor comparisons needs the owner's explicit approval.
 8. **Check before saving.** Re-read the draft against the Checks and fix any failure.
 
-**Nothing the context doesn't support.** Write no competitor facts, prices, results, client names, quotes or claims that aren't in `context/` or `inputs/`. Mark inferences `(assumption)` and list what is needed under Open questions. Count from files with [scripts/tally.py](scripts/tally.py) or [scripts/sum_by.py](scripts/sum_by.py), never by eye. No third-party benchmark is evidence about this business.
+**Ground all claims in evidence.** Use only competitor facts, prices, results, client names, quotations and claims supported by the request, `context/` or `inputs/`. Mark inferences `(assumption)` and list open questions. Follow the counting instructions for [scripts/tally.py](scripts/tally.py) or [scripts/sum_by.py](scripts/sum_by.py). Treat third-party benchmarks as external context.
 
 ## Output
 
