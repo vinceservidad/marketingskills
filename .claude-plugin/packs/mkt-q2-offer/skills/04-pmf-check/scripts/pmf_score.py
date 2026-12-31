@@ -64,21 +64,35 @@ def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     path = Path(sys.argv[1])
-    lines = [l for l in path.read_text(encoding="utf-8", errors="replace").splitlines() if l.strip() and not l.lstrip().startswith("#")]
-    rows = list(csv.DictReader(lines))
+    lines = [l for l in path.read_text(encoding="utf-8-sig", errors="replace").splitlines() if l.strip() and not l.lstrip().startswith("#")]
+    reader = csv.DictReader(lines)
+    headers = reader.fieldnames or []
+    if len(headers) != len(set(headers)):
+        sys.exit("duplicate CSV headers")
+    by = sys.argv[3] if len(sys.argv) > 3 else None
+    if by is not None and by not in headers:
+        sys.exit(f"missing CSV column: {by}")
+    rows = list(reader)
     if not rows:
         sys.exit("no rows")
-    col = sys.argv[2] if len(sys.argv) > 2 else next((c for c in rows[0] if "disappoint" in c.lower()), None)
+    col = sys.argv[2] if len(sys.argv) > 2 else next((c for c in headers if "disappoint" in c.lower()), None)
     if not col:
         sys.exit("name the answer column: python3 pmf_score.py survey.csv <column> [group column]")
-    report("all", [r[col] for r in rows])
-    if len(sys.argv) > 3:
-        by = sys.argv[3]
-        groups = collections.defaultdict(list)
-        for r in rows:
-            groups[r.get(by, "")].append(r[col])
-        for g in sorted(groups):
-            report(f"{by}={g}", groups[g])
+    if col not in headers:
+        sys.exit(f"missing CSV column: {col}")
+    groups = collections.defaultdict(list)
+    for number, row in enumerate(rows, start=1):
+        if None in row:
+            sys.exit(f"extra fields in CSV data row {number}")
+        if row[col] is None:
+            sys.exit(f"CSV data row {number} is missing a field for column: {col}")
+        if by is not None:
+            if row[by] is None:
+                sys.exit(f"CSV data row {number} is missing a field for column: {by}")
+            groups[row[by]].append(row[col])
+    report("all", [row[col] for row in rows])
+    for group in sorted(groups):
+        report(f"{by}={group}", groups[group])
 
 
 if __name__ == "__main__":
