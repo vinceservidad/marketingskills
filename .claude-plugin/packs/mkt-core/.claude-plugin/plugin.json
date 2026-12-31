@@ -1,6 +1,6 @@
 {
   "name": "mkt-core",
   "description": "The diagnosis router: maps a symptom or \"where do I start\" to question, section and skill.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "skills": "./skills"
 }

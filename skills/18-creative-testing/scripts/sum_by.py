@@ -6,6 +6,8 @@
   python3 sum_by.py export.csv concept --ratio spend_usd/calls_qualified --ratio clicks/impressions
 
 Lines starting with # are ignored. Use "-" as the group to total the whole file.
+When columns are omitted, any column other than the group with at least one
+parseable number (including a non-finite number) is selected.
 Rows with missing, invalid or non-finite values are counted as rejected. Totals
 and ratios that depend on those values are unavailable unless you explicitly
 choose --missing zero to substitute zeros for the rejected values.
@@ -19,10 +21,9 @@ from pathlib import Path
 
 def num(value):
     try:
-        number = float(str(value).replace(",", "").replace("$", "").replace("%", ""))
+        return float(str(value).replace(",", "").replace("$", "").replace("%", ""))
     except ValueError:
         return None
-    return number if math.isfinite(number) else None
 
 
 def ratio_columns(value):
@@ -62,13 +63,17 @@ def main():
     if not rows:
         parser.error("no rows")
 
-    numeric = args.columns or [column for column in headers if column != args.group
-                               and any(num(row[column]) is not None for row in rows)
-                               and all(row[column] in ("", None) or num(row[column]) is not None
-                                       for row in rows)]
+    numeric = args.columns or [
+        column for column in headers
+        if column != args.group and any(num(row[column]) is not None for row in rows)
+    ]
     columns = list(dict.fromkeys(numeric + requested))
     groups = collections.defaultdict(list)
-    for row in rows:
+    for number, row in enumerate(rows, start=1):
+        if None in row:
+            parser.error(f"extra fields in CSV data row {number}")
+        if args.group != "-" and row[args.group] is None:
+            parser.error(f"missing group field in CSV data row {number}")
         key = "ALL" if args.group == "-" else row[args.group]
         groups[key].append(row)
     summaries = list(groups.items())
@@ -83,7 +88,7 @@ def main():
             invalid = False
             for column in columns:
                 value = num(row[column])
-                if value is None:
+                if value is None or not math.isfinite(value):
                     missing[column] += 1
                     invalid = True
                 else:
